@@ -116,6 +116,8 @@
           },
           "states": [
             "default",
+            "hover",
+            "active",
             "focus"
           ]
         },
@@ -129,6 +131,8 @@
           },
           "states": [
             "default",
+            "hover",
+            "active",
             "focus"
           ]
         },
@@ -142,13 +146,15 @@
           },
           "states": [
             "default",
+            "hover",
+            "active",
             "focus"
           ]
         }
       ],
-      "evidenceId": "Storybook: CabinFilter, SelectedFilter, CabinAmenity; appearance:true, pointer:false, keyboard:true; On the white background, I could not see the Cabins hover border or keyboard focus ring clearly. I could see the button shrink when pressed. Tab and Enter filtered the list from 8 stays to 5.",
-      "reviewedAt": "2026-12-03T18:33:31.801Z",
-      "note": "On the white background, I could not see the Cabins hover border or keyboard focus ring clearly. I could see the button shrink when pressed. Tab and Enter filtered the list from 8 stays to 5.",
+      "evidenceId": "Storybook: CabinFilter, SelectedFilter, CabinAmenity; appearance:true, pointer:true, keyboard:true; The selected chip stayed dark after I moved the pointer away. I could see the keyboard focus ring. Tab and Enter filtered the list from 12 stays to 5 cabins.",
+      "reviewedAt": "2026-12-03T19:53:36.795Z",
+      "note": "The selected chip stayed dark after I moved the pointer away. I could see the keyboard focus ring. Tab and Enter filtered the list from 12 stays to 5 cabins.",
       "checklist": [
         {
           "id": "appearance",
@@ -156,7 +162,7 @@
         },
         {
           "id": "pointer",
-          "passed": false
+          "passed": true
         },
         {
           "id": "keyboard",
@@ -199,15 +205,131 @@
         }
       ],
       "behavior": {
-        "decision": "rejected",
+        "decision": "approved",
         "codeHash": "ad556807e6bbbc5525731be0790984243a6097832d61b09f05ab28511a957bc2",
-        "cssHash": "9024a0cfb5bf14e27e731c903a4b8862d56a927c396e5613b9e4141706623dd9",
+        "cssHash": "6cb9a5f8feb0ec076f32197eb7c2a302704c9a86b4ad84144e1988d212dba487",
         "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
       },
       "visual": {
-        "decision": "rejected",
+        "decision": "approved",
         "tokensHash": "bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"
       }
     }
-  }
+  },
+  "history": [
+    {
+      "component": "Tag",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "ZHU Yinglin",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=234-2568"
+        },
+        "scope": [
+          {
+            "props": {
+              "appearance": "filter",
+              "selected": false,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            },
+            "states": [
+              "default",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "appearance": "filter",
+              "selected": true,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            },
+            "states": [
+              "default",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "appearance": "amenity",
+              "selected": false,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            },
+            "states": [
+              "default",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: CabinFilter, SelectedFilter, CabinAmenity; appearance:true, pointer:false, keyboard:true; On the white background, I could not see the Cabins hover border or keyboard focus ring clearly. I could see the button shrink when pressed. Tab and Enter filtered the list from 8 stays to 5.",
+        "reviewedAt": "2026-12-03T18:33:31.801Z",
+        "note": "On the white background, I could not see the Cabins hover border or keyboard focus ring clearly. I could see the button shrink when pressed. Tab and Enter filtered the list from 8 stays to 5.",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": false
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "CabinFilter",
+            "file": "src\\components\\Tag\\AirbnbTag.stories.tsx",
+            "props": {
+              "appearance": "filter",
+              "selected": false,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            }
+          },
+          {
+            "story": "SelectedFilter",
+            "file": "src\\components\\Tag\\AirbnbTag.stories.tsx",
+            "props": {
+              "appearance": "filter",
+              "selected": true,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            }
+          },
+          {
+            "story": "CabinAmenity",
+            "file": "src\\components\\Tag\\AirbnbTag.stories.tsx",
+            "props": {
+              "appearance": "amenity",
+              "selected": false,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "rejected",
+          "codeHash": "ad556807e6bbbc5525731be0790984243a6097832d61b09f05ab28511a957bc2",
+          "cssHash": "9024a0cfb5bf14e27e731c903a4b8862d56a927c396e5613b9e4141706623dd9",
+          "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
+        },
+        "visual": {
+          "decision": "rejected",
+          "tokensHash": "bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"
+        }
+      }
+    }
+  ]
 }

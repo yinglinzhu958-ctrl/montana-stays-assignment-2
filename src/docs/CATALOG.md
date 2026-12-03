@@ -1,9 +1,9 @@
-<!-- @ds-generated 5f0ee583bfb4dc41 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated b781388c9703ae3f — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: eef10edd6086509772b0c923e4480aeb6d900b6de27331238dde09d8c2c03c63; Tokens: bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7
+Schema: 1; Inventory: 72b81c78ecdb875ba2e3ebc8a6f373994a132fecd8618650efa71efbb77a9844; Tokens: bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -1020,9 +1020,9 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 Role: A radio button for choosing one option from a set.
 Import: `import { RadioButton } from "@/components/RadioButton"`
 Source: `src/components/RadioButton/index.ts`
-Status: starter; API: supported; Page use: full public API; Auto checks: not_run
-Reason: Starter part, unchanged
-Behavior/structure/API: starter; Visual: starter
+Status: stale; API: supported; Page use: blocked; Auto checks: not_run
+Reason: Starter part changed: codeHash, cssHash. The student must run pnpm ds:review RadioButton in a terminal.
+Behavior/structure/API: stale; Visual: stale
 
 ### Public props (! = required, ? = optional)
 - `orientation?: RadioButtonOrientation`; default: `"horizontal"`; Figma: Orientation — the layout direction when used as a group (`items`).
@@ -1048,9 +1048,9 @@ Notes written in the code (not proof of review):
 > With `items`, it draws a group with fieldset + legend — moving with the arrow keys is handled by
 > the native radios that share the same name. ref points to the input for a single radio, or to the first input for a group.
 
-Review scope: `full public API and shipped states`
-Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"ee5ee3f7c7df2dc195275c28ed8dd3362d881e0b747ef648a32e658f8560b53b","cssHash":"c90a941dc80141a4087e87014e83aff99869ce726e870b0f5cd5592cbdff3fec","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"}`
+Review scope: `[]`
+Review evidence: `null`
+Versions: `{"codeHash":"3560a9acf5da1bddbbc1efb14dab4afed001a483cf9527ea6913174eaa294fd4","cssHash":"0302454fa62559f41137b93c3dfcad9852a13692bc8820723d0d26cc98d90451","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Search
@@ -1280,9 +1280,9 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 Role: Category or filter label. If it can be removed (dismissible), a × button follows the text. Only the ×, not the whole tag, is a button, so pressing the tag and removing it never get mixed up.
 Import: `import { Tag } from "@/components/Tag"`
 Source: `src/components/Tag/index.ts`
-Status: failed; API: supported; Page use: blocked; Auto checks: not_run
-Reason: Human review rejected
-Behavior/structure/API: failed; Visual: failed
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `appearance?: "standard" | "filter" | "amenity"`; default: `"standard"`; Filter chips are controlled by the surrounding listing gallery.
@@ -1309,9 +1309,9 @@ Notes written in the code (not proof of review):
 > Category or filter label. If it can be removed (dismissible), a × button follows the text.
 > Only the ×, not the whole tag, is a button, so pressing the tag and removing it never get mixed up.
 
-Review scope: `[]`
-Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: CabinFilter, SelectedFilter, CabinAmenity; appearance:true, pointer:false, keyboard:true; On the white background, I could not see the Cabins hover border or keyboard focus ring clearly. I could see the button shrink when pressed. Tab and Enter filtered the list from 8 stays to 5.","reviewedAt":"2026-12-03T18:33:31.801Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=234-2568"}}`
-Versions: `{"codeHash":"ad556807e6bbbc5525731be0790984243a6097832d61b09f05ab28511a957bc2","cssHash":"9024a0cfb5bf14e27e731c903a4b8862d56a927c396e5613b9e4141706623dd9","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"}`
+Review scope: `[{"props":{"appearance":"filter","selected":false,"tone":"neutral","size":"md","dismissible":false},"states":["default","hover","active","focus"]},{"props":{"appearance":"filter","selected":true,"tone":"neutral","size":"md","dismissible":false},"states":["default","hover","active","focus"]},{"props":{"appearance":"amenity","selected":false,"tone":"neutral","size":"md","dismissible":false},"states":["default","hover","active","focus"]}]`
+Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: CabinFilter, SelectedFilter, CabinAmenity; appearance:true, pointer:true, keyboard:true; The selected chip stayed dark after I moved the pointer away. I could see the keyboard focus ring. Tab and Enter filtered the list from 12 stays to 5 cabins.","reviewedAt":"2026-12-03T19:53:36.795Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=234-2568"}}`
+Versions: `{"codeHash":"ad556807e6bbbc5525731be0790984243a6097832d61b09f05ab28511a957bc2","cssHash":"6cb9a5f8feb0ec076f32197eb7c2a302704c9a86b4ad84144e1988d212dba487","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Text
