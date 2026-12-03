@@ -19,3 +19,90 @@
   outline: var(--border-width-thick) solid var(--color-primary);
   outline-offset: var(--border-width-thick);
 }
+
+.ds-card--listing {
+  display: block;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  font-family: var(--font-type-body-copy-14pt-regular);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  line-height: normal;
+}
+
+.ds-card__destination {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.ds-card__media {
+  position: relative;
+  aspect-ratio: 303 / 287;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+}
+
+.ds-card__photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ds-card__heart {
+  position: absolute;
+  top: calc(var(--spacing) * 4);
+  right: calc(var(--spacing) * 4);
+}
+
+.ds-card__pagination {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--spacing) * 2);
+  transform: translateX(-50%);
+}
+
+.ds-card__details {
+  display: grid;
+  gap: var(--spacing);
+  margin-top: calc(var(--spacing) * 4);
+  color: var(--color-text-secondary);
+}
+
+.ds-card__headline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing);
+  color: var(--color-text);
+}
+
+.ds-card__details strong {
+  font-family: var(--font-type-body-copy-14pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+}
+
+.ds-card__rating, .ds-card__star {
+  display: inline-flex;
+  align-items: center;
+}
+
+.ds-card__rating {
+  gap: var(--spacing);
+}
+
+.ds-card__star {
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+  justify-content: center;
+}
+
+.ds-card__price {
+  margin-top: var(--spacing);
+  color: var(--color-text);
+}
