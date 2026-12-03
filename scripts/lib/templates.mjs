@@ -113,10 +113,11 @@ export function storyFile(spec, { description }) {
   const testId = `ds-${spec.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
   const names = storyNamer(first ? [] : ["Default"]);
   const clickable = spec.element === "button";
+  const keyboardLink = spec.element === "a" && spec.pseudoStates.includes("focus");
 
   const lines = [];
   lines.push(`import type { Meta, StoryObj } from "@storybook/react";`);
-  lines.push(`import { ${clickable ? "expect, fn, userEvent, within" : "expect, within"} } from "@storybook/test";`);
+  lines.push(`import { ${clickable ? "expect, fn, userEvent, within" : keyboardLink ? "expect, userEvent, within" : "expect, within"} } from "@storybook/test";`);
   lines.push(`import { ${P} } from "./${P}";`);
   lines.push("");
   if (url) lines.push(`const FIGMA_URL =\n  ${q(url)};`, "");
@@ -180,10 +181,30 @@ export function storyFile(spec, { description }) {
       lines.push(`    await expect(args.onClick).not.toHaveBeenCalled();`);
       lines.push(`  },`);
       lines.push(`};`);
+    } else if (spec.element === "a" && p.codeName === "disabled") {
+      lines.push(`export const ${names(p.codeName, "is")}: Story = {`);
+      lines.push(`  args: { disabled: true },`);
+      lines.push(`  play: async ({ canvasElement }) => {`);
+      lines.push(`    const link = within(canvasElement).getByTestId(${q(testId)});`);
+      lines.push(`    await expect(link).toHaveAttribute("aria-disabled", "true");`);
+      lines.push(`    await expect(link).not.toHaveAttribute("href");`);
+      lines.push(`  },`);
+      lines.push(`};`);
     } else {
       lines.push(`export const ${names(p.codeName, "is")}: Story = { args: { ${p.codeName}: true } };`);
     }
     lines.push("");
+  }
+
+  if (keyboardLink) {
+    lines.push(`export const Focus: Story = {`);
+    lines.push(`  play: async ({ canvasElement }) => {`);
+    lines.push(`    const link = within(canvasElement).getByRole("link");`);
+    lines.push(`    await userEvent.tab();`);
+    lines.push(`    await expect(link).toHaveFocus();`);
+    lines.push(`    await expect(getComputedStyle(link).outlineStyle).toBe("solid");`);
+    lines.push(`  },`);
+    lines.push(`};`, "");
   }
 
   // Figma 대조용 행렬. enum 2개면 2차원, 1개면 1행.

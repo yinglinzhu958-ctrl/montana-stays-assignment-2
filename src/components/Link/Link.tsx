@@ -3,11 +3,11 @@ import type { AnchorHTMLAttributes, ReactNode } from "react";
 import "./Link.css";
 import { useText } from "../../lib/i18n";
 
-export type LinkVariant = "default" | "inline";
+export type LinkVariant = "default" | "inline" | "footer";
 export type LinkSize = "sm" | "md";
 
 export interface LinkProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
-  /** Figma: Variant — `inline` is a link inside a sentence (always underlined). */
+  /** The footer variant uses the typography of the final desktop footer instances. */
   variant?: LinkVariant;
   /** Figma: Size */
   size?: LinkSize;
@@ -39,6 +39,16 @@ export const Link = forwardRef<HTMLAnchorElement, LinkProps>(function Link(
   ]
     .filter(Boolean)
     .join(" ");
+
+  // A native anchor without href represents placeholder text and retains the public anchor ref.
+  if (variant === "footer" && href == null) {
+    return (
+      <a {...rest} ref={ref} className={classes} data-testid="ds-link"
+        role={undefined} tabIndex={undefined} onClick={undefined}>
+        {children}
+      </a>
+    );
+  }
 
   return (
     <a

@@ -39,10 +39,31 @@
 }
 
 .ds-link--disabled,
+.ds-link--footer.ds-link--disabled,
 .ds-link--disabled:hover {
   color: var(--color-text-disabled);
   text-decoration: none;
   cursor: not-allowed;
+}
+
+.ds-link--footer,
+.ds-link--footer:hover,
+.ds-link--footer:active {
+  font-family: var(--font-type-body-copy-14pt-regular);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  line-height: normal;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.ds-link--footer:not([href]) {
+  cursor: default;
+}
+
+.ds-link--footer[href]:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-text);
+  outline-offset: var(--border-width-thick);
 }
 
 .ds-link__external {
