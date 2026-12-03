@@ -10,11 +10,11 @@ facts_complete: true
 open_questions: 0
 ---
 
-# Tag — Page 23
+# Tag — Assignment 2 – Final Desktop Screens
 
 ## Role and source
 
-Page 23 uses static category labels on Home and informational amenity labels on Listing Detail. Main instances are All stays (2371:741), Cabins (2371:742), and Propane stove (2371:961). All three have no Figma prototype reaction. This revision proposes keeping them informational in the course demo. The design-system workflow R01–R09 applies.
+Assignment 2 – Final Desktop Screens uses static category labels on Home and informational amenity labels on Listing Detail. Main instances are All stays (2371:741), Cabins (2371:742), and Propane stove (2371:961). All three have no Figma prototype reaction. This revision proposes keeping them informational in the course demo. The design-system workflow R01–R09 applies.
 
 ## Source variants and tokens
 
@@ -27,7 +27,7 @@ Both masters are 59 × 40, radius 50, with centered Inter Regular 14. The page o
 
 ## Public API and implementation
 
-Extend the existing Tag in src/components/Tag with an optional Airbnb chip appearance and selected boolean. The existing neutral/brand, size, icon and dismiss behavior remain available to their existing callers. In the Airbnb display treatment, show only the supplied text as a span. A selected value is persistent content state. The scoped story does not simulate hover or click. The kit also has Hover, Pressed and Focus for interactive chips. Those variants are outside the static Page 23 usage. No disabled chip variant was present in this source set.
+Extend the existing Tag in src/components/Tag with an optional Airbnb chip appearance and selected boolean. The existing neutral/brand, size, icon and dismiss behavior remain available to their existing callers. In the Airbnb display treatment, show only the supplied text as a span. A selected value is persistent content state. The scoped story does not simulate hover or click. The kit also has Hover, Pressed and Focus for interactive chips. Those variants are outside the static usage on the final desktop screens. No disabled chip variant was present in this source set.
 
 ## Nested parts
 

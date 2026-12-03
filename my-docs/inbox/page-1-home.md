@@ -1,6 +1,6 @@
 # My website plan — Home
 
-Page 23, 1440 × 1826 desktop. Proposed route `/`. [Open the Figma frame](https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2371-726).
+Assignment 2 – Final Desktop Screens, 1440 × 1826 desktop. Proposed route `/`. [Open the Figma frame](https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2371-726).
 
 A full-width Rillway Cabin exterior photo carries the Explore Montana heading and the expanded search bar. Category chips and two rows of four stay cards follow.
 

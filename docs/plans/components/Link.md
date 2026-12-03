@@ -10,11 +10,11 @@ facts_complete: true
 open_questions: 0
 ---
 
-# Link — Page 23
+# Link — Assignment 2 – Final Desktop Screens
 
 ## Role and source
 
-The three Page 23 footers use Medium Subtle Link with Icon Off. The Browse cabin stays instance (2377:2632) has an ON_CLICK destination. The two site links navigate to Home or Listing Detail, including a heading anchor when already on the destination. Four other links open the resource addresses recorded in the Figma prototype. The design-system workflow R01–R09 applies.
+The three footers on the final desktop screens use Medium Subtle Link with Icon Off. The Browse cabin stays instance (2377:2632) has an ON_CLICK destination. The two site links navigate to Home or Listing Detail, including a heading anchor when already on the destination. Four other links open the resource addresses recorded in the Figma prototype. The design-system workflow R01–R09 applies.
 
 ## Source variants, tokens and assets
 
@@ -31,4 +31,4 @@ Add a subtle variant to the existing src/components/Link public API. Preserve de
 
 ## Q&A and verification
 
-Decision to approve: use the subtle link for Page 23 footers. Compare Default and real Tab focus on the gray surface. Check the source outline, accessible label, current-tab URL and absence of external icon or invented disabled story. Run ai:check Link and ai:verify Link, then request student review.
+Decision to approve: use the subtle link for the final desktop footers. Compare Default and real Tab focus on the gray surface. Check the source outline, accessible label, current-tab URL and absence of external icon or invented disabled story. Run ai:check Link and ai:verify Link, then request student review.

@@ -1,6 +1,6 @@
 # Airbnb desktop screen references
 
-Page 23 of Airbnb (Copy) is the working desktop reference for Assignment 2.
+Assignment 2 – Final Desktop Screens of Airbnb (Copy) is the final desktop reference for Assignment 2. Earlier approved plans refer to this same Figma page as “Page 23” (node 2365:3002).
 
 | Screen | Proposed route | Figma frame | Comparison image |
 |---|---|---|---|

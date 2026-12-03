@@ -1,6 +1,6 @@
 # My website plan — Booking Confirmation
 
-Page 23, 1440 × 1035 desktop. Proposed route `/booking-confirmation`. [Open the Figma frame](https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2371-1083).
+Assignment 2 – Final Desktop Screens, 1440 × 1035 desktop. Proposed route `/booking-confirmation`. [Open the Figma frame](https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2371-1083).
 
 The white confirmation screen groups the demo status and trip dates on the left. The kit receipt with the cabin thumbnail and USD charges sits on the right.
 

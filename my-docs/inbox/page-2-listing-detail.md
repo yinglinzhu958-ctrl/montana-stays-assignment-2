@@ -1,6 +1,6 @@
 # My website plan — Listing Detail
 
-Page 23, 1440 × 2030 desktop. Proposed route `/listing/rillway-cabin`. [Open the Figma frame](https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2371-947).
+Assignment 2 – Final Desktop Screens, 1440 × 2030 desktop. Proposed route `/listing/rillway-cabin`. [Open the Figma frame](https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2371-947).
 
 The title leads into a 1280 × 568 five-image gallery. Cabin capacity, setting, amenities, preparation and sleeping arrangements form a left reading column beside the reservation card.
 
