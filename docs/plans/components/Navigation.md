@@ -1,11 +1,11 @@
 ---
 kind: component
 component: Navigation
-revision: 2
-status: approved
+revision: 3
+status: review-required
 source_kind: figma
 source_url: https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=235-2441
-scope_nodes: [8:297]
+scope_nodes: [8:297, 234:4360]
 facts_complete: true
 open_questions: 0
 ---
@@ -16,7 +16,7 @@ open_questions: 0
 
 Implement and review the shared Main Navigation in Storybook, sourced from Airbnb (Copy). Live Figma Desktop MCP and verified original asset responses, 2026-12-03. Page assembly and instance-specific typography are a later plan. This plan follows workflow v1.0 rules R01–R09 and the design-system spec v1.1.
 
-Main Navigation (`8:297`) is 1440 × 81. The kit also contains Stays Navigation and Expanded Stays Navigation. The proposed scope is the Main Navigation shown on the three submitted screens. The page references are Home `304:304`, Listing Detail `304:306` and Booking Confirmation `304:307`.
+Main Navigation (`8:297`) is 1440 × 81. The kit also contains Stays Navigation and Expanded Stays Navigation. Scope includes Main Navigation and Expanded Stays Navigation on Page 23. Frame references are Home `2371:726`, Listing Detail `2371:947` and Booking Confirmation `2371:1083`.
 
 ## 2. Role and interaction
 
@@ -45,7 +45,7 @@ The Main Navigation source does not define a separate hover, pressed, focus or d
 | Use | Observed value | Proposed role binding |
 |---|---|---|
 | Bar and search pill fills | `#FFFFFF` | Figma `color/background/page` |
-| Bar border | `#DDDDDD` | Figma `color/border/default` |
+| Bar border | `#D3D3D3` | Figma `color/border/strong`, verified on master 8:297 and Page 23 instance 2371:949 on 2026-12-04 |
 | Search pill border | `#EBEBEB` | Figma `color/background/muted` is the existing binding |
 | Search labels and host label | `#222222` | Figma `color/text/primary` |
 | Add guests | `#5E5E5E` | Figma `color/text/secondary` |
@@ -65,7 +65,7 @@ The Main Navigation source does not define a separate hover, pressed, focus or d
 
 Reuse exact semantic variables and layout tokens where value and role match. Import the Figma bindings via `ds:figma`. For missing geometry or verified source paints, record the source layer/value, define the exact layout token or primitive and semantic alias in the appropriate editable source, and regenerate with `ds:tokens`. Preserve fractional icon geometry in original SVG paths.
 
-Main component fill is a bound white paint. Record the Storybook comparison background separately. Design context reports a pill shadow `0 4px 2px rgba(0,0,0,0.04)`. Preserve exact dimensions, shadow and alpha using evidenced layout tokens. Compare imported values before approving semantic mappings. The Main Navigation master uses Inter Semi Bold at 13 px for Anywhere and Any week. The Home, Listing Detail and Booking Confirmation instances all show SF Pro Semibold at 13 px on those two labels. The master supplies the Storybook baseline and the page instances supply the page-specific reference. Verify exact web font availability for the page override before treating its appearance as matched.
+Main component fill is a bound white paint. Record the Storybook comparison background separately. Design context reports a pill shadow `0 4px 2px rgba(0,0,0,0.04)`. Preserve exact dimensions, shadow and alpha using evidenced layout tokens. Compare imported values before approving semantic mappings. The Main Navigation master uses Inter Semi Bold at 13 px for Anywhere and Any week. Page 23 shows those compact labels only on Listing Detail. The page-specific typeface is separate from the master baseline. The master supplies the Storybook baseline and the page instances supply the page-specific reference. Verify exact web font availability for the page override before treating its appearance as matched.
 
 ## 7. Assets
 
@@ -73,7 +73,7 @@ MCP exposes the original 102 × 32 logo PNG and 11 SVGs for dividers, search, la
 
 ## 8. Public API
 
-Propose `homeHref` for the Logo link, with `/` as the default. Keep the displayed copy from Figma. The demo has no secondary navigation destinations or callbacks.
+Propose `homeHref` for the Logo link, with `/` as the default. Keep the displayed copy from Figma. Add variant main or expandedStays, with a showCompactSearch option for main. The logo links Home. The demo search displays the Figma copy and exposes no input or unconnected buttons.
 
 ## 9. Q&A
 
@@ -87,6 +87,16 @@ Propose `homeHref` for the Logo link, with `/` as the default. Keep the displaye
 
 Render the default header in Storybook and compare its full canvas to Figma at desktop width. Check colors, text, source asset geometry, alignment, actual Tab order and confirmed click behavior. Verify child component identity and callbacks in Storybook play. Run `pnpm ai:check Navigation`, `pnpm ai:verify Navigation`, `pnpm typecheck` and `pnpm ds:guard` after implementation.
 
-## 11. User review
+## 11. Page 23 source changes and review
 
-Revision 2 is ready for student approval for the Main Navigation Storybook component. It records the demo behavior and the instruction to reproduce the Airbnb UI Kit strictly. Approval scope is Main Navigation and its source-backed tokens and assets. Verify the page-specific SF Pro font separately in the page plan.
+The approved revision 2 is preserved in the Git baseline. The master border now binds to color/border/strong. The compact search is visible on Detail and hidden on Home and Confirmation. These are observed instance overrides. The separate expanded search on Home is one existing variant of the same Navigation set.
+
+| Source | Structure and appearance | Storybook target |
+|---|---|---|
+| Main Navigation 8:297 | Default bar, original Logo, compact search and account graphics | Full 1440 × 81 master with native home link. Exercise the compact-hidden option at the two page instances. |
+| Expanded Stays Navigation 234:4360 | White 743 × 64 master, strong border, four text groups and three dividers. Master field widths 209 / 129 / 129 / 209. The last icon is a 48 × 48 original vector group. | Default master size plus the Page 23 instance at 1280 × 64. Its four text frames fill the available width. |
+| Home search instance 2371:739 | Where / Search destinations, Check-in / Add dates, Check-out / Add dates, Who / Add guests. Inter 12 semibold and 14 regular. The supporting labels bind to color/text/tertiary (#717171). | Display the browse state visible in the submitted prototype. Check the four text groups, divider heights and search glyph in both render sizes. |
+
+Expanded master source layers are 234:4349 (25-pixel divider) and 234:4356 (search glyph). Its remaining direct groups contain text, not child component instances. Keep both original SVG exports. Verify the logo is keyboard accessible, verify its actual destination, and check that decorative items do not enter the Tab sequence. Native keyboard focus remains available. The two source variants have no designed disabled state. Student records that finding during the four checks.
+
+Approval requested for revision 3. Human visual QA and sign-off take place after implementation.
