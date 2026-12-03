@@ -1,9 +1,9 @@
-<!-- @ds-generated c5dbbce0c1ca80a2 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated b8fb0bebc427dea8 — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 64abccdf0ed6ca90f063acca6533199c2e1a6cfb96d63565cc986f41d5911643; Tokens: bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7
+Schema: 1; Inventory: 873ee2d92b0cfda7a84894d4632bd98ff7041ff7a82586a6a8b730202d323a8d; Tokens: bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -145,18 +145,24 @@ Depends on: `pnpm-lock.yaml`
 Role: A surface that groups related content.
 Import: `import { Card } from "@/components/Card"`
 Source: `src/components/Card/index.ts`
-Status: starter; API: supported; Page use: full public API; Auto checks: not_run
-Reason: Starter part, unchanged
-Behavior/structure/API: starter; Visual: starter
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `children?: ReactNode`; default: `unknown`
+- `listing?: CardListing`; default: `unknown`
 
 Native attributes: `HTMLAttributes<HTMLDivElement>`. Not every event or ARIA attribute is listed here. Check the code or the review notes to see where they are passed.
 
-Review scope: `full public API and shipped states`
-Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"b6afb317afa6409944b9d912c0c8bd012619c0225ba66d04d2605593e1223676","cssHash":"4622b6439ee7ace70d3b7e59094db2302975d8bf1de951f810a8c22feabf1c36","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"}`
+Types:
+````ts
+export interface CardListing { name: string; photo: string; photoAlt: string; description: string; dates: string; nightlyPrice: number; rating: number; href?: string; }
+````
+
+Review scope: `[{"props":{},"states":["default","focus"]}]`
+Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: RillwayListing, NinkoListing; appearance:true, keyboard:true; ","reviewedAt":"2026-12-03T20:33:01.010Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2378"}}`
+Versions: `{"codeHash":"22ea6729959564aa9440cd0d05f1b44ce3b4812cdda1e08e2341b37a1c918d5c","cssHash":"6da59c0c00945432f058e9b661ae7a803eaffb87ae3d5258391892e2c8c0ff88","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Checkbox

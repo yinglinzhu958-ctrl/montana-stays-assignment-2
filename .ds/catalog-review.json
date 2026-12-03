@@ -287,6 +287,58 @@
         "decision": "approved",
         "tokensHash": "bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"
       }
+    },
+    "Card": {
+      "reviewVersion": 2,
+      "reviewer": "ZHU Yinglin",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2378"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: RillwayListing, NinkoListing; appearance:true, keyboard:true; ",
+      "reviewedAt": "2026-12-03T20:33:01.010Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "RillwayListing",
+          "file": "src\\components\\Card\\AirbnbListingCard.stories.tsx",
+          "props": {}
+        },
+        {
+          "story": "NinkoListing",
+          "file": "src\\components\\Card\\AirbnbListingCard.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "22ea6729959564aa9440cd0d05f1b44ce3b4812cdda1e08e2341b37a1c918d5c",
+        "cssHash": "6da59c0c00945432f058e9b661ae7a803eaffb87ae3d5258391892e2c8c0ff88",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"
+      }
     }
   },
   "history": [
