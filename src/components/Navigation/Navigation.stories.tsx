@@ -19,6 +19,9 @@ export const Default: Story = {
     const canvas = within(canvasElement);
     const home = canvas.getByRole("link", { name: "Airbnb home" });
     await expect(home).toHaveAttribute("href", "/");
+    const logo = home.querySelector("img")!;
+    await logo.decode();
+    await expect(logo.getBoundingClientRect().width).toBeGreaterThan(0);
     await expect(canvas.getByText("Anywhere")).toBeVisible();
     await userEvent.tab();
     await expect(home).toHaveFocus();
