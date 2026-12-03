@@ -13,11 +13,13 @@
   ],
   "counts": {
     "primitive": 31,
-    "layout": 88
+    "layout": 110,
+    "semantic": 18
   },
   "bySource": {
-    "declared": 100,
-    "synthesized": 19
+    "declared": 122,
+    "synthesized": 19,
+    "human": 18
   },
   "reviewThreshold": 0.6,
   "review": [
@@ -338,24 +340,7 @@
     }
   ],
   "studentPalette": true,
-  "missingRoles": [
-    "bg",
-    "surface",
-    "surface-raised",
-    "border",
-    "border-strong",
-    "text",
-    "text-secondary",
-    "text-disabled",
-    "primary",
-    "primary-hover",
-    "primary-active",
-    "on-primary",
-    "danger",
-    "success",
-    "warning",
-    "info"
-  ],
+  "missingRoles": [],
   "figma": {
     "fileKey": "QcReIhH0U0AGNuFahs3Ncj",
     "importedAt": "2026-12-02T17:24:25.748Z",
@@ -1272,6 +1257,336 @@
       "name": "elevation-03",
       "cssVar": "--shadow-elevation-03",
       "value": "0px 6px 16px 0px #0000001F",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-header-width",
+      "cssVar": "--spacing-navigation-header-width",
+      "value": "1440px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-header-height",
+      "cssVar": "--spacing-navigation-header-height",
+      "value": "81px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-header-inset",
+      "cssVar": "--spacing-navigation-header-inset",
+      "value": "80px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-logo-width",
+      "cssVar": "--spacing-navigation-logo-width",
+      "value": "102px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-logo-height",
+      "cssVar": "--spacing-navigation-logo-height",
+      "value": "32px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-compact-width",
+      "cssVar": "--spacing-navigation-compact-width",
+      "value": "352px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-compact-height",
+      "cssVar": "--spacing-navigation-compact-height",
+      "value": "48px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-account-width",
+      "cssVar": "--spacing-navigation-account-width",
+      "value": "249px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-account-gap",
+      "cssVar": "--spacing-navigation-account-gap",
+      "value": "24px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-search-left",
+      "cssVar": "--spacing-navigation-search-left",
+      "value": "28px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-search-right",
+      "cssVar": "--spacing-navigation-search-right",
+      "value": "8px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-label-gap",
+      "cssVar": "--spacing-navigation-label-gap",
+      "value": "16px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-expanded-width",
+      "cssVar": "--spacing-navigation-expanded-width",
+      "value": "743px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-expanded-height",
+      "cssVar": "--spacing-navigation-expanded-height",
+      "value": "64px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-expanded-inset",
+      "cssVar": "--spacing-navigation-expanded-inset",
+      "value": "6px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-field-wide",
+      "cssVar": "--spacing-navigation-field-wide",
+      "value": "209px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-field-narrow",
+      "cssVar": "--spacing-navigation-field-narrow",
+      "value": "129px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-field-inset",
+      "cssVar": "--spacing-navigation-field-inset",
+      "value": "24px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-field-gap",
+      "cssVar": "--spacing-navigation-field-gap",
+      "value": "4px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SPACING_UNIT",
+      "name": "navigation-expanded-divider",
+      "cssVar": "--spacing-navigation-expanded-divider",
+      "value": "25px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "RADIUS",
+      "name": "navigation-pill",
+      "cssVar": "--radius-navigation-pill",
+      "value": "500px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "SHADOW",
+      "name": "navigation-search-lift",
+      "cssVar": "--shadow-navigation-search-lift",
+      "value": "0 4px 2px rgba(0,0,0,0.04)",
       "hex": null,
       "ref": null,
       "source": "declared",
@@ -2589,6 +2904,276 @@
         "en": "Figma text style \"Header/22pt Semibold\""
       },
       "typeScale": "header-22pt-semibold"
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "bg",
+      "cssVar": "--color-bg",
+      "value": "var(--color-background-page)",
+      "hex": "#FFFFFF",
+      "ref": "background-page",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "surface",
+      "cssVar": "--color-surface",
+      "value": "var(--color-shade-01)",
+      "hex": "#FFFFFF",
+      "ref": "shade-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "surface-raised",
+      "cssVar": "--color-surface-raised",
+      "value": "var(--color-shade-01)",
+      "hex": "#FFFFFF",
+      "ref": "shade-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "border",
+      "cssVar": "--color-border",
+      "value": "var(--color-border-default)",
+      "hex": "#DDDDDD",
+      "ref": "border-default",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "border-strong",
+      "cssVar": "--color-border-strong",
+      "value": "var(--color-neutral-04)",
+      "hex": "#D3D3D3",
+      "ref": "neutral-04",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "text",
+      "cssVar": "--color-text",
+      "value": "var(--color-text-primary)",
+      "hex": "#222222",
+      "ref": "text-primary",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "text-secondary",
+      "cssVar": "--color-text-secondary",
+      "value": "var(--color-palette-text-secondary)",
+      "hex": "#5E5E5E",
+      "ref": "palette-text-secondary",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "text-disabled",
+      "cssVar": "--color-text-disabled",
+      "value": "var(--color-shade-01)",
+      "hex": "#FFFFFF",
+      "ref": "shade-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "primary",
+      "cssVar": "--color-primary",
+      "value": "var(--color-brand-primary)",
+      "hex": "#FF385C",
+      "ref": "brand-primary",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "primary-hover",
+      "cssVar": "--color-primary-hover",
+      "value": "var(--color-primary-01)",
+      "hex": "#F6475F",
+      "ref": "primary-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "primary-active",
+      "cssVar": "--color-primary-active",
+      "value": "var(--color-accent-02)",
+      "hex": "#D03660",
+      "ref": "accent-02",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "on-primary",
+      "cssVar": "--color-on-primary",
+      "value": "var(--color-shade-01)",
+      "hex": "#FFFFFF",
+      "ref": "shade-01",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "danger",
+      "cssVar": "--color-danger",
+      "value": "var(--color-feedback-error)",
+      "hex": "#C13515",
+      "ref": "feedback-error",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "success",
+      "cssVar": "--color-success",
+      "value": "var(--color-feedback-success)",
+      "hex": "#008A05",
+      "ref": "feedback-success",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "warning",
+      "cssVar": "--color-warning",
+      "value": "var(--color-error-02)",
+      "hex": "#C13515",
+      "ref": "error-02",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "info",
+      "cssVar": "--color-info",
+      "value": "var(--color-link)",
+      "hex": "#004CC4",
+      "ref": "link",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "border-subtle",
+      "cssVar": "--color-border-subtle",
+      "value": "var(--color-background-muted)",
+      "hex": "#EBEBEB",
+      "ref": "background-muted",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "text-muted",
+      "cssVar": "--color-text-muted",
+      "value": "var(--color-text-tertiary)",
+      "hex": "#717171",
+      "ref": "text-tertiary",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
     }
   ]
 }

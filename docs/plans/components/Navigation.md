@@ -2,7 +2,7 @@
 kind: component
 component: Navigation
 revision: 3
-status: review-required
+status: approved
 source_kind: figma
 source_url: https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=235-2441
 scope_nodes: [8:297, 234:4360]

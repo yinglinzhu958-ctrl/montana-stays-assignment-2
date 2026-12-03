@@ -1,7 +1,7 @@
 ---
 kind: tokens
 revision: 2
-status: review-required
+status: approved
 source_url: https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=8-297
 palette_hash: 91339daae7e659f28517a80b49a3599b5a495c160afb6f7f16824dccd4b75935
 content_hash: 4f41f51b29c0a5e949c4b08bc1f971722d49f8bcfa73d6e7c3e8a316c8f8d7ba

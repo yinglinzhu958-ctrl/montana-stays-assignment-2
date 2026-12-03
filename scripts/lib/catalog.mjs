@@ -10,7 +10,7 @@ const hash = (value) => createHash("sha256").update(value).digest("hex");
 const sorted = (items) => [...items].sort((a, b) => a < b ? -1 : a > b ? 1 : 0);
 const oneLine = (text) => String(text).replace(/\s+/g, " ").trim();
 const read = (path) => readFileSync(path, "utf8");
-const local = (root, path) => path === root || path.startsWith(root + sep);
+const local = (root, path) => resolve(path) === root || resolve(path).startsWith(root + sep);
 const slash = (path) => path.split(sep).join("/");
 const digestFiles = (root, paths) => hash(JSON.stringify(sorted(paths).map((p) => [slash(relative(root, p)), read(p)])));
 
@@ -118,6 +118,7 @@ export async function buildCatalog(root, { typescriptLoader = loadCatalogTypescr
   const componentsDir = resolve(root, config.output?.componentsDir ?? "src/components");
   if (!local(root, componentsDir)) throw new Error("The catalog parts folder must be inside the project folder.");
   const dirs = existsSync(componentsDir) ? sorted(readdirSync(componentsDir, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)) : [];
+  let ambientTypes = [];
   const indices = dirs.map((name) => join(componentsDir, name, "index.ts")).filter(existsSync);
   let options = { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ESNext, moduleResolution: ts.ModuleResolutionKind.Bundler, jsx: ts.JsxEmit.ReactJSX, strict: true, skipLibCheck: true, noEmit: true };
   const tsconfig = join(root, "tsconfig.json");
@@ -126,9 +127,10 @@ export async function buildCatalog(root, { typescriptLoader = loadCatalogTypescr
     if (parsed.error) throw new Error("Catalog: cannot read tsconfig.json.");
     const result = ts.parseJsonConfigFileContent(parsed.config, ts.sys, root);
     if (result.errors.length) throw new Error("Catalog: tsconfig.json settings have errors.");
+    ambientTypes = result.fileNames.filter((path) => path.endsWith(".d.ts"));
     options = { ...options, ...result.options, noEmit: true, incremental: false };
   }
-  const program = ts.createProgram(indices, options);
+  const program = ts.createProgram([...indices, ...ambientTypes], options);
   const checker = program.getTypeChecker();
   const printer = ts.createPrinter({ removeComments: true });
   const print = (node) => {
@@ -149,7 +151,7 @@ export async function buildCatalog(root, { typescriptLoader = loadCatalogTypescr
   };
   const resolveImport = (from, spec) => {
     const module = ts.resolveModuleName(spec, from, options, ts.sys).resolvedModule;
-    if (module && local(root, module.resolvedFileName) && !module.resolvedFileName.includes(`${sep}node_modules${sep}`)) return module.resolvedFileName;
+    if (module && local(root, module.resolvedFileName) && !slash(module.resolvedFileName).includes("/node_modules/")) return resolve(module.resolvedFileName);
     const asset = resolve(dirname(from), spec);
     if ((spec.startsWith(".") || from.endsWith(".css")) && existsSync(asset) && local(root, asset)) return asset;
     return null;
@@ -163,13 +165,14 @@ export async function buildCatalog(root, { typescriptLoader = loadCatalogTypescr
       else if (spec.startsWith(".") || spec.startsWith("@/")) problems.push(`Cannot resolve imported file: ${slash(relative(root, path))} → ${spec}`);
     };
     const visit = (path) => {
+      path = resolve(path);
       if (files.has(path)) return;
       files.add(path);
       if (path.endsWith(".css")) {
         for (const match of read(path).matchAll(/@import\s+(?:url\(\s*)?["']([^"']+)["']/g)) follow(path, match[1]);
         return;
       }
-      if (path.endsWith(".json")) return;
+      if (!/\.[cm]?[jt]sx?$/.test(path)) return;
       const sf = program.getSourceFile(path) ?? ts.createSourceFile(path, read(path), ts.ScriptTarget.Latest, true);
       const scan = (node) => {
         if ((ts.isImportDeclaration(node) || ts.isExportDeclaration(node)) && node.moduleSpecifier && ts.isStringLiteral(node.moduleSpecifier)) {
@@ -223,7 +226,7 @@ export async function buildCatalog(root, { typescriptLoader = loadCatalogTypescr
           const name = target.getText().split(".").pop();
           const symbol = symbolAt(target);
           const declarations = symbol?.declarations ?? [];
-          const defs = declarations.filter((d) => local(root, d.getSourceFile().fileName) && !d.getSourceFile().fileName.includes(`${sep}node_modules${sep}`));
+          const defs = declarations.filter((d) => local(root, d.getSourceFile().fileName) && !slash(d.getSourceFile().fileName).includes("/node_modules/"));
           if (reactDeclaration(symbol) && (reactNames.has(name) || /^(?:\w*HTMLAttributes|HTMLAttributes|SVGProps)$/.test(name))) {
             // React의 네이티브 속성/이벤트는 공통 상속 계약으로 표시하고 확장하지 않는다.
           } else if (declarations.length && !defs.length && globals.has(name) && declarations.some((d) => /[/\\]typescript[/\\]lib[/\\]lib\./.test(d.getSourceFile().fileName))) {
@@ -300,7 +303,7 @@ export async function buildCatalog(root, { typescriptLoader = loadCatalogTypescr
             row.native.push(print(node)); inspectType(node); return;
           }
           const def = symbol?.declarations?.find((d) => ts.isInterfaceDeclaration(d) || ts.isTypeAliasDeclaration(d));
-          if (!def || !local(root, def.getSourceFile().fileName) || def.getSourceFile().fileName.includes(`${sep}node_modules${sep}`)) { fail(`unsupported props declaration: ${print(node)}`); return; }
+          if (!def || !local(root, def.getSourceFile().fileName) || slash(def.getSourceFile().fileName).includes("/node_modules/")) { fail(`unsupported props declaration: ${print(node)}`); return; }
           if (seen.has(def)) { fail("props inherit from each other in a loop"); return; }
           const next = new Set([...seen, def]);
           typeFiles.add(def.getSourceFile().fileName);

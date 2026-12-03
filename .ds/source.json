@@ -256,6 +256,169 @@
        "value": 1
       }
      ]
+    },
+    {
+     "name": "Navigation layout",
+     "variables": [
+      {
+       "id": "kit-nav-header-width",
+       "name": "spacing/navigation-header-width",
+       "type": "FLOAT",
+       "value": 1440,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-header-height",
+       "name": "spacing/navigation-header-height",
+       "type": "FLOAT",
+       "value": 81,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-header-inset",
+       "name": "spacing/navigation-header-inset",
+       "type": "FLOAT",
+       "value": 80,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-logo-width",
+       "name": "spacing/navigation-logo-width",
+       "type": "FLOAT",
+       "value": 102,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-logo-height",
+       "name": "spacing/navigation-logo-height",
+       "type": "FLOAT",
+       "value": 32,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-compact-width",
+       "name": "spacing/navigation-compact-width",
+       "type": "FLOAT",
+       "value": 352,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-compact-height",
+       "name": "spacing/navigation-compact-height",
+       "type": "FLOAT",
+       "value": 48,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-account-width",
+       "name": "spacing/navigation-account-width",
+       "type": "FLOAT",
+       "value": 249,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-account-gap",
+       "name": "spacing/navigation-account-gap",
+       "type": "FLOAT",
+       "value": 24,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-search-left",
+       "name": "spacing/navigation-search-left",
+       "type": "FLOAT",
+       "value": 28,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-search-right",
+       "name": "spacing/navigation-search-right",
+       "type": "FLOAT",
+       "value": 8,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-label-gap",
+       "name": "spacing/navigation-label-gap",
+       "type": "FLOAT",
+       "value": 16,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-expanded-width",
+       "name": "spacing/navigation-expanded-width",
+       "type": "FLOAT",
+       "value": 743,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-expanded-height",
+       "name": "spacing/navigation-expanded-height",
+       "type": "FLOAT",
+       "value": 64,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-expanded-inset",
+       "name": "spacing/navigation-expanded-inset",
+       "type": "FLOAT",
+       "value": 6,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-field-wide",
+       "name": "spacing/navigation-field-wide",
+       "type": "FLOAT",
+       "value": 209,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-field-narrow",
+       "name": "spacing/navigation-field-narrow",
+       "type": "FLOAT",
+       "value": 129,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-field-inset",
+       "name": "spacing/navigation-field-inset",
+       "type": "FLOAT",
+       "value": 24,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-field-gap",
+       "name": "spacing/navigation-field-gap",
+       "type": "FLOAT",
+       "value": 4,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-expanded-divider",
+       "name": "spacing/navigation-expanded-divider",
+       "type": "FLOAT",
+       "value": 25,
+       "description": "Measured from Airbnb Navigation 8:297 or 234:4360."
+      },
+      {
+       "id": "kit-nav-pill",
+       "name": "radius/navigation-pill",
+       "type": "FLOAT",
+       "value": 500,
+       "description": "Search pill on 8:297 and 234:4360."
+      }
+     ]
+    },
+    {
+     "name": "Navigation shadow",
+     "variables": [
+      {
+       "name": "navigation-search-lift",
+       "type": "STRING",
+       "value": "0 4px 2px rgba(0,0,0,0.04)",
+       "description": "Compact search effect on 27:9260."
+      }
+     ]
     }
    ]
   },
