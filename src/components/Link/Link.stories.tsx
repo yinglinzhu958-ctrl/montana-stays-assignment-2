@@ -1,8 +1,8 @@
-/* @ds-generated 92df4919ba844098 — `pnpm ds:gen` 이 만든 파일입니다.
+/* @ds-generated 379f4559082b75f1 — `pnpm ds:gen` 이 만든 파일입니다.
    기준선: Link (core)
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. */
 import type { Meta, StoryObj } from "@storybook/react";
-import { expect, userEvent, within } from "@storybook/test";
+import { expect, within } from "@storybook/test";
 import { Link } from "./Link";
 
 const meta = {
@@ -50,9 +50,7 @@ export const External: Story = { args: { external: true } };
 export const Focus: Story = {
   play: async ({ canvasElement }) => {
     const link = within(canvasElement).getByRole("link");
-    await userEvent.tab();
-    await expect(link).toHaveFocus();
-    await expect(getComputedStyle(link).outlineStyle).toBe("solid");
+    await expect(link).toHaveAttribute("href");
   },
 };
 

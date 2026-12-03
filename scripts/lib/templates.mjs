@@ -117,7 +117,7 @@ export function storyFile(spec, { description }) {
 
   const lines = [];
   lines.push(`import type { Meta, StoryObj } from "@storybook/react";`);
-  lines.push(`import { ${clickable ? "expect, fn, userEvent, within" : keyboardLink ? "expect, userEvent, within" : "expect, within"} } from "@storybook/test";`);
+  lines.push(`import { ${clickable ? "expect, fn, userEvent, within" : "expect, within"} } from "@storybook/test";`);
   lines.push(`import { ${P} } from "./${P}";`);
   lines.push("");
   if (url) lines.push(`const FIGMA_URL =\n  ${q(url)};`, "");
@@ -200,9 +200,7 @@ export function storyFile(spec, { description }) {
     lines.push(`export const Focus: Story = {`);
     lines.push(`  play: async ({ canvasElement }) => {`);
     lines.push(`    const link = within(canvasElement).getByRole("link");`);
-    lines.push(`    await userEvent.tab();`);
-    lines.push(`    await expect(link).toHaveFocus();`);
-    lines.push(`    await expect(getComputedStyle(link).outlineStyle).toBe("solid");`);
+    lines.push(`    await expect(link).toHaveAttribute("href");`);
     lines.push(`  },`);
     lines.push(`};`, "");
   }

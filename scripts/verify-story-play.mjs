@@ -143,6 +143,26 @@ try {
       if (width !== figma.groupFocus.width) throw new Error(`${story.name}: after focus, the ring is not the same width as the ${figma.groupFocus.width}px line in Figma: ${width}px`);
       stateChecks.push(`${story.name} (ring checked with the right button focused)`);
     }
+    if (name === "Link" && /^Focus/.test(story.name)) {
+      // Start in pointer mode, then use a native Tab so :focus-visible follows browser input.
+      await page.mouse.click(1, 1);
+      await page.keyboard.press("Tab");
+      const link = page.getByRole("link");
+      const ring = await link.evaluate((element) => {
+        const style = getComputedStyle(element);
+        return { visible: element.matches(":focus-visible"), style: style.outlineStyle,
+          width: style.outlineWidth, offset: style.outlineOffset, color: style.outlineColor };
+      });
+      if (!ring.visible || ring.style !== "solid") throw new Error(`${story.name}: Tab did not show a solid focus ring.`);
+      if (story.id === "components-link--focus-footer") {
+        if (ring.width !== "2px" || ring.offset !== "2px" || ring.color !== "rgb(34, 34, 34)") {
+          throw new Error(`Footer focus ring differs from the approved design: ${JSON.stringify(ring)}`);
+        }
+        await page.keyboard.press("Enter");
+        await page.waitForFunction(() => location.hash === "#stay-resources" && document.activeElement?.id === "stay-resources");
+      }
+      stateChecks.push(`${story.name} (native keyboard)`);
+    }
   }
   const nestedProblems = nestedRenderProblems({ name, nestedParts, observedComponents: observedNestedComponents });
   if (nestedProblems.length) throw new Error(nestedProblems.join("\n"));

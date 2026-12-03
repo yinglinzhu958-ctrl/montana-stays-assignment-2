@@ -49,8 +49,7 @@ export const FocusFooter: Story = {
   ],
   play: async ({ canvasElement }) => {
     const link = within(canvasElement).getByRole("link", { name: "Stay resources" });
-    await userEvent.tab();
-    await expect(link).toHaveFocus();
-    await expect(getComputedStyle(link).outlineStyle).toBe("solid");
+    await expect(link).toHaveAttribute("href", "#stay-resources");
+    await expect(within(canvasElement).getByRole("region", { name: "Stay resources" })).toHaveAttribute("id", "stay-resources");
   },
 };
