@@ -1,8 +1,8 @@
 ---
 kind: component
 component: Tag
-revision: 4
-status: review-required
+revision: 2
+status: approved
 source_kind: figma
 source_url: https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=234-2568
 scope_nodes: [234:2567, 234:2564, 234:2565, 234:2566, 234:2563]
@@ -12,17 +12,7 @@ open_questions: 0
 
 # Tag — Assignment 2 – Final Desktop Screens
 
-## Revision 4 white-surface design decision
-
-On December 4 the student checked CabinFilter, SelectedFilter and CabinAmenity. The saved review of revision 2 records a visible press effect and successful Tab/Enter filtering from eight stays to five. The white hover edge and keyboard ring were difficult to see against the white Home surface. The review is preserved in Git at e73729f.
-
-The student chose to keep the white Home surface. This supersedes the proposed dark backing in revision 3. In the inspected Chips set 234:2568, the five states share a single presentation, with a white focus ring. The kit's Underline Tabs 229:2214 have a dark focus outline but use #B0B0B0 label text on hover. Pill Tabs 237:2219 is a fixed two-option composition. Map Chips 234:2560 has no focus variant.
-
-Proposed alternative for the single-choice Home filter: use three instances of Radio Buttons with Labels 213:1943, medium, subtext off. Its checked and unchecked examples have near-black labels on white. The unchecked control gains a near-black edge on hover (213:1941). Its focus states show a two-pixel near-black outline (213:1933 and 213:1931). Use the existing kit variation for each state. Native radio-group behavior is Tab to enter, then arrow keys to switch the selected category. Preserve the existing result data and keep informational amenity chips on Detail. If chosen, map the Home control to the project's Radio component with its own source and plan, and sign off the static Tag separately.
-
-Q1 closed. After inspecting the linked focus variant, the student chose the labeled radio appearance ("喜欢"). The Home filter now belongs to the RadioButton plan. The accessible native radio implementation, Home frame update and new human review follow approval of that plan. On Detail, CabinAmenity remains a static Tag and requires its own scoped review.
-
-## Revision 2 baseline for the original chips and listing data
+## Role and source
 
 Assignment 2 – Final Desktop Screens uses static category labels on Home and informational amenity labels on Listing Detail. Main instances are All stays (2371:741), Cabins (2371:742), and Propane stove (2371:961). All three have no Figma prototype reaction. The student requested live filtering when Cabins is activated. The website will add this interaction to the existing Figma appearance. Detail amenities remain informational. The design-system workflow R01–R09 applies.
 

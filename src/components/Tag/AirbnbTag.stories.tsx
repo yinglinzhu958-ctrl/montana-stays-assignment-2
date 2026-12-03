@@ -2,8 +2,7 @@ import { useState } from "react";
 import type { Decorator, Meta, StoryObj } from "@storybook/react";
 import { useArgs } from "storybook/internal/preview-api";
 import { expect, userEvent, within } from "@storybook/test";
-import type { StayFilter } from "../../data/montana-stays";
-import { MontanaStayGallery } from "../../stories/MontanaStayGallery";
+import { visibleStays, type StayFilter } from "../../data/montana-stays";
 import { Tag } from "./Tag";
 
 const meta = {
@@ -26,14 +25,40 @@ const filters = [
 
 function StayFiltersDemo() {
   const [filter, setFilter] = useState<StayFilter>("all");
+  const stays = visibleStays(filter);
+  const sections = filter === "all"
+    ? [
+        { title: "Cabins in Montana", items: stays.filter((stay) => stay.section === "cabins") },
+        { title: "Fire lookouts & cabins", items: stays.filter((stay) => stay.section === "more") },
+      ]
+    : [{ title: filter === "cabin" ? "Cabins in Montana" : "Fire lookouts", items: stays }];
+
   return (
-    <MontanaStayGallery filter={filter}>
+    <section aria-label="Montana stay filters" style={{ maxWidth: "calc(var(--spacing) * 256)", marginInline: "auto", color: "var(--color-text)", fontFamily: "var(--font-type-body-copy-14pt-regular)" }}>
       <div role="group" aria-label="Filter stays" style={{ display: "flex", flexWrap: "wrap", gap: "calc(var(--spacing) * 3)" }}>
         {filters.map(({ value, label }) => (
           <Tag key={value} appearance="filter" selected={filter === value} onActivate={() => setFilter(value)}>{label}</Tag>
         ))}
       </div>
-    </MontanaStayGallery>
+      <p role="status" aria-live="polite" style={{ color: "var(--color-text-secondary)", marginBlock: "calc(var(--spacing) * 3)" }}>
+        {stays.length} stays
+      </p>
+      {sections.map(({ title, items }) => (
+        <section key={title} aria-label={title} style={{ marginBlock: "calc(var(--spacing) * 6)" }}>
+          <h2 style={{ fontSize: "var(--text-type-header-22pt-semibold)", fontWeight: "var(--font-weight-type-header-22pt-semibold)" }}>{title}</h2>
+          <ul style={{ listStyle: "none", padding: 0, display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, calc(var(--spacing) * 50)), 1fr))", gap: "calc(var(--spacing) * 6)", marginBlock: "calc(var(--spacing) * 4)" }}>
+            {items.map((stay) => (
+              <li key={stay.name}>
+                <img src={stay.photo} alt="" style={{ display: "block", width: "100%", aspectRatio: "4/3", objectFit: "cover", borderRadius: "var(--radius-lg)", marginBottom: "calc(var(--spacing) * 2)" }} />
+                {stay.name === "Rillway Cabin"
+                  ? <a href="https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2371-947">{stay.name}</a>
+                  : stay.name}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </section>
   );
 }
 

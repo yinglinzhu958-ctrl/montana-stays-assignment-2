@@ -11,7 +11,6 @@ export interface RadioButtonOption {
 }
 
 export interface RadioButtonProps extends Omit<InputHTMLAttributes<HTMLInputElement>, "type"> {
-  appearance?: "standard" | "airbnb";
   /** Figma: Orientation — the layout direction when used as a group (`items`). */
   orientation?: RadioButtonOrientation;
   /** For a single radio button, the text next to it; for a group, the group's title (legend). */
@@ -34,13 +33,12 @@ export interface RadioButtonProps extends Omit<InputHTMLAttributes<HTMLInputElem
  * the native radios that share the same name. ref points to the input for a single radio, or to the first input for a group.
  */
 export const RadioButton = forwardRef<HTMLInputElement, RadioButtonProps>(function RadioButton(
-  { orientation = "horizontal", appearance = "standard", label, items, selected, defaultSelected, onSelectedChange, className, children, id: idProp, name: nameProp, disabled, ...rest },
+  { orientation = "horizontal", label, items, selected, defaultSelected, onSelectedChange, className, children, id: idProp, name: nameProp, disabled, ...rest },
   ref,
 ) {
   const autoId = useId();
   const [inner, setInner] = useState(defaultSelected ?? "");
   const current = selected ?? inner;
-  const appearanceClass = appearance === "airbnb" ? "ds-radiobutton--airbnb" : undefined;
 
   if (items) {
     const name = nameProp ?? autoId;
@@ -48,7 +46,7 @@ export const RadioButton = forwardRef<HTMLInputElement, RadioButtonProps>(functi
       if (selected === undefined) setInner(value);
       onSelectedChange?.(value);
     };
-    const classes = ["ds-radiobutton", "ds-radiobutton--group", `ds-radiobutton--${orientation}`, appearanceClass, className]
+    const classes = ["ds-radiobutton", "ds-radiobutton--group", `ds-radiobutton--${orientation}`, className]
       .filter(Boolean)
       .join(" ");
     return (
@@ -86,7 +84,7 @@ export const RadioButton = forwardRef<HTMLInputElement, RadioButtonProps>(functi
 
   const id = idProp ?? autoId;
   const text = label ?? children;
-  const classes = ["ds-radiobutton", `ds-radiobutton--${orientation}`, appearanceClass, className].filter(Boolean).join(" ");
+  const classes = ["ds-radiobutton", `ds-radiobutton--${orientation}`, className].filter(Boolean).join(" ");
   return (
     <span className={classes} data-testid="ds-radiobutton">
       <input ref={ref} id={id} type="radio" name={nameProp} className="ds-radiobutton__field" disabled={disabled} {...rest} />
