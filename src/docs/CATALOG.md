@@ -1,9 +1,9 @@
-<!-- @ds-generated b781388c9703ae3f — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated c5dbbce0c1ca80a2 — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 72b81c78ecdb875ba2e3ebc8a6f373994a132fecd8618650efa71efbb77a9844; Tokens: bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7
+Schema: 1; Inventory: 64abccdf0ed6ca90f063acca6533199c2e1a6cfb96d63565cc986f41d5911643; Tokens: bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -573,12 +573,12 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 Role: A text link. Use it only to go to another page — to run an action, use Button.
 Import: `import { Link } from "@/components/Link"`
 Source: `src/components/Link/index.ts`
-Status: starter; API: supported; Page use: full public API; Auto checks: not_run
-Reason: Starter part, unchanged
-Behavior/structure/API: starter; Visual: starter
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
-- `variant?: LinkVariant`; default: `"default"`; Figma: Variant — `inline` is a link inside a sentence (always underlined).
+- `variant?: LinkVariant`; default: `"default"`; The footer variant uses the typography of the final desktop footer instances.
 - `size?: LinkSize`; default: `"md"`; Figma: Size
 - `disabled?: boolean`; default: `false`; Figma: Disabled — removes `href` so the link does not go anywhere.
 - `external?: boolean`; default: `false`; Figma: External — opens in a new window and tells screen readers that it does.
@@ -589,7 +589,7 @@ Native attributes: `AnchorHTMLAttributes<HTMLAnchorElement>`. Not every event or
 Types:
 ````ts
 export type LinkSize = "sm" | "md";
-export type LinkVariant = "default" | "inline";
+export type LinkVariant = "default" | "inline" | "footer";
 ````
 
 Notes written in the code (not proof of review):
@@ -598,9 +598,9 @@ Notes written in the code (not proof of review):
 > When disabled, it removes `href` and adds `aria-disabled`. `<a>` has no disabled attribute, so
 > changing only the class would still take you to the page when clicked.
 
-Review scope: `full public API and shipped states`
-Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"9f173f62eeda46e00879a04169e253ca60ed733bdb9a40abd07a84319c6b7206","cssHash":"b366b4d82603603d34e33c7733be2185ef0f163c1b6da7f22616a14a7a9b48bc","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"}`
+Review scope: `[{"props":{"variant":"footer","size":"md","disabled":false,"external":false},"states":["default","hover","active","focus"]}]`
+Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: FooterLabel, FocusFooter; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-03T20:12:45.978Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2309"}}`
+Versions: `{"codeHash":"ba1450fad078c3374a5c0482b00fc1075623c3e882128888a598c7302d50049f","cssHash":"b8114ab163454695c8777a8beb5f1c6a561ff8a8f5847b5d9f9f8a9e53d683a6","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Loading
