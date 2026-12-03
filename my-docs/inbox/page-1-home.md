@@ -1,82 +1,38 @@
 # My website plan — Home
 
-Assignment 2 – Final Desktop Screens, 1440 × 1826 desktop. Proposed route `/`. [Open the Figma frame](https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2371-726).
+Teacher-layout revision 1. Desktop 1440 × 3367, route `/`. The editable frame is on Assignment 2 – Final Desktop Screens in Airbnb (Copy). [Open the Figma frame](https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2371-726).
 
-A full-width Rillway Cabin exterior photo carries the Explore Montana heading and the expanded search bar. Category chips and two rows of four stay cards follow.
+## Content and prototype behavior
 
-## Component Usage List
+The hero reads “Start your trip to Montana”. Four past stays are in a horizontal scrolling strip. All stays shows 12. Cabins shows Rillway, Ninko, Schnaus, Kenck and Miller. Fire lookouts shows Garnet Mountain, Mission and Big Creek Baldy. Lodges shows Lake McDonald, Many Glacier, Cedar Hall and Ptarmigan Trail. Figma uses editable category variables to change selected chip paint and listing visibility. The Tag Stay Filters story uses the same 12 records. The first card opens Listing Detail.
 
-| Section or content | Airbnb UI Kit component | Source variant | Instance | Position and size (px) |
+The linked booking is December 12–17, 2026, one guest and five nights. Five nights at $500, less a $300 discount, plus $200 cleaning and $0 service, total $2,400. Prices, availability, reviews and lodging records are classroom demo data.
+
+## Component usage list
+
+This inventory comes from the revised Figma frame. Coordinates are in the desktop frame's local space. Composite sections contain editable instances of the listed kit parts.
+
+| Section | Kit component and variant | Node | Position | Size |
 |---|---|---|---|---|
-| Type= Main Navigation | Navigation | Type= Main Navigation | `2371:728` | (0, 0), 1440 × 81 |
-| Montana hero photo | Card | Card type= Default Card | `2371:737` | (0, 81), 1440 × 424 |
-| Explore Montana | Callouts | Type=Property Highlight | `2371:738` | (56, 178), 349 × 90 |
-| Type= Expanded Stays Navigation | Navigation | Type= Expanded Stays Navigation | `2371:739` | (80, 374), 1280 × 64 |
-| Cabins in Montana | Callouts | Type=Property Highlight | `2371:740` | (54, 537), 349 × 75 |
-| All stays | Chips | State=Selected | `2371:741` | (78, 611), 84 × 40 |
-| Cabins | Chips | State=Default | `2371:742` | (174, 611), 74 × 40 |
-| More stays | Chips | State=Default | `2371:743` | (260, 611), 101 × 40 |
-| Rillway Cabin | Card | Card type= Default Card | `2371:727` | (78, 675), 303 × 387 |
-| Ninko Cabin | Card | Card type= Default Card | `2371:729` | (405, 675), 303 × 387 |
-| Schnaus Cabin | Card | Card type= Default Card | `2371:730` | (732, 675), 303 × 387 |
-| Kenck Cabin | Card | Card type= Default Card | `2371:731` | (1059, 675), 303 × 387 |
-| Fire lookouts & cabins | Callouts | Type=Property Highlight | `2371:732` | (54, 1103), 349 × 75 |
-| Garnet Mountain Lookout | Card | Card type= Default Card | `2371:733` | (78, 1178), 303 × 387 |
-| Mission Lookout | Card | Card type= Default Card | `2371:734` | (405, 1178), 303 × 387 |
-| Big Creek Baldy Lookout | Card | Card type= Default Card | `2371:735` | (732, 1178), 303 × 387 |
-| Miller Cabin | Card | Card type= Default Card | `2371:736` | (1059, 1178), 303 × 387 |
-| Explore Montana | Callouts | Type=Property Highlight | `2377:2629` | (80, 1685), 300 × 27 |
-| Plan your stay | Callouts | Type=Property Highlight | `2377:2637` | (570, 1685), 300 × 27 |
-| Guest resources | Callouts | Type=Property Highlight | `2377:2645` | (1060, 1685), 300 × 27 |
-| Browse cabin stays | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2632` | (80, 1728), 132 × 17 |
-| Rillway Cabin visitor guide | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2640` | (570, 1728), 178 × 17 |
-| Airbnb Help Center | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2648` | (1060, 1728), 130 × 17 |
-| View Rillway Cabin | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2634` | (80, 1761), 128 × 17 |
-| Montana cabins on Airbnb | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2642` | (570, 1761), 178 × 17 |
-| Recreation.gov | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2650` | (1060, 1761), 103 × 17 |
+| Navigation | Navigation / Type= Main Navigation | `2371:728` | 0, 0 | 1440 × 81 |
+| Montana hero photo | Card / Card type= Default Card | `2371:737` | 0, 81 | 1440 × 426 |
+| Callouts | Callouts / Type=Property Highlight | `2371:738` | 56, 132 | 750 × 87 |
+| Explore Montana · services | Callout Icons / Type=Diamond; Callouts / Type=Property Highlight; Property Type Options / Type=house; Property Type Options / Type=Hotel; Callout Icons / Type=Clock; Callout Icons / Type=Tags | `2429:945` | 80, 236 | 666 × 100 |
+| Navigation | Navigation / Type= Expanded Stays Navigation | `2371:739` | 80, 363 | 1280 × 64 |
+| Your reservations · horizontal scroll | Callouts / Type=Property Highlight; Card / Card type= Default Card | `2432:3230` | 80, 585 | 1360 × 164 |
+| Callouts | Callouts / Type=Property Highlight | `2371:740` | 56, 805 | 349 × 75 |
+| Stay categories | Chips / State=Selected; Chips / State=Default | `2429:1047` | 80, 884 | 440 × 40 |
+| Stay gallery · 12 listings | Card / Card type= Default Card | `2429:1050` | 78, 945 | 1284 × 1241 |
+| Footer · inspiration and travel resources | Callouts / Type=Property Highlight; Underline Tabs / State=Default, Line=On, Icon=Off; Underline Tabs / State=Default, Line=Off, Icon=Off; Links / State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2429:3251` | 0, 2267 | 1440 × 1100 |
 
-## Visible copy
+## New components added
 
-- **Navigation** · Become a Host
-- **Callouts** · Explore Montana · Cabins, forest stays and fire lookouts.
-- **Navigation** · Where · Search destinations · Check-in · Add dates · Check-out · Add dates · Who · Add guests
-- **Callouts** · Cabins in Montana
-- **Chips** · All stays
-- **Chips** · Cabins
-- **Chips** · More stays
-- **Card** · Rillway Cabin · Entire cabin · Dec 12 - 17 · $440 night · 4.91
-- **Card** · Ninko Cabin · Flathead National Forest · Dec 18 - 21 · $125 night · 4.82
-- **Card** · Schnaus Cabin · Flathead National Forest · Dec 21 - 24 · $145 night · 4.87
-- **Card** · Kenck Cabin · Forest cabin · Dec 26 - 29 · $120 night · 4.85
-- **Callouts** · Fire lookouts & cabins
-- **Card** · Garnet Mountain Lookout · Gallatin Gateway, Montana · Availability varies · $65 night · 4.61
-- **Card** · Mission Lookout · Swan Lake, Montana · Availability varies · $45 night · 4.83
-- **Card** · Big Creek Baldy Lookout · Libby, Montana · Availability varies · $55 night · 4.63
-- **Card** · Miller Cabin · Townsend, Montana · Availability varies · $45 night · 4.37
-- **Callouts** · Explore Montana
-- **Callouts** · Plan your stay
-- **Callouts** · Guest resources
-- **Links** · Browse cabin stays
-- **Links** · Rillway Cabin visitor guide
-- **Links** · Airbnb Help Center
-- **Links** · View Rillway Cabin
-- **Links** · Montana cabins on Airbnb
-- **Links** · Recreation.gov
+None. Section containers arrange existing kit instances.
 
-## Prototype behavior
+## Design token gaps
 
-The Rillway Cabin card opens Listing Detail. The search, category chips and other listings show the browse view. Further search and filtering behavior requires page review.
+The kit has no local numeric page-spacing scale for these frame coordinates. The target is the instructor's 1440 px reference. Footer social destinations use text labels. Prototype-only variables store interaction state.
 
-The footer links lead to the two browse screens and four external travel resources. A same-screen link scrolls to its corresponding section.
+## References
 
-## New Components Added
-
-None. The screen uses existing Kit instances.
-
-## Design Token Gaps
-
-The file exposes no local numeric variables for page spacing. The layout measurements above document the frame reference. Instance styles and source paints supply the visual treatments.
-
-## Content sources
-
-[Garnet Mountain](https://www.recreation.gov/camping/campgrounds/234334), [Mission](https://www.recreation.gov/camping/campgrounds/234360), [Big Creek Baldy](https://www.recreation.gov/camping/campgrounds/234399), [Miller Cabin](https://www.recreation.gov/camping/campgrounds/253500). Dates, prices and review figures are classroom demo data.
+[Instructor-layout design plan](../../docs/plans/pages/MontanaDesktopDesign.md) · [Rillway Cabin](https://www.recreation.gov/camping/campgrounds/234565) · [Lodge image sources](../../my-assets/images/README.md)

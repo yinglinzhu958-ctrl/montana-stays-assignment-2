@@ -1,82 +1,42 @@
 # My website plan — Listing Detail
 
-Assignment 2 – Final Desktop Screens, 1440 × 2030 desktop. Proposed route `/listing/rillway-cabin`. [Open the Figma frame](https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2371-947).
+Teacher-layout revision 1. Desktop 1440 × 3601, route `/listing/rillway-cabin`. The editable frame is on Assignment 2 – Final Desktop Screens in Airbnb (Copy). [Open the Figma frame](https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2371-947).
 
-The title leads into a 1280 × 568 five-image gallery. Cabin capacity, setting, amenities, preparation and sleeping arrangements form a left reading column beside the reservation card.
+## Content and prototype behavior
 
-## Component Usage List
+Rillway Cabin has one bunk room with three sets of bunk beds. The gallery has one lead image plus four secondary views. The two sleep cards illustrate the same room. Save toggles the local wishlist state. Reserve opens Booking Confirmation. The header logo goes Home. Share, Show all photos and the description disclosure are presentation controls in the desktop reference.
 
-| Section or content | Airbnb UI Kit component | Source variant | Instance | Position and size (px) |
+The linked booking is December 12–17, 2026, one guest and five nights. Five nights at $500, less a $300 discount, plus $200 cleaning and $0 service, total $2,400. Prices, availability, reviews and lodging records are classroom demo data.
+
+## Component usage list
+
+This inventory comes from the revised Figma frame. Coordinates are in the desktop frame's local space. Composite sections contain editable instances of the listed kit parts.
+
+| Section | Kit component and variant | Node | Position | Size |
 |---|---|---|---|---|
-| Type= Main Navigation | Navigation | Type= Main Navigation | `2371:949` | (0, 0), 1440 × 81 |
-| Rillway Cabin | Callouts | Type=Property Highlight | `2371:955` | (56, 101), 349 × 75 |
-| Rillway Cabin — exterior | Card | Card type= Default Card | `2371:950` | (80, 187), 640 × 568 |
-| Rillway Cabin — from road | Card | Card type= Default Card | `2371:959` | (728, 187), 312 × 280 |
-| Rillway Cabin — bunk beds | Card | Card type= Default Card | `2371:953` | (1048, 187), 312 × 280 |
-| Rillway Cabin — side | Card | Card type= Default Card | `2371:960` | (728, 475), 312 × 280 |
-| Rillway Cabin — fireplace | Card | Card type= Default Card | `2371:954` | (1048, 475), 312 × 280 |
-| Entire cabin in Townsend, Montana | Callouts | Type=Property Highlight | `2371:951` | (136, 821), 640 × 107 |
-| You won’t be charged yet | Card | Card type= Reservation Card | `2371:948` | (907, 834), 373 × 532 |
-| Beside Deep Creek | Callouts | Type=Property Highlight | `2377:2616` | (136, 956), 640 × 107 |
-| What this place offers | Callouts | Type=Property Highlight | `2371:952` | (136, 1091), 640 × 90 |
-| Propane stove | Chips | State=Default | `2371:961` | (160, 1189), 123 × 40 |
-| Fireplace | Chips | State=Default | `2371:962` | (291, 1189), 89 × 40 |
-| Vault toilet | Chips | State=Default | `2371:963` | (388, 1189), 99 × 40 |
-| Before you go | Callouts | Type=Property Highlight | `2371:957` | (136, 1283), 640 × 107 |
-| Where you’ll sleep | Callouts | Type=Property Highlight | `2371:956` | (136, 1418), 349 × 75 |
-| 3 sets of bunk beds | Card | Card type= Sleep Card | `2371:958` | (160, 1501), 319 × 268 |
-| Explore Montana | Callouts | Type=Property Highlight | `2377:2654` | (80, 1889), 300 × 27 |
-| Plan your stay | Callouts | Type=Property Highlight | `2377:2658` | (570, 1889), 300 × 27 |
-| Guest resources | Callouts | Type=Property Highlight | `2377:2662` | (1060, 1889), 300 × 27 |
-| Browse cabin stays | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2655` | (80, 1932), 132 × 17 |
-| Rillway Cabin visitor guide | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2659` | (570, 1932), 178 × 17 |
-| Airbnb Help Center | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2663` | (1060, 1932), 130 × 17 |
-| View Rillway Cabin | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2656` | (80, 1965), 128 × 17 |
-| Montana cabins on Airbnb | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2660` | (570, 1965), 178 × 17 |
-| Recreation.gov | Links | State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2377:2664` | (1060, 1965), 103 × 17 |
+| Header · Main Navigation | Navigation / Type= Main Navigation | `2371:949` | 0, 0 | 1440 × 81 |
+| Rillway Cabin · Property Highlight | Callouts / Type=Property Highlight | `2371:955` | 56, 98 | 349 × 75 |
+| Share and save | Secondary Buttons / State=Default, Size=Small, Icon=Off | `2429:4431` | 1205, 124 | 108 × 20 |
+| Photo gallery · five views of Rillway Cabin | Card / Card type= Default Card | `2375:731` | 80, 187 | 1280 × 568 |
+| Show all photos | Secondary Buttons / State=Default, Size=Small, Icon=Off | `2429:4436` | 1177, 686 | 148 × 48 |
+| About this stay · Property Highlight | Callouts / Type=Property Highlight | `2371:951` | 136, 831 | 640 × 107 |
+| Booking · Reservation Card | Card / Card type= Reservation Card | `2371:948` | 907, 835 | 373 × 532 |
+| Guest favourite · stay rating | Callout Icons / Type=Diamond; Callouts / Type=Property Highlight | `2429:4443` | 160, 947 | 614 × 91 |
+| Cabin highlights and host | Callout Icons / Type=Diamond; Callouts / Type=Property Highlight; Property Type Options / Type=house; Callout Icons / Type=Tags; Callout Icons / Type=Clock; Property Type Options / Type=Guesthouse | `2429:4482` | 160, 1063 | 620 × 280 |
+| About Rillway Cabin | Callouts / Type=Property Highlight; Secondary Buttons / State=Default, Size=Small, Icon=Off | `2429:4622` | 160, 1496 | 652 × 241 |
+| Where you’ll sleep · Property Highlight | Callouts / Type=Property Highlight | `2371:956` | 136, 1864 | 349 × 75 |
+| Bunk room · Sleep Card | Card / Card type= Sleep Card | `2371:958` | 160, 1942 | 319 × 268 |
+| Bunk arrangement · Sleep Card | Card / Card type= Sleep Card | `2429:4654` | 492, 1942 | 319 × 268 |
+| Footer · inspiration and travel resources | Callouts / Type=Property Highlight; Underline Tabs / State=Default, Line=On, Icon=Off; Underline Tabs / State=Default, Line=Off, Icon=Off; Links / State=Default, Size=Medium, Type=Subtle Link, Icon=Off | `2429:3876` | 0, 2501 | 1440 × 1100 |
 
-## Visible copy
+## New components added
 
-- **Navigation** · Anywhere · Any week · Add guests · Become a Host
-- **Callouts** · Rillway Cabin
-- **Callouts** · Entire cabin in Townsend, Montana · Up to 6 guests · 1 bunk room · 3 sets of bunk beds · ★ 4.91 · 110 reviews
-- **Card** · You won’t be charged yet · $500 × 5 nights · Long stay discount · Cleaning fee · Service fee · Total before taxes · $2,500 · -$300 · $200 · $0 · $2,400 · $500 · $440 · night · 4.91 · 110 reviews · 1 guest · 12/12/2026 · 12/17/2026 · GUESTS · CHECK-IN · CHECKOUT · Reserve
-- **Callouts** · Beside Deep Creek · Stay in a rustic log cabin in Helena–Lewis and Clark National Forest. A fireplace insert warms the cabin.
-- **Callouts** · What this place offers · No electricity or running water.
-- **Chips** · Propane stove
-- **Chips** · Fireplace
-- **Chips** · Vault toilet
-- **Callouts** · Before you go · Bring drinking water, bedding and propane for the stove. The cabin has no indoor plumbing.
-- **Callouts** · Where you’ll sleep
-- **Card** · 3 sets of bunk beds · Bunk room
-- **Callouts** · Explore Montana
-- **Callouts** · Plan your stay
-- **Callouts** · Guest resources
-- **Links** · Browse cabin stays
-- **Links** · Rillway Cabin visitor guide
-- **Links** · Airbnb Help Center
-- **Links** · View Rillway Cabin
-- **Links** · Montana cabins on Airbnb
-- **Links** · Recreation.gov
+None. Section containers arrange existing kit instances.
 
-## Prototype behavior
+## Design token gaps
 
-Reserve opens Booking Confirmation. Its original gradient variant uses default 72:1400 and hover 72:1401. The logo returns Home. Dates, guests and fees display the demo values.
+The kit has no local numeric page-spacing scale for these frame coordinates. The target is the instructor's 1440 px reference. Footer social destinations use text labels. Prototype-only variables store interaction state.
 
-Use the original radial gradient paints and transforms on Reserve.
+## References
 
-Five nights at $500 give a $2,500 subtotal. The $300 discount reduces the nightly price to $440. Adding $200 cleaning and $0 service gives $2,400.
-
-The footer links lead to the two browse screens and four external travel resources. A same-screen link scrolls to its corresponding section.
-
-## New Components Added
-
-None. The screen uses existing Kit instances.
-
-## Design Token Gaps
-
-The file exposes no local numeric variables for page spacing. The layout measurements above document the frame reference. Instance styles and source paints supply the visual treatments.
-
-## Content sources
-
-[Rillway Cabin photos and amenities](https://www.recreation.gov/camping/campgrounds/234565). Dates, prices and review figures are classroom demo data.
+[Instructor-layout design plan](../../docs/plans/pages/MontanaDesktopDesign.md) · [Rillway Cabin](https://www.recreation.gov/camping/campgrounds/234565) · [Lodge image sources](../../my-assets/images/README.md)
