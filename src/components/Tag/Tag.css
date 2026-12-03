@@ -102,16 +102,23 @@
   background: var(--color-text);
 }
 
-.ds-tag__filter[aria-pressed="true"] .ds-tag__chip-face {
-  border-color: var(--color-bg);
+.ds-tag__filter .ds-tag__chip-face {
   background: var(--color-bg);
   color: var(--color-text);
+}
+
+.ds-tag__filter[aria-pressed="true"] .ds-tag__chip-face {
+  background: var(--color-text);
+  color: var(--color-bg);
+  border-color: var(--color-text);
 }
 
 .ds-tag__filter:hover .ds-tag__chip-face,
 .ds-tag__filter:active .ds-tag__chip-face,
 .ds-tag__filter:focus-visible .ds-tag__chip-face {
   border-color: var(--color-bg);
+  background: var(--color-text);
+  color: var(--color-bg);
 }
 
 .ds-tag__filter:active .ds-tag__chip-face {
@@ -121,9 +128,4 @@
 .ds-tag__filter:focus-visible {
   outline: var(--border-width-thin) solid var(--color-bg);
   outline-offset: var(--border-width-thick);
-}
-
-.ds-tag__filter:focus-visible .ds-tag__chip-face {
-  background: var(--color-text);
-  color: var(--color-bg);
 }

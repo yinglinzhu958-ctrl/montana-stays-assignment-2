@@ -1,7 +1,7 @@
 ---
 kind: component
 component: Tag
-revision: 2
+revision: 5
 status: approved
 source_kind: figma
 source_url: https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=234-2568
@@ -17,6 +17,17 @@ open_questions: 0
 Assignment 2 – Final Desktop Screens uses static category labels on Home and informational amenity labels on Listing Detail. Main instances are All stays (2371:741), Cabins (2371:742), and Propane stove (2371:961). All three have no Figma prototype reaction. The student requested live filtering when Cabins is activated. The website will add this interaction to the existing Figma appearance. Detail amenities remain informational. The design-system workflow R01–R09 applies.
 
 ## Source variants and tokens
+
+### Revision 5: Home filter colors from the instructor's example
+
+The instructor's Home example (testing Airbnb UI Kit, frame 389:2752) identifies Hotels as selected. The student's screenshot of Stay in Seoul shows a dark selected pill with white text and white unselected pills with dark text and a thin light-gray edge. The student requested the same two resting appearances for the three Montana filters. The screenshot establishes appearance; the instructor file's variable bindings and interactive variants could not be inspected. The original kit measurements below describe the student's copy. For the Home filters, the following mappings supersede its two resting paint combinations.
+
+| Home filter | Fill | Label | Stroke |
+|---|---|---|---|
+| Selected | Existing near-black text token | Existing white page token | Near-black, continuous with the fill |
+| Unselected | Existing white page token | Existing near-black text token | Existing default border token, 1 px |
+
+Use the original three Chips instances on Home in Airbnb (Copy) and bind their instance paints. Apply the two resting combinations to the existing Storybook filter appearance. Preserve the Home positions, kit geometry, Detail amenity styling and the real 8/5/3/8 listing behavior. Keep the copy's source hover, pressed and keyboard-focus treatments when those states are active; the screenshot provides no evidence to replace them. Mouse-out and blur must restore the correct persistent selection. The earlier white-on-white focus-ring review remains an open visual issue independently of the resting colors. Verify both resting states after a label click, keyboard activation and reset, and ask for student review.
 
 | Variant | Node | Exact treatment |
 |---|---|---|
