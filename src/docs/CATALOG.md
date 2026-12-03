@@ -1,9 +1,9 @@
-<!-- @ds-generated d79bc50b78261679 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated 5f0ee583bfb4dc41 — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 051d60a430725651638e515bd7d6993d718a3d40c6b5f833c226c9392b461fbf; Tokens: bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7
+Schema: 1; Inventory: eef10edd6086509772b0c923e4480aeb6d900b6de27331238dde09d8c2c03c63; Tokens: bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -1280,11 +1280,15 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 Role: Category or filter label. If it can be removed (dismissible), a × button follows the text. Only the ×, not the whole tag, is a button, so pressing the tag and removing it never get mixed up.
 Import: `import { Tag } from "@/components/Tag"`
 Source: `src/components/Tag/index.ts`
-Status: starter; API: supported; Page use: full public API; Auto checks: not_run
-Reason: Starter part, unchanged
-Behavior/structure/API: starter; Visual: starter
+Status: failed; API: supported; Page use: blocked; Auto checks: not_run
+Reason: Human review rejected
+Behavior/structure/API: failed; Visual: failed
 
 ### Public props (! = required, ? = optional)
+- `appearance?: "standard" | "filter" | "amenity"`; default: `"standard"`; Filter chips are controlled by the surrounding listing gallery.
+- `selected?: boolean`; default: `false`
+- `onActivate?: () => void`; default: `unknown`; event
+- `disabled?: boolean`; default: `unknown`
 - `tone?: TagTone`; default: `"neutral"`; Figma: Tone
 - `size?: TagSize`; default: `"md"`; Figma: Size
 - `dismissible?: boolean`; default: `false`; Figma: Dismissible — adds a remove button.
@@ -1305,9 +1309,9 @@ Notes written in the code (not proof of review):
 > Category or filter label. If it can be removed (dismissible), a × button follows the text.
 > Only the ×, not the whole tag, is a button, so pressing the tag and removing it never get mixed up.
 
-Review scope: `full public API and shipped states`
-Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"6942312f4c3e594dccfb359cd3a1a35588dcb9cd3817995dc4db473ba9b3a74b","cssHash":"a409b276e70a6b728991eadcc194764fd530b1abfbb1002bad4971885d816292","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"}`
+Review scope: `[]`
+Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: CabinFilter, SelectedFilter, CabinAmenity; appearance:true, pointer:false, keyboard:true; On the white background, I could not see the Cabins hover border or keyboard focus ring clearly. I could see the button shrink when pressed. Tab and Enter filtered the list from 8 stays to 5.","reviewedAt":"2026-12-03T18:33:31.801Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=234-2568"}}`
+Versions: `{"codeHash":"ad556807e6bbbc5525731be0790984243a6097832d61b09f05ab28511a957bc2","cssHash":"9024a0cfb5bf14e27e731c903a4b8862d56a927c396e5613b9e4141706623dd9","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
 ## Text
