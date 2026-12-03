@@ -66,3 +66,64 @@
   outline: var(--border-width-thick) solid var(--color-primary);
   outline-offset: var(--border-width-thin);
 }
+
+.ds-tag--chip {
+  padding: 0;
+  border: 0;
+  min-height: 0;
+  background: transparent;
+  font-family: var(--font-type-body-copy-14pt-regular);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  line-height: normal;
+}
+
+.ds-tag__filter {
+  display: inline-flex;
+  padding: 0;
+  border: 0;
+  border-radius: calc(var(--spacing) * 12.5);
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.ds-tag__chip-face {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(var(--spacing) * 10);
+  min-width: calc(var(--spacing) * 14.75);
+  padding-inline: calc(var(--spacing) * 3.5 - var(--border-width-thin));
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: calc(var(--spacing) * 12.5);
+  color: var(--color-bg);
+  background: var(--color-text);
+}
+
+.ds-tag__filter[aria-pressed="true"] .ds-tag__chip-face {
+  border-color: var(--color-bg);
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+.ds-tag__filter:hover .ds-tag__chip-face,
+.ds-tag__filter:active .ds-tag__chip-face,
+.ds-tag__filter:focus-visible .ds-tag__chip-face {
+  border-color: var(--color-bg);
+}
+
+.ds-tag__filter:active .ds-tag__chip-face {
+  transform: scale(calc(53 / 59));
+}
+
+.ds-tag__filter:focus-visible {
+  outline: var(--border-width-thin) solid var(--color-bg);
+  outline-offset: var(--border-width-thick);
+}
+
+.ds-tag__filter:focus-visible .ds-tag__chip-face {
+  background: var(--color-text);
+  color: var(--color-bg);
+}

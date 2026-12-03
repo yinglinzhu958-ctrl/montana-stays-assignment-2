@@ -7,6 +7,11 @@ export type TagTone = "neutral" | "info" | "success" | "warning" | "danger";
 export type TagSize = "sm" | "md";
 
 export interface TagProps extends HTMLAttributes<HTMLSpanElement> {
+  /** Filter chips are controlled by the surrounding listing gallery. */
+  appearance?: "standard" | "filter" | "amenity";
+  selected?: boolean;
+  onActivate?: () => void;
+  disabled?: boolean;
   /** Figma: Tone */
   tone?: TagTone;
   /** Figma: Size */
@@ -27,12 +32,26 @@ export interface TagProps extends HTMLAttributes<HTMLSpanElement> {
  * Only the ×, not the whole tag, is a button, so pressing the tag and removing it never get mixed up.
  */
 export const Tag = forwardRef<HTMLSpanElement, TagProps>(function Tag(
-  { tone = "neutral", size = "md", dismissible = false, icon, onDismiss, dismissLabel, className, children, ...rest },
+  { appearance = "standard", selected = false, onActivate, disabled, tone = "neutral", size = "md",
+    dismissible = false, icon, onDismiss, dismissLabel, className, children, ...rest },
   ref,
 ) {
   const t = useText();
   const [gone, setGone] = useState(false);
   if (gone) return null;
+
+  if (appearance !== "standard") {
+    const face = <span className="ds-tag__chip-face">{children}</span>;
+    return (
+      <span ref={ref} data-testid="ds-tag" className={["ds-tag", "ds-tag--chip", className].filter(Boolean).join(" ")} {...rest}>
+        {appearance === "filter" ? (
+          <button className="ds-tag__filter" type="button" aria-pressed={selected} disabled={disabled} onClick={onActivate}>
+            {face}
+          </button>
+        ) : face}
+      </span>
+    );
+  }
 
   const classes = [
     "ds-tag",
