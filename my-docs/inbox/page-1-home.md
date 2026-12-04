@@ -17,7 +17,7 @@ This inventory comes from the revised Figma frame. Coordinates are in the deskto
 | Navigation | Navigation / Type= Main Navigation | `2371:728` | 0, 0 | 1440 × 81 |
 | Montana hero photo | Card / Card type= Default Card | `2371:737` | 0, 81 | 1440 × 426 |
 | Callouts | Callouts / Type=Property Highlight | `2371:738` | 56, 132 | 750 × 87 |
-| Explore Montana · services | Callout Icons / Type=Diamond; Callouts / Type=Property Highlight; Property Type Options / Type=house; Property Type Options / Type=Hotel; Callout Icons / Type=Clock; Callout Icons / Type=Tags | `2429:945` | 80, 236 | 666 × 100 |
+| Explore Montana · services | Callout Icons / Type=Diamond; Callouts / Type=Property Highlight; Property Type Options / Type=house; Property Type Options / Type=Hotel; Callout Icons / Type=Clock; Callout Icons / Type=Tags | `2429:945` | 80, 236 | 666 × 83 |
 | Navigation | Navigation / Type= Expanded Stays Navigation | `2371:739` | 80, 363 | 1280 × 64 |
 | Your reservations · horizontal scroll | Callouts / Type=Property Highlight; Card / Card type= Default Card | `2432:3230` | 80, 585 | 1360 × 164 |
 | Callouts | Callouts / Type=Property Highlight | `2371:740` | 56, 805 | 349 × 75 |
