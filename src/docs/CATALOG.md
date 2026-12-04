@@ -1,9 +1,9 @@
-<!-- @ds-generated a96179ca492fc8a1 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated 3f859e907b69b12a — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 569f2b0449e7b0eb50b5ad4960f42944ffc9013086ef3c36b727a7d5147b1770; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
+Schema: 1; Inventory: 62b57aeb42b37f737093cd62533cb91289ad9451c7c920d19e51f2739355071f; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -139,8 +139,8 @@ export type ButtonVariant = "primary" | "secondary" | "outline" | "tertiary";
 export interface ReservationLink extends AnchorHTMLAttributes<HTMLAnchorElement> { href: string; }
 ````
 
-Review scope: `[{"props":{"variant":"primary","size":"m","hasIcon":false,"linkAppearance":"backToStays","type":"button"},"states":["default","hover","active","focus"]}]`
-Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: BackToStays; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-04T08:31:44.019Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2188"}}`
+Review scope: `[{"props":{"variant":"primary","size":"m","hasIcon":false,"linkAppearance":"backToStays","type":"button"},"states":["default","hover","active","focus"]},{"props":{"variant":"primary","size":"m","hasIcon":false,"linkAppearance":"reserve","type":"button"},"states":["default","hover","active","focus"]}]`
+Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: BackToStays, Reserve; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-04T08:39:33.551Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2188"}}`
 Versions: `{"codeHash":"0123937e26d9b186d9d02cf47624c8c28f83cd4848e8e7edcfc53ac1660a31e7","cssHash":"e4af230625793c9889765f1d160cfcfe1489f020dc9d345e31a87a3bc810449c","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"}`
 Depends on: `pnpm-lock.yaml`
 

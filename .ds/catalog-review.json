@@ -362,10 +362,25 @@
             "active",
             "focus"
           ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "linkAppearance": "reserve",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
         }
       ],
-      "evidenceId": "Storybook: BackToStays; appearance:true, pointer:true, keyboard:true; ",
-      "reviewedAt": "2026-12-04T08:31:44.019Z",
+      "evidenceId": "Storybook: BackToStays, Reserve; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-04T08:39:33.551Z",
       "note": "",
       "checklist": [
         {
@@ -390,6 +405,17 @@
             "size": "m",
             "hasIcon": false,
             "linkAppearance": "backToStays",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Reserve",
+          "file": "src\\components\\Button\\AirbnbReserve.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "linkAppearance": "reserve",
             "type": "button"
           }
         }
@@ -643,6 +669,74 @@
           "decision": "approved",
           "codeHash": "aa4221795e29965a836fcd3296b2325a26d602cd853c61292c793c3d22e1fa22",
           "cssHash": "1d3b89a362983beba1322893043135e5616d9adb05c92d78a0be12a7e681a733",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
+        }
+      }
+    },
+    {
+      "component": "Button",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "ZHU Yinglin",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2188"
+        },
+        "scope": [
+          {
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "linkAppearance": "backToStays",
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: BackToStays; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-04T08:31:44.019Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "BackToStays",
+            "file": "src\\components\\Button\\AirbnbBackToStays.stories.tsx",
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "linkAppearance": "backToStays",
+              "type": "button"
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "0123937e26d9b186d9d02cf47624c8c28f83cd4848e8e7edcfc53ac1660a31e7",
+          "cssHash": "e4af230625793c9889765f1d160cfcfe1489f020dc9d345e31a87a3bc810449c",
           "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
         },
         "visual": {
