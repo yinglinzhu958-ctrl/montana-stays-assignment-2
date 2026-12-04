@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { expect, within } from "@storybook/test";
+import { expect, userEvent, within } from "@storybook/test";
+import { Button } from "../Button";
 import { bookingPanels } from "../../data/montana-booking-panels";
 import { Accordion } from "./Accordion";
 
@@ -29,5 +30,23 @@ export const BookingPanels: Story = {
     await expect(canvas.getByRole("region", { name: "1. Booking confirmed" })).toBeVisible();
     await expect(canvas.getByRole("button", { name: "2. Trip details" })).toHaveAttribute("aria-expanded", "false");
     await expect(canvas.getByRole("button", { name: "3. Before you go" })).toHaveAttribute("aria-expanded", "false");
+  },
+};
+
+export const BookingPanelsWithReturn: Story = {
+  args: {
+    presentation: "booking", items: bookingPanels, defaultOpen: ["confirmed"], align: "end", single: false,
+    contentItemId: "confirmed", children: <Button linkAppearance="backToStays" reservationLink={{ href: "/" }}>Back to stays</Button>,
+  },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const toggle = canvas.getByRole("button", { name: "1. Booking confirmed" });
+    await expect(canvas.getByRole("link", { name: "Back to stays" })).toHaveAttribute("href", "/");
+    await userEvent.click(toggle);
+    await expect(canvas.queryByRole("link", { name: "Back to stays" })).toBeNull();
+    toggle.focus();
+    await userEvent.keyboard("{Enter}");
+    await userEvent.tab();
+    await expect(canvas.getByRole("link", { name: "Back to stays" })).toHaveFocus();
   },
 };

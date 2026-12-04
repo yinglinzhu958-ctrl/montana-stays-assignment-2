@@ -1,10 +1,10 @@
 ---
 kind: tokens
-revision: 2
+revision: 3
 status: approved
 source_url: https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=8-297
 palette_hash: 91339daae7e659f28517a80b49a3599b5a495c160afb6f7f16824dccd4b75935
-content_hash: 4f41f51b29c0a5e949c4b08bc1f971722d49f8bcfa73d6e7c3e8a316c8f8d7ba
+content_hash: 195141fb8e52313a69406d1448e84d40e40664af4057f0cd722130ebc54eb8a4
 open_questions: 0
 ---
 
@@ -33,6 +33,7 @@ Source: Airbnb (Copy), imported 2026-12-03. Navigation bindings come from Main N
 | info | link | 239:3762 | #004CC4 | Proposed compatibility alias for DS-Starter's informational story, using the existing Kit blue. The Airbnb link role remains distinct in the design. |
 | border-subtle | background-muted | 8:297 | #EBEBEB | The main header search and account pills bind their outlines to this exact Figma paint. |
 | text-muted | text-tertiary | 8:297 | #717171 | Expanded search supporting labels use the imported tertiary text paint. |
+| footer-surface | neutral-01 | 239:3762 | #F7F7F7 | The approved MontanaDesktopSections footer uses this kit paint on frame 2429:3251. |
 <!-- token-mappings:end -->
 
 <!-- token-contrast:start -->

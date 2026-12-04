@@ -293,19 +293,66 @@
       "reviewer": "ZHU Yinglin",
       "source": {
         "kind": "figma",
-        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2378"
+        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2365-3002"
       },
       "scope": [
         {
-          "props": {},
+          "props": {
+            "presentation": "standard"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "presentation": "reservation"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "presentation": "receipt"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "presentation": "sleep"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "presentation": "pastStay"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "presentation": "serviceTile"
+          },
           "states": [
             "default",
             "focus"
           ]
         }
       ],
-      "evidenceId": "Storybook: RillwayListing, NinkoListing; appearance:true, keyboard:true; ",
-      "reviewedAt": "2026-12-04T08:58:32.124Z",
+      "evidenceId": "Storybook: RillwayListing, NinkoListing, Default, Reservation, Receipt, Sleep, PastStay, ServiceTile; appearance:true, keyboard:true; ",
+      "reviewedAt": "2026-12-04T10:02:44.987Z",
       "note": "",
       "checklist": [
         {
@@ -321,23 +368,69 @@
         {
           "story": "RillwayListing",
           "file": "src\\components\\Card\\AirbnbListingCard.stories.tsx",
-          "props": {}
+          "props": {
+            "presentation": "standard"
+          }
         },
         {
           "story": "NinkoListing",
           "file": "src\\components\\Card\\AirbnbListingCard.stories.tsx",
-          "props": {}
+          "props": {
+            "presentation": "standard"
+          }
+        },
+        {
+          "story": "Default",
+          "file": "src\\components\\Card\\Card.stories.tsx",
+          "props": {
+            "presentation": "standard"
+          }
+        },
+        {
+          "story": "Reservation",
+          "file": "src\\components\\Card\\MontanaCards.stories.tsx",
+          "props": {
+            "presentation": "reservation"
+          }
+        },
+        {
+          "story": "Receipt",
+          "file": "src\\components\\Card\\MontanaCards.stories.tsx",
+          "props": {
+            "presentation": "receipt"
+          }
+        },
+        {
+          "story": "Sleep",
+          "file": "src\\components\\Card\\MontanaCards.stories.tsx",
+          "props": {
+            "presentation": "sleep"
+          }
+        },
+        {
+          "story": "PastStay",
+          "file": "src\\components\\Card\\MontanaCards.stories.tsx",
+          "props": {
+            "presentation": "pastStay"
+          }
+        },
+        {
+          "story": "ServiceTile",
+          "file": "src\\components\\Card\\MontanaCards.stories.tsx",
+          "props": {
+            "presentation": "serviceTile"
+          }
         }
       ],
       "behavior": {
         "decision": "approved",
-        "codeHash": "22ea6729959564aa9440cd0d05f1b44ce3b4812cdda1e08e2341b37a1c918d5c",
-        "cssHash": "6da59c0c00945432f058e9b661ae7a803eaffb87ae3d5258391892e2c8c0ff88",
+        "codeHash": "7f177f432915be4961f02de09259649317b7e6916fbe54483a0ecd877be568dd",
+        "cssHash": "243f18b1e02d7dee15e62ffb2aae42eda95fde8fdfb8bb0a902f8a7343c62735",
         "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
       },
       "visual": {
         "decision": "approved",
-        "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
+        "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
       }
     },
     "Button": {
@@ -345,7 +438,7 @@
       "reviewer": "ZHU Yinglin",
       "source": {
         "kind": "figma",
-        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2188"
+        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2365-3002"
       },
       "scope": [
         {
@@ -354,6 +447,7 @@
             "size": "m",
             "hasIcon": false,
             "linkAppearance": "backToStays",
+            "presentation": "standard",
             "type": "button"
           },
           "states": [
@@ -369,6 +463,72 @@
             "size": "m",
             "hasIcon": false,
             "linkAppearance": "reserve",
+            "presentation": "standard",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "linkAppearance": "reserve",
+            "presentation": "save",
+            "type": "button",
+            "aria-pressed": false
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "linkAppearance": "reserve",
+            "presentation": "caption",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "linkAppearance": "reserve",
+            "presentation": "photoCaption",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "linkAppearance": "back",
+            "presentation": "standard",
             "type": "button"
           },
           "states": [
@@ -379,8 +539,8 @@
           ]
         }
       ],
-      "evidenceId": "Storybook: BackToStays, Reserve; appearance:true, pointer:true, keyboard:true; ",
-      "reviewedAt": "2026-12-04T08:39:33.551Z",
+      "evidenceId": "Storybook: BackToStays, FocusBackToStays, Reserve, SaveStay, ShareCaption, PhotoCaption, BackToListing; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-04T10:05:37.007Z",
       "note": "",
       "checklist": [
         {
@@ -405,6 +565,19 @@
             "size": "m",
             "hasIcon": false,
             "linkAppearance": "backToStays",
+            "presentation": "standard",
+            "type": "button"
+          }
+        },
+        {
+          "story": "FocusBackToStays",
+          "file": "src\\components\\Button\\AirbnbBackToStays.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "linkAppearance": "backToStays",
+            "presentation": "standard",
             "type": "button"
           }
         },
@@ -416,19 +589,69 @@
             "size": "m",
             "hasIcon": false,
             "linkAppearance": "reserve",
+            "presentation": "standard",
+            "type": "button"
+          }
+        },
+        {
+          "story": "SaveStay",
+          "file": "src\\components\\Button\\MontanaActions.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "linkAppearance": "reserve",
+            "presentation": "save",
+            "type": "button",
+            "aria-pressed": false
+          }
+        },
+        {
+          "story": "ShareCaption",
+          "file": "src\\components\\Button\\MontanaActions.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "linkAppearance": "reserve",
+            "presentation": "caption",
+            "type": "button"
+          }
+        },
+        {
+          "story": "PhotoCaption",
+          "file": "src\\components\\Button\\MontanaActions.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "linkAppearance": "reserve",
+            "presentation": "photoCaption",
+            "type": "button"
+          }
+        },
+        {
+          "story": "BackToListing",
+          "file": "src\\components\\Button\\MontanaActions.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "m",
+            "hasIcon": false,
+            "linkAppearance": "back",
+            "presentation": "standard",
             "type": "button"
           }
         }
       ],
       "behavior": {
         "decision": "approved",
-        "codeHash": "0123937e26d9b186d9d02cf47624c8c28f83cd4848e8e7edcfc53ac1660a31e7",
-        "cssHash": "e4af230625793c9889765f1d160cfcfe1489f020dc9d345e31a87a3bc810449c",
+        "codeHash": "40dc598d9f5c80c96f50036443daf9414dc75fe3dd522f5de49e41508e9193d3",
+        "cssHash": "2482c0e8641ae1e26ff7a097d1c1f0153b90ed8dc599064854dcc932966d26e2",
         "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
       },
       "visual": {
         "decision": "approved",
-        "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
+        "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
       }
     },
     "Accordion": {
@@ -436,7 +659,7 @@
       "reviewer": "ZHU Yinglin",
       "source": {
         "kind": "figma",
-        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=208-3237"
+        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2365-3002"
       },
       "scope": [
         {
@@ -454,8 +677,8 @@
           ]
         }
       ],
-      "evidenceId": "Storybook: BookingPanels; appearance:true, pointer:true, keyboard:true; ",
-      "reviewedAt": "2026-12-04T08:04:57.819Z",
+      "evidenceId": "Storybook: BookingPanels, BookingPanelsWithReturn; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-04T10:08:11.126Z",
       "note": "",
       "checklist": [
         {
@@ -482,17 +705,468 @@
             "disabled": false,
             "single": false
           }
+        },
+        {
+          "story": "BookingPanelsWithReturn",
+          "file": "src\\components\\Accordion\\AirbnbBookingAccordion.stories.tsx",
+          "props": {
+            "presentation": "booking",
+            "size": "md",
+            "align": "end",
+            "disabled": false,
+            "single": false
+          }
         }
       ],
       "behavior": {
         "decision": "approved",
-        "codeHash": "453f5b25588e9ec3fd4cc0681db989b8d27995e18c2aa0913db2fcd5485a70f0",
-        "cssHash": "3b68a0d75047f813fb510fa3421eddb5ad2cb5d8caad8fc6d3f77e2292cabcba",
+        "codeHash": "56a29ba10c50c8d87651684f510bea73b05e6b010a7c4d471bfa9f7893ff4006",
+        "cssHash": "a1225c28044262686882ee7af73a94e03c727e4709cc0feabf5a1f897b913a06",
         "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
       },
       "visual": {
         "decision": "approved",
-        "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
+        "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
+      }
+    },
+    "StayGallery": {
+      "reviewVersion": 2,
+      "reviewer": "ZHU Yinglin",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2365-3002"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: MontanaStays; appearance:true; ",
+      "reviewedAt": "2026-12-04T09:57:45.674Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "MontanaStays",
+          "file": "src\\components\\StayGallery\\StayGallery.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "b60a6ac83f4625e8017df15360e25fe1282e65737300bb0e3a7b1e080e1ebb5e",
+        "cssHash": "033f4cf2d9d41badfac6e205c7a840d018051301a2425848faba75583fa692b7",
+        "dependencyHash": "8a21849dda09145520be92588dc416e18ded3530f52e825ee02e5dec565c988d"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
+      }
+    },
+    "Text": {
+      "reviewVersion": 2,
+      "reviewer": "ZHU Yinglin",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2365-3002"
+      },
+      "scope": [
+        {
+          "props": {
+            "as": "h1",
+            "variant": "hero",
+            "tone": "onPhoto"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "kitLabel",
+            "tone": "onPhoto"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h1",
+            "variant": "stayHeading",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h2",
+            "variant": "stayHeading",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "kitLabel",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h3",
+            "variant": "kitLabel",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "p",
+            "variant": "kitBody",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "kitBody",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "kitBody",
+            "tone": "secondary"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h1",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "span",
+            "variant": "body-sm",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "p",
+            "variant": "body",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "p",
+            "variant": "body-sm",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "as": "h2",
+            "variant": "title",
+            "tone": "default"
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: MontanaHero, ServiceCaption, StayTitle, SectionTitle, KitLabel, ColumnTitle, KitBody, InlineBody, SecondaryBody, Title, Matrix, Matrix, Matrix, Matrix; appearance:true; ",
+      "reviewedAt": "2026-12-04T10:09:47.467Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "MontanaHero",
+          "file": "src\\components\\Text\\MontanaTypography.stories.tsx",
+          "props": {
+            "as": "h1",
+            "variant": "hero",
+            "tone": "onPhoto"
+          }
+        },
+        {
+          "story": "ServiceCaption",
+          "file": "src\\components\\Text\\MontanaTypography.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "kitLabel",
+            "tone": "onPhoto"
+          }
+        },
+        {
+          "story": "StayTitle",
+          "file": "src\\components\\Text\\MontanaTypography.stories.tsx",
+          "props": {
+            "as": "h1",
+            "variant": "stayHeading",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "SectionTitle",
+          "file": "src\\components\\Text\\MontanaTypography.stories.tsx",
+          "props": {
+            "as": "h2",
+            "variant": "stayHeading",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "KitLabel",
+          "file": "src\\components\\Text\\MontanaTypography.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "kitLabel",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "ColumnTitle",
+          "file": "src\\components\\Text\\MontanaTypography.stories.tsx",
+          "props": {
+            "as": "h3",
+            "variant": "kitLabel",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "KitBody",
+          "file": "src\\components\\Text\\MontanaTypography.stories.tsx",
+          "props": {
+            "as": "p",
+            "variant": "kitBody",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "InlineBody",
+          "file": "src\\components\\Text\\MontanaTypography.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "kitBody",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "SecondaryBody",
+          "file": "src\\components\\Text\\MontanaTypography.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "kitBody",
+            "tone": "secondary"
+          }
+        },
+        {
+          "story": "Title",
+          "file": "src\\components\\Text\\Text.stories.tsx",
+          "props": {
+            "as": "h1",
+            "variant": "title",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Text\\Text.stories.tsx",
+          "props": {
+            "as": "span",
+            "variant": "body-sm",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Text\\Text.stories.tsx",
+          "props": {
+            "as": "p",
+            "variant": "body",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Text\\Text.stories.tsx",
+          "props": {
+            "as": "p",
+            "variant": "body-sm",
+            "tone": "default"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src\\components\\Text\\Text.stories.tsx",
+          "props": {
+            "as": "h2",
+            "variant": "title",
+            "tone": "default"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "d6ec59f78f6b4536a9f360d563f3506bdf83b24dc3d7d47f1883ff4f95c6e485",
+        "cssHash": "d1578d37cb54d1313d7ba7f6c93b9f58cdb31a250eeaa8133f7742e9f05ca965",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
+      }
+    },
+    "Footer": {
+      "reviewVersion": 2,
+      "reviewer": "ZHU Yinglin",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2365-3002"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: MontanaFooter; appearance:true; ",
+      "reviewedAt": "2026-12-04T10:17:21.518Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "MontanaFooter",
+          "file": "src\\components\\Footer\\Footer.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "f0f1050337e4ed5f521a5420584f997c6d81364d46f2fd5d5c096bed0052a5ad",
+        "cssHash": "f42592efaa43195b00fa1eeb02897e877bda72cf80e291575388239c0702abb4",
+        "dependencyHash": "0adca207f436b71cd0234b4226297886ce0d0f26745defe3d375dcc37a855621"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
+      }
+    },
+    "StaySave": {
+      "reviewVersion": 2,
+      "reviewer": "ZHU Yinglin",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2429-4431"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default; appearance:true; ",
+      "reviewedAt": "2026-12-04T10:25:17.538Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src\\components\\StaySave\\StaySave.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "74bd5567857cc86111b2063ef42bbf25e3b9027f816683b9978fe3f42683edd3",
+        "cssHash": "2fa3f83c8fd91f89397ae8cd45b34190430e62dbede7290494336d9e383d5377",
+        "dependencyHash": "6659e5165eb5a8cf568840625d0cc3d484a4e5ac9e79857ca5e613c9f2547728"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
       }
     }
   },
@@ -1093,6 +1767,222 @@
         "visual": {
           "decision": "approved",
           "tokensHash": "bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"
+        }
+      }
+    },
+    {
+      "component": "Card",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "ZHU Yinglin",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2378"
+        },
+        "scope": [
+          {
+            "props": {},
+            "states": [
+              "default",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: RillwayListing, NinkoListing; appearance:true, keyboard:true; ",
+        "reviewedAt": "2026-12-04T08:58:32.124Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "RillwayListing",
+            "file": "src\\components\\Card\\AirbnbListingCard.stories.tsx",
+            "props": {}
+          },
+          {
+            "story": "NinkoListing",
+            "file": "src\\components\\Card\\AirbnbListingCard.stories.tsx",
+            "props": {}
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "22ea6729959564aa9440cd0d05f1b44ce3b4812cdda1e08e2341b37a1c918d5c",
+          "cssHash": "6da59c0c00945432f058e9b661ae7a803eaffb87ae3d5258391892e2c8c0ff88",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
+        }
+      }
+    },
+    {
+      "component": "Button",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "ZHU Yinglin",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2188"
+        },
+        "scope": [
+          {
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "linkAppearance": "backToStays",
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "linkAppearance": "reserve",
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: BackToStays, Reserve; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-04T08:39:33.551Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "BackToStays",
+            "file": "src\\components\\Button\\AirbnbBackToStays.stories.tsx",
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "linkAppearance": "backToStays",
+              "type": "button"
+            }
+          },
+          {
+            "story": "Reserve",
+            "file": "src\\components\\Button\\AirbnbReserve.stories.tsx",
+            "props": {
+              "variant": "primary",
+              "size": "m",
+              "hasIcon": false,
+              "linkAppearance": "reserve",
+              "type": "button"
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "0123937e26d9b186d9d02cf47624c8c28f83cd4848e8e7edcfc53ac1660a31e7",
+          "cssHash": "e4af230625793c9889765f1d160cfcfe1489f020dc9d345e31a87a3bc810449c",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
+        }
+      }
+    },
+    {
+      "component": "Accordion",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "ZHU Yinglin",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=208-3237"
+        },
+        "scope": [
+          {
+            "props": {
+              "presentation": "booking",
+              "size": "md",
+              "align": "end",
+              "disabled": false,
+              "single": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: BookingPanels; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-04T08:04:57.819Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "BookingPanels",
+            "file": "src\\components\\Accordion\\AirbnbBookingAccordion.stories.tsx",
+            "props": {
+              "presentation": "booking",
+              "size": "md",
+              "align": "end",
+              "disabled": false,
+              "single": false
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "453f5b25588e9ec3fd4cc0681db989b8d27995e18c2aa0913db2fcd5485a70f0",
+          "cssHash": "3b68a0d75047f813fb510fa3421eddb5ad2cb5d8caad8fc6d3f77e2292cabcba",
+          "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
         }
       }
     }

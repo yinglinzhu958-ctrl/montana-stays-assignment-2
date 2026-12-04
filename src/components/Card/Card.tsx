@@ -1,6 +1,8 @@
 import { forwardRef } from "react";
 import type { HTMLAttributes, ReactNode } from "react";
+import { TripDetails, type StayTrip, type StaySummary } from "./StayDetails";
 import pagination from "./artwork/pagination.svg";
+import { RatingStar } from "./RatingStar";
 import "./Card.css";
 
 export interface CardListing {
@@ -17,22 +19,53 @@ export interface CardListing {
 export interface CardProps extends HTMLAttributes<HTMLDivElement> {
   children?: ReactNode;
   listing?: CardListing;
+  presentation?: "standard" | "reservation" | "receipt" | "sleep" | "pastStay" | "serviceTile";
+  serviceIcon?: string;
+  trip?: StayTrip;
+  staySummary?: StaySummary;
 }
 
 export const Card = forwardRef<HTMLDivElement, CardProps>(function Card(
-  { className, children, listing, ...rest },
+  { className, children, listing, presentation = "standard", trip, staySummary, serviceIcon, ...rest },
   ref,
 ) {
   const classes = [
     "ds-card",
     listing && "ds-card--listing",
+    presentation !== "standard" && `ds-card--${presentation}`,
     className,
   ]
     .filter(Boolean)
     .join(" ");
 
   let content = children;
-  if (listing) {
+  if (presentation === "serviceTile" && serviceIcon) {
+    content = <img src={serviceIcon} alt="" />;
+  } else if (presentation === "receipt" && trip) {
+    content = <>
+      <div className="ds-card__receipt-main"><TripDetails trip={trip} receipt /></div>
+      <div className="ds-card__cancellation">
+        <strong>Cancellation information</strong><span>{trip.cancellation}</span>
+        <strong>{trip.dateLabel} · {trip.guests} {trip.guests === 1 ? "guest" : "guests"}</strong>
+      </div>
+      <div className="ds-card__property-note"><img src={trip.propertyIcon} alt="" />{trip.propertyNote}</div>
+    </>;
+  } else if (presentation === "reservation" && trip) {
+    content = <TripDetails trip={trip} receipt={false}>{children}</TripDetails>;
+  } else if (staySummary && presentation === "sleep") {
+    content = <>
+      <img className="ds-card__sleep-photo" src={staySummary.photo} alt={staySummary.photoAlt} />
+      <strong>{staySummary.name}</strong><span>{staySummary.description}</span>
+    </>;
+  } else if (staySummary && presentation === "pastStay") {
+    content = <>
+      <strong>Your reservation</strong>
+      <div className="ds-card__past-detail">
+        <img src={staySummary.photo} alt={staySummary.photoAlt} />
+        <div><small>PAST STAY</small><strong>{staySummary.name}</strong><small>{staySummary.description}</small></div>
+      </div>
+    </>;
+  } else if (listing) {
     const score = listing.rating.toFixed(2);
     content = (
       <>
@@ -48,9 +81,7 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(function Card(
             <strong>{listing.name}</strong>
             <span className="ds-card__rating" role="img" aria-label={`Rated ${score} out of 5`}>
               <span className="ds-card__star">
-                <svg width="13.9913" height="13.3556" viewBox="0 0 13.9913 13.3556" aria-hidden="true" focusable="false">
-                  <path d="M6.54356 0.286448C6.72397 -0.0954823 7.26736 -0.0954828 7.44776 0.286447L9.16868 3.92971C9.24156 4.08402 9.38811 4.19049 9.55739 4.21213L13.5541 4.72298C13.9731 4.77654 14.141 5.29333 13.8335 5.58293L10.9004 8.34545C10.7762 8.46245 10.7202 8.63473 10.7519 8.8024L11.5011 12.7614C11.5797 13.1764 11.1401 13.4958 10.7696 13.2929L7.2359 11.3569C7.08623 11.2749 6.90509 11.2749 6.75543 11.3569L3.22172 13.2929C2.85127 13.4958 2.41166 13.1764 2.4902 12.7614L3.23941 8.8024C3.27114 8.63473 3.21517 8.46245 3.09094 8.34545L0.157779 5.58293C-0.149709 5.29333 0.0182067 4.77654 0.437193 4.72298L4.43394 4.21213C4.60321 4.19049 4.74976 4.08402 4.82264 3.92971L6.54356 0.286448Z" fill="currentColor" />
-                </svg>
+                <RatingStar />
               </span>
               {score}
             </span>

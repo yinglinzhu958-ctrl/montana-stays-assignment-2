@@ -1,126 +1,114 @@
 .page-Home {
+  display: grid;
   max-width: var(--spacing-navigation-header-width);
   margin-inline: auto;
-  display: grid;
-  grid-template-columns: repeat(3,minmax(0,1fr));
+  grid-template-columns: minmax(0,1fr);
 }
 .page-Home__header {
+  grid-row: 1;
   grid-column: 1 / -1;
 }
 .page-Home__hero {
-  grid-column: 1 / -1;
-  grid-row: 2 / 5;
-}
-.page-Home__welcome {
-  grid-column: 1 / -1;
-  display: grid;
-  padding-inline: var(--spacing-navigation-header-inset);
-  padding-block: calc(var(--spacing) * 6);
-  gap: calc(var(--spacing) * 3);
   grid-row: 2;
-  align-self: start;
-}
-.page-Home__services {
   grid-column: 1 / -1;
-  display: grid;
-  padding-inline: var(--spacing-navigation-header-inset);
-  padding-block: calc(var(--spacing) * 6);
-  gap: calc(var(--spacing) * 3);
-  align-items: center;
-  grid-row: 3;
-  align-self: center;
-  grid-auto-flow: column;
-  grid-template-rows: auto auto;
-  grid-template-columns: repeat(5,calc(var(--spacing) * 21));
-  align-content: center;
-  justify-content: start;
-  justify-items: center;
-  row-gap: calc(var(--spacing) * 1);
-}
-.page-Home__search {
-  grid-column: 1 / -1;
-  display: grid;
-  padding-inline: var(--spacing-navigation-header-inset);
-  padding-block: calc(var(--spacing) * 6);
-  gap: calc(var(--spacing) * 3);
-  grid-row: 4;
-  align-self: center;
-}
-.page-Home__gallery-title {
-  grid-column: 1 / -1;
-  display: grid;
-  padding-inline: var(--spacing-navigation-header-inset);
-  padding-block: calc(var(--spacing) * 6);
-  gap: calc(var(--spacing) * 3);
-}
-.page-Home__gallery {
-  grid-column: 1 / -1;
-  display: grid;
-  padding-inline: var(--spacing-navigation-header-inset);
-  padding-block: calc(var(--spacing) * 6);
-  gap: calc(var(--spacing) * 3);
-  grid-template-columns: repeat(4,minmax(0,1fr));
-  column-gap: calc(var(--spacing) * 6);
-  row-gap: calc(var(--spacing) * 10);
-}
-.page-Home__inspiration {
-  grid-column: 1 / -1;
-  display: grid;
-  padding-inline: var(--spacing-navigation-header-inset);
-  padding-block: calc(var(--spacing) * 6);
-  gap: calc(var(--spacing) * 3);
-  margin-block: calc(var(--spacing) * 14) 0;
-  grid-row: 7;
-}
-.page-Home__destinations {
-  display: grid;
-  grid-template-columns: repeat(6,minmax(0,1fr));
-  grid-template-rows: repeat(6,auto);
-  grid-auto-flow: column;
-  row-gap: calc(var(--spacing) * 1);
-  padding-inline: var(--spacing-navigation-header-inset);
-  padding-block: calc(var(--spacing) * 6);
-  grid-column: 1 / -1;
-  grid-row: 8;
-}
-.page-Home__footer-support {
-  grid-column: 1 / span 1;
-  display: grid;
-  padding-inline: var(--spacing-navigation-header-inset);
-  padding-block: calc(var(--spacing) * 6);
-  gap: calc(var(--spacing) * 3);
-  grid-row: 9;
-  align-content: start;
-}
-.page-Home__footer-hosting {
-  grid-column: 2 / span 1;
-  display: grid;
-  padding-inline: var(--spacing-navigation-header-inset);
-  padding-block: calc(var(--spacing) * 6);
-  gap: calc(var(--spacing) * 3);
-  grid-row: 9;
-  align-content: start;
-}
-.page-Home__footer-airbnb {
-  grid-column: 3 / span 1;
-  display: grid;
-  padding-inline: var(--spacing-navigation-header-inset);
-  padding-block: calc(var(--spacing) * 6);
-  gap: calc(var(--spacing) * 3);
-  grid-row: 9;
-  align-content: start;
-}
-.page-Home__legal {
-  grid-column: 1 / -1;
-  display: flex;
-  padding-inline: var(--spacing-navigation-header-inset);
-  padding-block: calc(var(--spacing) * 6);
-  gap: calc(var(--spacing) * 5);
-  flex-wrap: wrap;
-  justify-content: space-between;
-  margin-block: calc(var(--spacing) * 8);
-  grid-row: 10;
 }
 .page-Home__hero-photo {
   width: 100%;
+  height: calc(var(--spacing) * 106.5);
+  display: block;
+}
+.page-Home__welcome {
+  grid-row: 2;
+  grid-column: 1 / -1;
+  align-self: start;
+  margin-inline: calc(var(--spacing) * 20);
+  margin-block: calc(var(--spacing) * 20.5) 0;
+}
+.page-Home__service-diamond {
+  grid-row: 2;
+  grid-column: 1 / -1;
+  display: grid;
+  align-self: start;
+  justify-items: center;
+  width: calc(var(--spacing) * 20.5);
+  margin-inline: calc(var(--spacing) * 20) 0;
+  margin-block: calc(var(--spacing) * 38.75) 0;
+  gap: calc(var(--spacing) * 1.5);
+}
+.page-Home__service-house {
+  grid-row: 2;
+  grid-column: 1 / -1;
+  display: grid;
+  align-self: start;
+  justify-items: center;
+  width: calc(var(--spacing) * 20.5);
+  margin-inline: calc(var(--spacing) * 56.5) 0;
+  margin-block: calc(var(--spacing) * 38.75) 0;
+  gap: calc(var(--spacing) * 1.5);
+}
+.page-Home__service-hotel {
+  grid-row: 2;
+  grid-column: 1 / -1;
+  display: grid;
+  align-self: start;
+  justify-items: center;
+  width: calc(var(--spacing) * 20.5);
+  margin-inline: calc(var(--spacing) * 93) 0;
+  margin-block: calc(var(--spacing) * 38.75) 0;
+  gap: calc(var(--spacing) * 1.5);
+}
+.page-Home__service-clock {
+  grid-row: 2;
+  grid-column: 1 / -1;
+  display: grid;
+  align-self: start;
+  justify-items: center;
+  width: calc(var(--spacing) * 20.5);
+  margin-inline: calc(var(--spacing) * 129.5) 0;
+  margin-block: calc(var(--spacing) * 38.75) 0;
+  gap: calc(var(--spacing) * 1.5);
+}
+.page-Home__service-tags {
+  grid-row: 2;
+  grid-column: 1 / -1;
+  display: grid;
+  align-self: start;
+  justify-items: center;
+  width: calc(var(--spacing) * 20.5);
+  margin-inline: calc(var(--spacing) * 166) 0;
+  margin-block: calc(var(--spacing) * 38.75) 0;
+  gap: calc(var(--spacing) * 1.5);
+}
+.page-Home__search {
+  grid-row: 2;
+  grid-column: 1 / -1;
+  align-self: start;
+  margin-inline: calc(var(--spacing) * 20);
+  margin-block: calc(var(--spacing) * 70.5) 0;
+}
+.page-Home__reservations {
+  grid-row: 3;
+  grid-column: 1 / -1;
+  display: flex;
+  gap: calc(var(--spacing) * 6);
+  overflow: auto;
+  margin-inline: calc(var(--spacing) * 20) 0;
+  margin-block: calc(var(--spacing) * 19.5) 0;
+  min-height: calc(var(--spacing) * 41);
+}
+.page-Home__gallery-title {
+  grid-row: 4;
+  grid-column: 1 / -1;
+  margin-inline: calc(var(--spacing) * 20);
+  margin-block: calc(var(--spacing) * 20) calc(var(--spacing) * 8);
+}
+.page-Home__gallery {
+  grid-row: 5;
+  grid-column: 1 / -1;
+  margin-inline: calc(var(--spacing) * 19.5);
+}
+.page-Home__footer {
+  grid-row: 6;
+  grid-column: 1 / -1;
+  margin-block: calc(var(--spacing) * 20) 0;
 }

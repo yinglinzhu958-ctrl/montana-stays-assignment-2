@@ -23,3 +23,14 @@
 
 .ds-text--default { color: var(--color-text); }
 .ds-text--secondary { color: var(--color-text-secondary); }
+
+.ds-text--hero, .ds-text--stayHeading, .ds-text--kitLabel, .ds-text--kitBody {
+  font-family: var(--font-type-header-22pt-semibold);
+  font-weight: var(--font-weight-type-header-22pt-semibold);
+  line-height: normal;
+}
+.ds-text--hero { font-size: var(--text-hero-heading); }
+.ds-text--stayHeading { font-size: var(--text-type-header-22pt-semibold); }
+.ds-text--kitLabel, .ds-text--kitBody { font-size: var(--text-type-body-copy-14pt-regular); }
+.ds-text--kitBody { font-weight: var(--font-weight-type-body-copy-14pt-regular); }
+.ds-text--onPhoto { color: var(--color-bg); }

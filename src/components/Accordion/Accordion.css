@@ -115,3 +115,7 @@
   color: var(--color-text-muted);
   white-space: pre-line;
 }
+
+.ds-accordion__panel-action {
+  padding: 0 calc(var(--spacing) * 6) calc(var(--spacing) * 6);
+}

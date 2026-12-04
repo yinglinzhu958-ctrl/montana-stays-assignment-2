@@ -10,48 +10,60 @@ source_ref: docs/plans/pages/MontanaWebsiteAssembly.md; my-docs/specs/plan.md; a
 
 # Montana Stays route manifest
 
-This machine-readable projection of the student-approved assembly plan covers the currently mapped sections. The full visual targets and interaction scope remain in MontanaWebsiteAssembly.md. The reservation and confirmation card variants, matching typography, and the controlled filter and accordion action compositions still require exact mappings. A static page pass for this projection is an intermediate verification.
+The three routes implement MontanaWebsiteAssembly revision 1 and the signed MontanaDesktopSections components. The final desktop frames supply the layout and copy.
 
 ```page-spec
 {
   "title": "Montana Stays",
   "locale": "en",
   "catalog": {
+    "Accordion": {
+      "codeHash": "56a29ba10c50c8d87651684f510bea73b05e6b010a7c4d471bfa9f7893ff4006",
+      "cssHash": "a1225c28044262686882ee7af73a94e03c727e4709cc0feabf5a1f897b913a06",
+      "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
+      "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
+    },
+    "Button": {
+      "codeHash": "40dc598d9f5c80c96f50036443daf9414dc75fe3dd522f5de49e41508e9193d3",
+      "cssHash": "2482c0e8641ae1e26ff7a097d1c1f0153b90ed8dc599064854dcc932966d26e2",
+      "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
+      "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
+    },
+    "Card": {
+      "codeHash": "7f177f432915be4961f02de09259649317b7e6916fbe54483a0ecd877be568dd",
+      "cssHash": "243f18b1e02d7dee15e62ffb2aae42eda95fde8fdfb8bb0a902f8a7343c62735",
+      "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
+      "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
+    },
+    "Footer": {
+      "codeHash": "f0f1050337e4ed5f521a5420584f997c6d81364d46f2fd5d5c096bed0052a5ad",
+      "cssHash": "f42592efaa43195b00fa1eeb02897e877bda72cf80e291575388239c0702abb4",
+      "dependencyHash": "0adca207f436b71cd0234b4226297886ce0d0f26745defe3d375dcc37a855621",
+      "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
+    },
     "Navigation": {
       "codeHash": "0f6def6d2ac3267fa04dd320b2fc96b18f932eac535b61ebf448ff23f5ef67fe",
       "cssHash": "ee751be69a21acd8dab8c59e892c88df5b4d6eaa1334fe9df89695bf906d34ff",
       "dependencyHash": "322f2b4f6aae44e49b4f2a1d7fb5720995f58a6b7e3e0295439541ec6e62df2f",
-      "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
+      "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
     },
-    "Card": {
-      "codeHash": "22ea6729959564aa9440cd0d05f1b44ce3b4812cdda1e08e2341b37a1c918d5c",
-      "cssHash": "6da59c0c00945432f058e9b661ae7a803eaffb87ae3d5258391892e2c8c0ff88",
-      "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
-      "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
-    },
-    "Button": {
-      "codeHash": "0123937e26d9b186d9d02cf47624c8c28f83cd4848e8e7edcfc53ac1660a31e7",
-      "cssHash": "e4af230625793c9889765f1d160cfcfe1489f020dc9d345e31a87a3bc810449c",
-      "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
-      "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
-    },
-    "Accordion": {
-      "codeHash": "453f5b25588e9ec3fd4cc0681db989b8d27995e18c2aa0913db2fcd5485a70f0",
-      "cssHash": "3b68a0d75047f813fb510fa3421eddb5ad2cb5d8caad8fc6d3f77e2292cabcba",
-      "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
-      "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
-    },
-    "Link": {
-      "codeHash": "ba1450fad078c3374a5c0482b00fc1075623c3e882128888a598c7302d50049f",
-      "cssHash": "b8114ab163454695c8777a8beb5f1c6a561ff8a8f5847b5d9f9f8a9e53d683a6",
-      "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894",
-      "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
+    "StayGallery": {
+      "codeHash": "b60a6ac83f4625e8017df15360e25fe1282e65737300bb0e3a7b1e080e1ebb5e",
+      "cssHash": "033f4cf2d9d41badfac6e205c7a840d018051301a2425848faba75583fa692b7",
+      "dependencyHash": "8a21849dda09145520be92588dc416e18ded3530f52e825ee02e5dec565c988d",
+      "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
     },
     "Text": {
-      "codeHash": "6a4988876058e71f062874b336212e9d0be9833fcec2949a77409f5818013fd7",
-      "cssHash": "3324044cee78fc329d9cb2df9e9a6eeb153eef8c25f168a79ff797f875a43b5d",
+      "codeHash": "d6ec59f78f6b4536a9f360d563f3506bdf83b24dc3d7d47f1883ff4f95c6e485",
+      "cssHash": "d1578d37cb54d1313d7ba7f6c93b9f58cdb31a250eeaa8133f7742e9f05ca965",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
-      "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
+      "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
+    },
+    "StaySave": {
+      "codeHash": "74bd5567857cc86111b2063ef42bbf25e3b9027f816683b9978fe3f42683edd3",
+      "cssHash": "2fa3f83c8fd91f89397ae8cd45b34190430e62dbede7290494336d9e383d5377",
+      "dependencyHash": "6659e5165eb5a8cf568840625d0cc3d484a4e5ac9e79857ca5e613c9f2547728",
+      "tokensHash": "9f49fbc7b688b8740086bc9ba510f3f58441107500f6cf98ccbd50ef214c27ce"
     }
   },
   "pages": [
@@ -97,7 +109,8 @@ This machine-readable projection of the student-approved assembly plan covers th
               "component": "Text",
               "props": {
                 "as": "h1",
-                "variant": "title"
+                "variant": "hero",
+                "tone": "onPhoto"
               },
               "children": [
                 "Start your trip to Montana"
@@ -109,19 +122,32 @@ This machine-readable projection of the student-approved assembly plan covers th
           ]
         },
         {
-          "id": "services",
+          "id": "service-diamond",
           "items": [
             {
-              "id": "service-icon-0",
-              "image": "kit-diamond",
-              "alt": ""
+              "id": "tile-diamond",
+              "component": "Card",
+              "props": {
+                "presentation": "serviceTile"
+              },
+              "children": [],
+              "states": [
+                "default"
+              ],
+              "bindings": {
+                "serviceIcon": {
+                  "name": "icon0",
+                  "purpose": "Original Kit service icon."
+                }
+              }
             },
             {
-              "id": "service-0",
+              "id": "label-diamond",
               "component": "Text",
               "props": {
                 "as": "span",
-                "variant": "body-sm"
+                "variant": "kitLabel",
+                "tone": "onPhoto"
               },
               "children": [
                 "All"
@@ -129,18 +155,36 @@ This machine-readable projection of the student-approved assembly plan covers th
               "states": [
                 "default"
               ]
+            }
+          ]
+        },
+        {
+          "id": "service-house",
+          "items": [
+            {
+              "id": "tile-house",
+              "component": "Card",
+              "props": {
+                "presentation": "serviceTile"
+              },
+              "children": [],
+              "states": [
+                "default"
+              ],
+              "bindings": {
+                "serviceIcon": {
+                  "name": "icon1",
+                  "purpose": "Original Kit service icon."
+                }
+              }
             },
             {
-              "id": "service-icon-1",
-              "image": "kit-house",
-              "alt": ""
-            },
-            {
-              "id": "service-1",
+              "id": "label-house",
               "component": "Text",
               "props": {
                 "as": "span",
-                "variant": "body-sm"
+                "variant": "kitLabel",
+                "tone": "onPhoto"
               },
               "children": [
                 "Homes"
@@ -148,18 +192,36 @@ This machine-readable projection of the student-approved assembly plan covers th
               "states": [
                 "default"
               ]
+            }
+          ]
+        },
+        {
+          "id": "service-hotel",
+          "items": [
+            {
+              "id": "tile-hotel",
+              "component": "Card",
+              "props": {
+                "presentation": "serviceTile"
+              },
+              "children": [],
+              "states": [
+                "default"
+              ],
+              "bindings": {
+                "serviceIcon": {
+                  "name": "icon2",
+                  "purpose": "Original Kit service icon."
+                }
+              }
             },
             {
-              "id": "service-icon-2",
-              "image": "kit-hotel",
-              "alt": ""
-            },
-            {
-              "id": "service-2",
+              "id": "label-hotel",
               "component": "Text",
               "props": {
                 "as": "span",
-                "variant": "body-sm"
+                "variant": "kitLabel",
+                "tone": "onPhoto"
               },
               "children": [
                 "Hotels"
@@ -167,18 +229,36 @@ This machine-readable projection of the student-approved assembly plan covers th
               "states": [
                 "default"
               ]
+            }
+          ]
+        },
+        {
+          "id": "service-clock",
+          "items": [
+            {
+              "id": "tile-clock",
+              "component": "Card",
+              "props": {
+                "presentation": "serviceTile"
+              },
+              "children": [],
+              "states": [
+                "default"
+              ],
+              "bindings": {
+                "serviceIcon": {
+                  "name": "icon3",
+                  "purpose": "Original Kit service icon."
+                }
+              }
             },
             {
-              "id": "service-icon-3",
-              "image": "kit-clock",
-              "alt": ""
-            },
-            {
-              "id": "service-3",
+              "id": "label-clock",
               "component": "Text",
               "props": {
                 "as": "span",
-                "variant": "body-sm"
+                "variant": "kitLabel",
+                "tone": "onPhoto"
               },
               "children": [
                 "Experiences"
@@ -186,18 +266,36 @@ This machine-readable projection of the student-approved assembly plan covers th
               "states": [
                 "default"
               ]
+            }
+          ]
+        },
+        {
+          "id": "service-tags",
+          "items": [
+            {
+              "id": "tile-tags",
+              "component": "Card",
+              "props": {
+                "presentation": "serviceTile"
+              },
+              "children": [],
+              "states": [
+                "default"
+              ],
+              "bindings": {
+                "serviceIcon": {
+                  "name": "icon4",
+                  "purpose": "Original Kit service icon."
+                }
+              }
             },
             {
-              "id": "service-icon-4",
-              "image": "kit-tags",
-              "alt": ""
-            },
-            {
-              "id": "service-4",
+              "id": "label-tags",
               "component": "Text",
               "props": {
                 "as": "span",
-                "variant": "body-sm"
+                "variant": "kitLabel",
+                "tone": "onPhoto"
               },
               "children": [
                 "Services"
@@ -225,14 +323,87 @@ This machine-readable projection of the student-approved assembly plan covers th
           ]
         },
         {
+          "id": "reservations",
+          "items": [
+            {
+              "id": "past-ninko",
+              "component": "Card",
+              "props": {
+                "presentation": "pastStay"
+              },
+              "children": [],
+              "states": [
+                "default"
+              ],
+              "bindings": {
+                "staySummary": {
+                  "name": "ninko",
+                  "purpose": "Display the previous stay and its reservation code."
+                }
+              }
+            },
+            {
+              "id": "past-mission",
+              "component": "Card",
+              "props": {
+                "presentation": "pastStay"
+              },
+              "children": [],
+              "states": [
+                "default"
+              ],
+              "bindings": {
+                "staySummary": {
+                  "name": "mission",
+                  "purpose": "Display the previous stay and its reservation code."
+                }
+              }
+            },
+            {
+              "id": "past-miller",
+              "component": "Card",
+              "props": {
+                "presentation": "pastStay"
+              },
+              "children": [],
+              "states": [
+                "default"
+              ],
+              "bindings": {
+                "staySummary": {
+                  "name": "miller",
+                  "purpose": "Display the previous stay and its reservation code."
+                }
+              }
+            },
+            {
+              "id": "past-kenck",
+              "component": "Card",
+              "props": {
+                "presentation": "pastStay"
+              },
+              "children": [],
+              "states": [
+                "default"
+              ],
+              "bindings": {
+                "staySummary": {
+                  "name": "kenck",
+                  "purpose": "Display the previous stay and its reservation code."
+                }
+              }
+            }
+          ]
+        },
+        {
           "id": "gallery-title",
           "items": [
             {
-              "id": "home-gallery-title",
+              "id": "stays-heading",
               "component": "Text",
               "props": {
                 "as": "h2",
-                "variant": "title"
+                "variant": "stayHeading"
               },
               "children": [
                 "Stays in Montana"
@@ -247,1147 +418,181 @@ This machine-readable projection of the student-approved assembly plan covers th
           "id": "gallery",
           "items": [
             {
-              "id": "stay-1",
-              "component": "Card",
-              "props": {},
+              "id": "stay-filters",
+              "component": "StayGallery",
+              "props": {
+                "options": [
+                  {
+                    "label": "All stays",
+                    "value": "all"
+                  },
+                  {
+                    "label": "Cabins",
+                    "value": "cabin"
+                  },
+                  {
+                    "label": "Fire lookouts",
+                    "value": "lookout"
+                  },
+                  {
+                    "label": "Lodges",
+                    "value": "lodge"
+                  }
+                ]
+              },
               "children": [],
               "states": [
                 "default"
               ],
               "bindings": {
-                "listing": {
-                  "name": "stay1",
-                  "purpose": "Render Rillway Cabin with its final Montana gallery data and local photo."
-                }
-              }
-            },
-            {
-              "id": "stay-2",
-              "component": "Card",
-              "props": {},
-              "children": [],
-              "states": [
-                "default"
-              ],
-              "bindings": {
-                "listing": {
-                  "name": "stay2",
-                  "purpose": "Render Ninko Cabin with its final Montana gallery data and local photo."
-                }
-              }
-            },
-            {
-              "id": "stay-3",
-              "component": "Card",
-              "props": {},
-              "children": [],
-              "states": [
-                "default"
-              ],
-              "bindings": {
-                "listing": {
-                  "name": "stay3",
-                  "purpose": "Render Schnaus Cabin with its final Montana gallery data and local photo."
-                }
-              }
-            },
-            {
-              "id": "stay-4",
-              "component": "Card",
-              "props": {},
-              "children": [],
-              "states": [
-                "default"
-              ],
-              "bindings": {
-                "listing": {
-                  "name": "stay4",
-                  "purpose": "Render Kenck Cabin with its final Montana gallery data and local photo."
-                }
-              }
-            },
-            {
-              "id": "stay-5",
-              "component": "Card",
-              "props": {},
-              "children": [],
-              "states": [
-                "default"
-              ],
-              "bindings": {
-                "listing": {
-                  "name": "stay5",
-                  "purpose": "Render Garnet Mountain Lookout with its final Montana gallery data and local photo."
-                }
-              }
-            },
-            {
-              "id": "stay-6",
-              "component": "Card",
-              "props": {},
-              "children": [],
-              "states": [
-                "default"
-              ],
-              "bindings": {
-                "listing": {
-                  "name": "stay6",
-                  "purpose": "Render Mission Lookout with its final Montana gallery data and local photo."
-                }
-              }
-            },
-            {
-              "id": "stay-7",
-              "component": "Card",
-              "props": {},
-              "children": [],
-              "states": [
-                "default"
-              ],
-              "bindings": {
-                "listing": {
-                  "name": "stay7",
-                  "purpose": "Render Big Creek Baldy Lookout with its final Montana gallery data and local photo."
-                }
-              }
-            },
-            {
-              "id": "stay-8",
-              "component": "Card",
-              "props": {},
-              "children": [],
-              "states": [
-                "default"
-              ],
-              "bindings": {
-                "listing": {
-                  "name": "stay8",
-                  "purpose": "Render Miller Cabin with its final Montana gallery data and local photo."
-                }
-              }
-            },
-            {
-              "id": "stay-9",
-              "component": "Card",
-              "props": {},
-              "children": [],
-              "states": [
-                "default"
-              ],
-              "bindings": {
-                "listing": {
-                  "name": "stay9",
-                  "purpose": "Render Lake McDonald Lodge with its final Montana gallery data and local photo."
-                }
-              }
-            },
-            {
-              "id": "stay-10",
-              "component": "Card",
-              "props": {},
-              "children": [],
-              "states": [
-                "default"
-              ],
-              "bindings": {
-                "listing": {
-                  "name": "stay10",
-                  "purpose": "Render Many Glacier Lodge with its final Montana gallery data and local photo."
-                }
-              }
-            },
-            {
-              "id": "stay-11",
-              "component": "Card",
-              "props": {},
-              "children": [],
-              "states": [
-                "default"
-              ],
-              "bindings": {
-                "listing": {
-                  "name": "stay11",
-                  "purpose": "Render Cedar Hall Lodge with its final Montana gallery data and local photo."
-                }
-              }
-            },
-            {
-              "id": "stay-12",
-              "component": "Card",
-              "props": {},
-              "children": [],
-              "states": [
-                "default"
-              ],
-              "bindings": {
-                "listing": {
-                  "name": "stay12",
-                  "purpose": "Render Ptarmigan Trail Lodge with its final Montana gallery data and local photo."
+                "stays": {
+                  "name": "listings",
+                  "purpose": "Twelve photographed Montana stays with their categories."
                 }
               }
             }
           ]
         },
         {
-          "id": "inspiration",
+          "id": "footer",
           "items": [
             {
-              "id": "inspire-title",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Inspiration for future getaways"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "destinations",
-          "items": [
-            {
-              "id": "city-0",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Whitefish"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-0",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Cabin rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-1",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Missoula"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-1",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Apartment rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-2",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Helena"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-2",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Historic stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-3",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "West Glacier"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-3",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Lodge rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-4",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Flathead Lake"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-4",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Lakeside stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-5",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Bigfork"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-5",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Cottage rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-6",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Bozeman"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-6",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Guest suites"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-7",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Livingston"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-7",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Riverside stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-8",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Red Lodge"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-8",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Mountain stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-9",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Big Sky"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-9",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Chalet rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-10",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Gardiner"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-10",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Gateway stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-11",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Townsend"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-11",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Forest cabins"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-12",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Kalispell"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-12",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Vacation rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-13",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Seeley Lake"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-13",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Lakeside cabins"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-14",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Columbia Falls"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-14",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Family stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-15",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Ennis"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-15",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Fishing retreats"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-16",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Choteau"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-16",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Prairie stays"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "footer-support",
-          "items": [
-            {
-              "id": "footer-title-0",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Support"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Help Center"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Get help with a safety issue"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "AirCover"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Travel insurance"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Anti-discrimination"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-5",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Disability support"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-6",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Cancellation options"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-7",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Report a neighborhood concern"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "footer-hosting",
-          "items": [
-            {
-              "id": "footer-title-1",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Hosting"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb your home"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb your experience"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb your service"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "AirCover for Hosts"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Hosting resources"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-5",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Community forum"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-6",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Hosting responsibly"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-7",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb-friendly apartments"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-8",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Join a free hosting class"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-9",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Find a co-host"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-10",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Refer a host"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "footer-airbnb",
-          "items": [
-            {
-              "id": "footer-title-2",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Airbnb"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "2026 Summer Release"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Newsroom"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Careers"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Investors"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Gift cards"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-5",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb.org emergency stays"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "legal",
-          "items": [
-            {
-              "id": "copyright",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body-sm"
-              },
-              "children": [
-                "© 2026 Airbnb, Inc.   ·   Privacy   ·   Terms   ·   Sitemap"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "English (US)"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "$ USD"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Facebook"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "X"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Instagram"
-              ],
+              "id": "site-footer",
+              "component": "Footer",
+              "props": {
+                "title": "Inspiration for future getaways",
+                "topics": [
+                  "Popular",
+                  "Arts & culture",
+                  "Beach",
+                  "Mountains",
+                  "Outdoors",
+                  "Things to do",
+                  "Travel tips & inspiration",
+                  "Airbnb-friendly apartments"
+                ],
+                "destinations": [
+                  {
+                    "name": "Whitefish",
+                    "description": "Cabin rentals"
+                  },
+                  {
+                    "name": "Missoula",
+                    "description": "Apartment rentals"
+                  },
+                  {
+                    "name": "Helena",
+                    "description": "Historic stays"
+                  },
+                  {
+                    "name": "West Glacier",
+                    "description": "Lodge rentals"
+                  },
+                  {
+                    "name": "Flathead Lake",
+                    "description": "Lakeside stays"
+                  },
+                  {
+                    "name": "Bigfork",
+                    "description": "Cottage rentals"
+                  },
+                  {
+                    "name": "Bozeman",
+                    "description": "Guest suites"
+                  },
+                  {
+                    "name": "Livingston",
+                    "description": "Riverside stays"
+                  },
+                  {
+                    "name": "Red Lodge",
+                    "description": "Mountain stays"
+                  },
+                  {
+                    "name": "Big Sky",
+                    "description": "Chalet rentals"
+                  },
+                  {
+                    "name": "Gardiner",
+                    "description": "Gateway stays"
+                  },
+                  {
+                    "name": "Townsend",
+                    "description": "Forest cabins"
+                  },
+                  {
+                    "name": "Kalispell",
+                    "description": "Vacation rentals"
+                  },
+                  {
+                    "name": "Seeley Lake",
+                    "description": "Lakeside cabins"
+                  },
+                  {
+                    "name": "Columbia Falls",
+                    "description": "Family stays"
+                  },
+                  {
+                    "name": "Ennis",
+                    "description": "Fishing retreats"
+                  },
+                  {
+                    "name": "Choteau",
+                    "description": "Prairie stays"
+                  }
+                ],
+                "groups": [
+                  {
+                    "title": "Support",
+                    "labels": [
+                      "Help Center",
+                      "Get help with a safety issue",
+                      "AirCover",
+                      "Travel insurance",
+                      "Anti-discrimination",
+                      "Disability support",
+                      "Cancellation options",
+                      "Report a neighborhood concern"
+                    ]
+                  },
+                  {
+                    "title": "Hosting",
+                    "labels": [
+                      "Airbnb your home",
+                      "Airbnb your experience",
+                      "Airbnb your service",
+                      "AirCover for Hosts",
+                      "Hosting resources",
+                      "Community forum",
+                      "Hosting responsibly",
+                      "Airbnb-friendly apartments",
+                      "Join a free hosting class",
+                      "Find a co-host",
+                      "Refer a host"
+                    ]
+                  },
+                  {
+                    "title": "Airbnb",
+                    "labels": [
+                      "2026 Summer Release",
+                      "Newsroom",
+                      "Careers",
+                      "Investors",
+                      "Gift cards",
+                      "Airbnb.org emergency stays"
+                    ]
+                  }
+                ],
+                "copyright": "© 2026 Airbnb, Inc.   ·   Privacy   ·   Terms   ·   Sitemap",
+                "legal": [
+                  "English (US)",
+                  "$ USD",
+                  "Facebook",
+                  "X",
+                  "Instagram"
+                ]
+              },
+              "children": [],
               "states": [
                 "default"
               ]
@@ -1397,130 +602,118 @@ This machine-readable projection of the student-approved assembly plan covers th
       ],
       "layout": {
         "root": {
+          "display": "grid",
           "max-width": "var(--spacing-navigation-header-width)",
           "margin-inline": "auto",
-          "display": "grid",
-          "grid-template-columns": "repeat(3,minmax(0,1fr))"
+          "grid-template-columns": "minmax(0,1fr)"
         },
         "header": {
+          "grid-row": "1",
           "grid-column": "1 / -1"
         },
         "hero": {
-          "grid-column": "1 / -1",
-          "grid-row": "2 / 5"
-        },
-        "welcome": {
-          "grid-column": "1 / -1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
           "grid-row": "2",
-          "align-self": "start"
-        },
-        "services": {
-          "grid-column": "1 / -1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "align-items": "center",
-          "grid-row": "3",
-          "align-self": "center",
-          "grid-auto-flow": "column",
-          "grid-template-rows": "auto auto",
-          "grid-template-columns": "repeat(5,calc(var(--spacing) * 21))",
-          "align-content": "center",
-          "justify-content": "start",
-          "justify-items": "center",
-          "row-gap": "calc(var(--spacing) * 1)"
-        },
-        "search": {
-          "grid-column": "1 / -1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "4",
-          "align-self": "center"
-        },
-        "gallery-title": {
-          "grid-column": "1 / -1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)"
-        },
-        "gallery": {
-          "grid-column": "1 / -1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-template-columns": "repeat(4,minmax(0,1fr))",
-          "column-gap": "calc(var(--spacing) * 6)",
-          "row-gap": "calc(var(--spacing) * 10)"
-        },
-        "inspiration": {
-          "grid-column": "1 / -1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "margin-block": "calc(var(--spacing) * 14) 0",
-          "grid-row": "7"
-        },
-        "destinations": {
-          "display": "grid",
-          "grid-template-columns": "repeat(6,minmax(0,1fr))",
-          "grid-template-rows": "repeat(6,auto)",
-          "grid-auto-flow": "column",
-          "row-gap": "calc(var(--spacing) * 1)",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "grid-column": "1 / -1",
-          "grid-row": "8"
-        },
-        "footer-support": {
-          "grid-column": "1 / span 1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "9",
-          "align-content": "start"
-        },
-        "footer-hosting": {
-          "grid-column": "2 / span 1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "9",
-          "align-content": "start"
-        },
-        "footer-airbnb": {
-          "grid-column": "3 / span 1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "9",
-          "align-content": "start"
-        },
-        "legal": {
-          "grid-column": "1 / -1",
-          "display": "flex",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 5)",
-          "flex-wrap": "wrap",
-          "justify-content": "space-between",
-          "margin-block": "calc(var(--spacing) * 8)",
-          "grid-row": "10"
+          "grid-column": "1 / -1"
         },
         "hero-photo": {
-          "width": "100%"
+          "width": "100%",
+          "height": "calc(var(--spacing) * 106.5)",
+          "display": "block"
+        },
+        "welcome": {
+          "grid-row": "2",
+          "grid-column": "1 / -1",
+          "align-self": "start",
+          "margin-inline": "calc(var(--spacing) * 20)",
+          "margin-block": "calc(var(--spacing) * 20.5) 0"
+        },
+        "service-diamond": {
+          "grid-row": "2",
+          "grid-column": "1 / -1",
+          "display": "grid",
+          "align-self": "start",
+          "justify-items": "center",
+          "width": "calc(var(--spacing) * 20.5)",
+          "margin-inline": "calc(var(--spacing) * 20) 0",
+          "margin-block": "calc(var(--spacing) * 38.75) 0",
+          "gap": "calc(var(--spacing) * 1.5)"
+        },
+        "service-house": {
+          "grid-row": "2",
+          "grid-column": "1 / -1",
+          "display": "grid",
+          "align-self": "start",
+          "justify-items": "center",
+          "width": "calc(var(--spacing) * 20.5)",
+          "margin-inline": "calc(var(--spacing) * 56.5) 0",
+          "margin-block": "calc(var(--spacing) * 38.75) 0",
+          "gap": "calc(var(--spacing) * 1.5)"
+        },
+        "service-hotel": {
+          "grid-row": "2",
+          "grid-column": "1 / -1",
+          "display": "grid",
+          "align-self": "start",
+          "justify-items": "center",
+          "width": "calc(var(--spacing) * 20.5)",
+          "margin-inline": "calc(var(--spacing) * 93) 0",
+          "margin-block": "calc(var(--spacing) * 38.75) 0",
+          "gap": "calc(var(--spacing) * 1.5)"
+        },
+        "service-clock": {
+          "grid-row": "2",
+          "grid-column": "1 / -1",
+          "display": "grid",
+          "align-self": "start",
+          "justify-items": "center",
+          "width": "calc(var(--spacing) * 20.5)",
+          "margin-inline": "calc(var(--spacing) * 129.5) 0",
+          "margin-block": "calc(var(--spacing) * 38.75) 0",
+          "gap": "calc(var(--spacing) * 1.5)"
+        },
+        "service-tags": {
+          "grid-row": "2",
+          "grid-column": "1 / -1",
+          "display": "grid",
+          "align-self": "start",
+          "justify-items": "center",
+          "width": "calc(var(--spacing) * 20.5)",
+          "margin-inline": "calc(var(--spacing) * 166) 0",
+          "margin-block": "calc(var(--spacing) * 38.75) 0",
+          "gap": "calc(var(--spacing) * 1.5)"
+        },
+        "search": {
+          "grid-row": "2",
+          "grid-column": "1 / -1",
+          "align-self": "start",
+          "margin-inline": "calc(var(--spacing) * 20)",
+          "margin-block": "calc(var(--spacing) * 70.5) 0"
+        },
+        "reservations": {
+          "grid-row": "3",
+          "grid-column": "1 / -1",
+          "display": "flex",
+          "gap": "calc(var(--spacing) * 6)",
+          "overflow": "auto",
+          "margin-inline": "calc(var(--spacing) * 20) 0",
+          "margin-block": "calc(var(--spacing) * 19.5) 0",
+          "min-height": "calc(var(--spacing) * 41)"
+        },
+        "gallery-title": {
+          "grid-row": "4",
+          "grid-column": "1 / -1",
+          "margin-inline": "calc(var(--spacing) * 20)",
+          "margin-block": "calc(var(--spacing) * 20) calc(var(--spacing) * 8)"
+        },
+        "gallery": {
+          "grid-row": "5",
+          "grid-column": "1 / -1",
+          "margin-inline": "calc(var(--spacing) * 19.5)"
+        },
+        "footer": {
+          "grid-row": "6",
+          "grid-column": "1 / -1",
+          "margin-block": "calc(var(--spacing) * 20) 0"
         }
       }
     },
@@ -1552,15 +745,42 @@ This machine-readable projection of the student-approved assembly plan covers th
           "id": "title",
           "items": [
             {
-              "id": "rillway-heading",
+              "id": "listing-name",
               "component": "Text",
               "props": {
                 "as": "h1",
-                "variant": "title"
+                "variant": "stayHeading"
               },
               "children": [
                 "Rillway Cabin"
               ],
+              "states": [
+                "default"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "actions",
+          "items": [
+            {
+              "id": "share",
+              "component": "Button",
+              "props": {
+                "presentation": "caption"
+              },
+              "children": [
+                "Share"
+              ],
+              "states": [
+                "default"
+              ]
+            },
+            {
+              "id": "save",
+              "component": "StaySave",
+              "props": {},
+              "children": [],
               "states": [
                 "default"
               ]
@@ -1598,6 +818,24 @@ This machine-readable projection of the student-approved assembly plan covers th
           ]
         },
         {
+          "id": "photo-label",
+          "items": [
+            {
+              "id": "show-photos",
+              "component": "Button",
+              "props": {
+                "presentation": "photoCaption"
+              },
+              "children": [
+                "Show all photos"
+              ],
+              "states": [
+                "default"
+              ]
+            }
+          ]
+        },
+        {
           "id": "about",
           "items": [
             {
@@ -1605,7 +843,7 @@ This machine-readable projection of the student-approved assembly plan covers th
               "component": "Text",
               "props": {
                 "as": "h2",
-                "variant": "title"
+                "variant": "stayHeading"
               },
               "children": [
                 "Entire cabin in Townsend, Montana"
@@ -1619,38 +857,10 @@ This machine-readable projection of the student-approved assembly plan covers th
               "component": "Text",
               "props": {
                 "as": "p",
-                "variant": "body"
+                "variant": "kitBody"
               },
               "children": [
                 "Up to 6 guests · 1 bunk room · 3 sets of bunk beds"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "stay-score",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "4.91 Rating · 110 Reviews"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "dates",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Dec 12 – 17, 2026 · 5 nights · 1 guest"
               ],
               "states": [
                 "default"
@@ -1662,189 +872,100 @@ This machine-readable projection of the student-approved assembly plan covers th
           "id": "booking",
           "items": [
             {
-              "id": "price",
-              "component": "Text",
+              "id": "reservation-card",
+              "component": "Card",
               "props": {
-                "as": "h2",
-                "variant": "title"
+                "presentation": "reservation"
               },
               "children": [
-                "$440 night"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "reserve",
-              "component": "Button",
-              "props": {
-                "linkAppearance": "reserve",
-                "reservationLink": {
-                  "href": "/booking-confirmation"
+                {
+                  "id": "reserve",
+                  "component": "Button",
+                  "props": {
+                    "linkAppearance": "reserve",
+                    "reservationLink": {
+                      "href": "/booking-confirmation"
+                    }
+                  },
+                  "children": [
+                    "Reserve"
+                  ],
+                  "states": [
+                    "default"
+                  ]
                 }
-              },
-              "children": [
-                "Reserve"
               ],
               "states": [
                 "default"
-              ]
-            },
-            {
-              "id": "charged",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body-sm"
-              },
-              "children": [
-                "You won’t be charged yet"
               ],
-              "states": [
-                "default"
-              ]
+              "bindings": {
+                "trip": {
+                  "name": "trip",
+                  "purpose": "Shared Rillway Cabin prices, booking dates, and local source artwork."
+                }
+              }
             }
           ]
         },
         {
-          "id": "price-details",
+          "id": "guest-rating",
           "items": [
             {
-              "id": "fee-k-0",
+              "id": "rating-art",
+              "image": "kit-diamond",
+              "alt": ""
+            },
+            {
+              "id": "guest-title",
               "component": "Text",
               "props": {
-                "as": "p",
-                "variant": "body"
+                "as": "span",
+                "variant": "kitLabel"
               },
               "children": [
-                "$500 × 5 nights"
+                "Guest favourite"
               ],
               "states": [
                 "default"
               ]
             },
             {
-              "id": "fee-v-0",
+              "id": "guest-note",
               "component": "Text",
               "props": {
-                "as": "p",
-                "variant": "body"
+                "as": "span",
+                "variant": "kitBody"
               },
               "children": [
-                "$2,500"
+                "One of the most loved cabins, according to guests"
               ],
               "states": [
                 "default"
               ]
             },
             {
-              "id": "fee-k-1",
+              "id": "rating",
               "component": "Text",
               "props": {
-                "as": "p",
-                "variant": "body"
+                "as": "span",
+                "variant": "kitLabel"
               },
               "children": [
-                "Long stay discount"
+                "4.91 Rating"
               ],
               "states": [
                 "default"
               ]
             },
             {
-              "id": "fee-v-1",
+              "id": "reviews",
               "component": "Text",
               "props": {
-                "as": "p",
-                "variant": "body"
+                "as": "span",
+                "variant": "kitLabel"
               },
               "children": [
-                "-$300"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-k-2",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Cleaning fee"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-v-2",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "$200"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-k-3",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Service fee"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-v-3",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "$0"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "total-label",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Total before taxes"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "total",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "$2,400"
+                "110 Reviews"
               ],
               "states": [
                 "default"
@@ -1864,8 +985,8 @@ This machine-readable projection of the student-approved assembly plan covers th
               "id": "hl-title-0",
               "component": "Text",
               "props": {
-                "as": "p",
-                "variant": "body"
+                "as": "span",
+                "variant": "kitLabel"
               },
               "children": [
                 "Guest favourite"
@@ -1879,7 +1000,7 @@ This machine-readable projection of the student-approved assembly plan covers th
               "component": "Text",
               "props": {
                 "as": "p",
-                "variant": "body-sm"
+                "variant": "kitBody"
               },
               "children": [
                 "A quiet forest stay that guests return to year after year."
@@ -1902,8 +1023,8 @@ This machine-readable projection of the student-approved assembly plan covers th
               "id": "hl-title-1",
               "component": "Text",
               "props": {
-                "as": "p",
-                "variant": "body"
+                "as": "span",
+                "variant": "kitLabel"
               },
               "children": [
                 "Beside Deep Creek"
@@ -1917,7 +1038,7 @@ This machine-readable projection of the student-approved assembly plan covers th
               "component": "Text",
               "props": {
                 "as": "p",
-                "variant": "body-sm"
+                "variant": "kitBody"
               },
               "children": [
                 "Explore trails in Helena–Lewis and Clark National Forest."
@@ -1940,8 +1061,8 @@ This machine-readable projection of the student-approved assembly plan covers th
               "id": "hl-title-2",
               "component": "Text",
               "props": {
-                "as": "p",
-                "variant": "body"
+                "as": "span",
+                "variant": "kitLabel"
               },
               "children": [
                 "A rustic cabin with a fireplace"
@@ -1955,7 +1076,7 @@ This machine-readable projection of the student-approved assembly plan covers th
               "component": "Text",
               "props": {
                 "as": "p",
-                "variant": "body-sm"
+                "variant": "kitBody"
               },
               "children": [
                 "Bring drinking water, bedding and propane for the stove."
@@ -1978,8 +1099,8 @@ This machine-readable projection of the student-approved assembly plan covers th
               "id": "hl-title-3",
               "component": "Text",
               "props": {
-                "as": "p",
-                "variant": "body"
+                "as": "span",
+                "variant": "kitLabel"
               },
               "children": [
                 "Unplug in the forest"
@@ -1993,7 +1114,7 @@ This machine-readable projection of the student-approved assembly plan covers th
               "component": "Text",
               "props": {
                 "as": "p",
-                "variant": "body-sm"
+                "variant": "kitBody"
               },
               "children": [
                 "There is no electricity or running water at this cabin."
@@ -2016,8 +1137,8 @@ This machine-readable projection of the student-approved assembly plan covers th
               "id": "hl-title-4",
               "component": "Text",
               "props": {
-                "as": "p",
-                "variant": "body"
+                "as": "span",
+                "variant": "kitLabel"
               },
               "children": [
                 "Hosted by the forest cabin team"
@@ -2031,7 +1152,7 @@ This machine-readable projection of the student-approved assembly plan covers th
               "component": "Text",
               "props": {
                 "as": "p",
-                "variant": "body-sm"
+                "variant": "kitBody"
               },
               "children": [
                 "Montana cabin stays · Townsend, Montana"
@@ -2045,6 +1166,30 @@ This machine-readable projection of the student-approved assembly plan covers th
         {
           "id": "description",
           "items": [
+            {
+              "id": "translated",
+              "component": "Card",
+              "props": {},
+              "children": [
+                {
+                  "id": "translated-text",
+                  "component": "Text",
+                  "props": {
+                    "as": "p",
+                    "variant": "kitBody"
+                  },
+                  "children": [
+                    "Some information has been automatically translated.  Show original"
+                  ],
+                  "states": [
+                    "default"
+                  ]
+                }
+              ],
+              "states": [
+                "default"
+              ]
+            },
             {
               "id": "forest",
               "component": "Text",
@@ -2072,6 +1217,19 @@ This machine-readable projection of the student-approved assembly plan covers th
               "states": [
                 "default"
               ]
+            },
+            {
+              "id": "read-more",
+              "component": "Button",
+              "props": {
+                "presentation": "caption"
+              },
+              "children": [
+                "Show more"
+              ],
+              "states": [
+                "default"
+              ]
             }
           ]
         },
@@ -2083,7 +1241,7 @@ This machine-readable projection of the student-approved assembly plan covers th
               "component": "Text",
               "props": {
                 "as": "h2",
-                "variant": "title"
+                "variant": "stayHeading"
               },
               "children": [
                 "Where you’ll sleep"
@@ -2098,1005 +1256,181 @@ This machine-readable projection of the student-approved assembly plan covers th
           "id": "sleep",
           "items": [
             {
-              "id": "sleep-one",
-              "image": "rillway-gallery-bunks",
-              "alt": "Bunk beds in the cabin"
-            },
-            {
-              "id": "sleep-two",
-              "image": "rillway-gallery-bunks",
-              "alt": "A second detail of the same bunk room"
-            },
-            {
-              "id": "bunk",
-              "component": "Text",
+              "id": "sleep-bunks",
+              "component": "Card",
               "props": {
-                "as": "p",
-                "variant": "body"
+                "presentation": "sleep"
               },
-              "children": [
-                "Bunk room · 3 sets of bunk beds"
-              ],
+              "children": [],
               "states": [
                 "default"
-              ]
+              ],
+              "bindings": {
+                "staySummary": {
+                  "name": "bunks",
+                  "purpose": "Bunk room photo and description."
+                }
+              }
             },
             {
-              "id": "bedding",
-              "component": "Text",
+              "id": "sleep-beds",
+              "component": "Card",
               "props": {
-                "as": "p",
-                "variant": "body"
+                "presentation": "sleep"
               },
-              "children": [
-                "Bunk arrangement · Bring your own bedding"
-              ],
+              "children": [],
               "states": [
                 "default"
-              ]
+              ],
+              "bindings": {
+                "staySummary": {
+                  "name": "beds",
+                  "purpose": "Bunk room photo and description."
+                }
+              }
             }
           ]
         },
         {
-          "id": "inspiration",
+          "id": "footer",
           "items": [
             {
-              "id": "inspire-title",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Inspiration for future getaways"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "destinations",
-          "items": [
-            {
-              "id": "city-0",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Whitefish"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-0",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Cabin rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-1",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Missoula"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-1",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Apartment rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-2",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Helena"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-2",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Historic stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-3",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "West Glacier"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-3",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Lodge rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-4",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Flathead Lake"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-4",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Lakeside stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-5",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Bigfork"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-5",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Cottage rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-6",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Bozeman"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-6",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Guest suites"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-7",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Livingston"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-7",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Riverside stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-8",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Red Lodge"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-8",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Mountain stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-9",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Big Sky"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-9",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Chalet rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-10",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Gardiner"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-10",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Gateway stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-11",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Townsend"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-11",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Forest cabins"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-12",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Kalispell"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-12",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Vacation rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-13",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Seeley Lake"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-13",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Lakeside cabins"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-14",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Columbia Falls"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-14",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Family stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-15",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Ennis"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-15",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Fishing retreats"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-16",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Choteau"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-16",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Prairie stays"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "footer-support",
-          "items": [
-            {
-              "id": "footer-title-0",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Support"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Help Center"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Get help with a safety issue"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "AirCover"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Travel insurance"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Anti-discrimination"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-5",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Disability support"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-6",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Cancellation options"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-7",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Report a neighborhood concern"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "footer-hosting",
-          "items": [
-            {
-              "id": "footer-title-1",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Hosting"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb your home"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb your experience"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb your service"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "AirCover for Hosts"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Hosting resources"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-5",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Community forum"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-6",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Hosting responsibly"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-7",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb-friendly apartments"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-8",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Join a free hosting class"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-9",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Find a co-host"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-10",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Refer a host"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "footer-airbnb",
-          "items": [
-            {
-              "id": "footer-title-2",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Airbnb"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "2026 Summer Release"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Newsroom"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Careers"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Investors"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Gift cards"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-5",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb.org emergency stays"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "legal",
-          "items": [
-            {
-              "id": "copyright",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body-sm"
-              },
-              "children": [
-                "© 2026 Airbnb, Inc.   ·   Privacy   ·   Terms   ·   Sitemap"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "English (US)"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "$ USD"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Facebook"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "X"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Instagram"
-              ],
+              "id": "site-footer",
+              "component": "Footer",
+              "props": {
+                "title": "Inspiration for future getaways",
+                "topics": [
+                  "Popular",
+                  "Arts & culture",
+                  "Beach",
+                  "Mountains",
+                  "Outdoors",
+                  "Things to do",
+                  "Travel tips & inspiration",
+                  "Airbnb-friendly apartments"
+                ],
+                "destinations": [
+                  {
+                    "name": "Whitefish",
+                    "description": "Cabin rentals"
+                  },
+                  {
+                    "name": "Missoula",
+                    "description": "Apartment rentals"
+                  },
+                  {
+                    "name": "Helena",
+                    "description": "Historic stays"
+                  },
+                  {
+                    "name": "West Glacier",
+                    "description": "Lodge rentals"
+                  },
+                  {
+                    "name": "Flathead Lake",
+                    "description": "Lakeside stays"
+                  },
+                  {
+                    "name": "Bigfork",
+                    "description": "Cottage rentals"
+                  },
+                  {
+                    "name": "Bozeman",
+                    "description": "Guest suites"
+                  },
+                  {
+                    "name": "Livingston",
+                    "description": "Riverside stays"
+                  },
+                  {
+                    "name": "Red Lodge",
+                    "description": "Mountain stays"
+                  },
+                  {
+                    "name": "Big Sky",
+                    "description": "Chalet rentals"
+                  },
+                  {
+                    "name": "Gardiner",
+                    "description": "Gateway stays"
+                  },
+                  {
+                    "name": "Townsend",
+                    "description": "Forest cabins"
+                  },
+                  {
+                    "name": "Kalispell",
+                    "description": "Vacation rentals"
+                  },
+                  {
+                    "name": "Seeley Lake",
+                    "description": "Lakeside cabins"
+                  },
+                  {
+                    "name": "Columbia Falls",
+                    "description": "Family stays"
+                  },
+                  {
+                    "name": "Ennis",
+                    "description": "Fishing retreats"
+                  },
+                  {
+                    "name": "Choteau",
+                    "description": "Prairie stays"
+                  }
+                ],
+                "groups": [
+                  {
+                    "title": "Support",
+                    "labels": [
+                      "Help Center",
+                      "Get help with a safety issue",
+                      "AirCover",
+                      "Travel insurance",
+                      "Anti-discrimination",
+                      "Disability support",
+                      "Cancellation options",
+                      "Report a neighborhood concern"
+                    ]
+                  },
+                  {
+                    "title": "Hosting",
+                    "labels": [
+                      "Airbnb your home",
+                      "Airbnb your experience",
+                      "Airbnb your service",
+                      "AirCover for Hosts",
+                      "Hosting resources",
+                      "Community forum",
+                      "Hosting responsibly",
+                      "Airbnb-friendly apartments",
+                      "Join a free hosting class",
+                      "Find a co-host",
+                      "Refer a host"
+                    ]
+                  },
+                  {
+                    "title": "Airbnb",
+                    "labels": [
+                      "2026 Summer Release",
+                      "Newsroom",
+                      "Careers",
+                      "Investors",
+                      "Gift cards",
+                      "Airbnb.org emergency stays"
+                    ]
+                  }
+                ],
+                "copyright": "© 2026 Airbnb, Inc.   ·   Privacy   ·   Terms   ·   Sitemap",
+                "legal": [
+                  "English (US)",
+                  "$ USD",
+                  "Facebook",
+                  "X",
+                  "Instagram"
+                ]
+              },
+              "children": [],
               "states": [
                 "default"
               ]
@@ -3106,224 +1440,191 @@ This machine-readable projection of the student-approved assembly plan covers th
       ],
       "layout": {
         "root": {
+          "display": "grid",
           "max-width": "var(--spacing-navigation-header-width)",
           "margin-inline": "auto",
-          "display": "grid",
-          "grid-template-columns": "repeat(18,minmax(0,1fr))"
+          "grid-template-columns": "80fr 80fr 652fr 95fr 373fr 80fr 80fr",
+          "grid-template-rows": "auto calc(var(--spacing) * 26.5) auto calc(var(--spacing) * 19) minmax(calc(var(--spacing) * 29),auto) minmax(calc(var(--spacing) * 29),auto) repeat(5,minmax(calc(var(--spacing) * 14),auto)) calc(var(--spacing) * 38.25) minmax(calc(var(--spacing) * 92),auto) calc(var(--spacing) * 19.5) auto calc(var(--spacing) * 72.75) auto"
         },
         "header": {
+          "grid-row": "1",
           "grid-column": "1 / -1"
         },
         "title": {
-          "grid-column": "1 / -1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)"
+          "grid-row": "2",
+          "grid-column": "2 / 6",
+          "align-self": "center"
+        },
+        "actions": {
+          "grid-row": "2",
+          "grid-column": "5 / 7",
+          "display": "flex",
+          "align-self": "center",
+          "justify-content": "end",
+          "margin-inline": "0 calc(var(--spacing) * 11.75)",
+          "gap": "calc(var(--spacing) * 6)"
         },
         "photos": {
-          "grid-column": "1 / -1",
+          "grid-row": "3",
+          "grid-column": "2 / 7",
           "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 2)",
-          "grid-template-columns": "2fr 1fr 1fr"
-        },
-        "about": {
-          "grid-column": "3 / 11",
-          "display": "grid",
-          "padding-inline": "0",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "4",
-          "align-content": "start"
-        },
-        "booking": {
-          "grid-column": "12 / 17",
-          "display": "grid",
-          "padding-inline": "0",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "4"
-        },
-        "price-details": {
-          "grid-column": "12 / 17",
-          "display": "grid",
-          "padding-inline": "0",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "5 / 9",
-          "grid-template-columns": "1fr auto",
-          "align-content": "start"
-        },
-        "sleep-title": {
-          "grid-column": "3 / 12",
-          "display": "grid",
-          "padding-inline": "0",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "11"
-        },
-        "sleep": {
-          "grid-column": "3 / 12",
-          "display": "grid",
-          "padding-inline": "0",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "justify-items": "start",
-          "grid-row": "12",
-          "grid-template-columns": "repeat(2,minmax(0,1fr))"
-        },
-        "inspiration": {
-          "grid-column": "1 / -1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "margin-block": "calc(var(--spacing) * 14) 0",
-          "grid-row": "13"
-        },
-        "destinations": {
-          "display": "grid",
-          "grid-template-columns": "repeat(6,minmax(0,1fr))",
-          "grid-template-rows": "repeat(6,auto)",
-          "grid-auto-flow": "column",
-          "row-gap": "calc(var(--spacing) * 1)",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "grid-column": "1 / -1",
-          "grid-row": "14"
-        },
-        "footer-support": {
-          "grid-column": "1 / span 6",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "15",
-          "align-content": "start"
-        },
-        "footer-hosting": {
-          "grid-column": "7 / span 6",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "15",
-          "align-content": "start"
-        },
-        "footer-airbnb": {
-          "grid-column": "13 / span 6",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "15",
-          "align-content": "start"
-        },
-        "legal": {
-          "grid-column": "1 / -1",
-          "display": "flex",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 5)",
-          "flex-wrap": "wrap",
-          "justify-content": "space-between",
-          "margin-block": "calc(var(--spacing) * 8)",
-          "grid-row": "16"
+          "grid-template-columns": "640fr 312fr 312fr",
+          "gap": "calc(var(--spacing) * 2)"
         },
         "photo-exterior": {
+          "display": "block",
           "width": "100%",
+          "grid-column": "1",
           "grid-row": "1 / 3"
         },
         "photo-road": {
-          "width": "100%"
+          "display": "block",
+          "width": "100%",
+          "grid-column": "2",
+          "grid-row": "1"
         },
         "photo-side": {
+          "display": "block",
           "width": "100%",
-          "grid-row": "2",
-          "grid-column": "2"
+          "grid-column": "2",
+          "grid-row": "2"
         },
         "photo-bunks": {
+          "display": "block",
           "width": "100%",
-          "grid-row": "1",
-          "grid-column": "3"
+          "grid-column": "3",
+          "grid-row": "1"
         },
         "photo-fireplace": {
-          "width": "100%"
+          "display": "block",
+          "width": "100%",
+          "grid-column": "3",
+          "grid-row": "2"
+        },
+        "photo-label": {
+          "grid-row": "3",
+          "grid-column": "5 / 7",
+          "align-self": "end",
+          "justify-items": "end",
+          "display": "grid",
+          "margin-inline": "0 calc(var(--spacing) * 8.75)",
+          "margin-block": "0 calc(var(--spacing) * 5.25)"
+        },
+        "about": {
+          "grid-row": "5",
+          "grid-column": "3 / 4",
+          "display": "grid",
+          "align-content": "center",
+          "gap": "calc(var(--spacing) * 1.5)"
+        },
+        "booking": {
+          "grid-row": "5 / 12",
+          "grid-column": "5 / 6",
+          "align-self": "start",
+          "margin-block": "calc(var(--spacing) * 1) 0"
+        },
+        "guest-rating": {
+          "grid-row": "6",
+          "grid-column": "3 / 4",
+          "display": "grid",
+          "grid-template-columns": "calc(var(--spacing) * 8) 1fr 2.8fr 1fr 1fr",
+          "gap": "calc(var(--spacing) * 4.5)",
+          "align-items": "center",
+          "padding-inline": "calc(var(--spacing) * 5)",
+          "align-self": "start",
+          "min-height": "calc(var(--spacing) * 22.75)"
+        },
+        "rating-art": {
+          "width": "calc(var(--spacing) * 8)"
         },
         "highlight-0": {
+          "grid-row": "7",
+          "grid-column": "3 / 4",
           "display": "grid",
-          "grid-column": "3 / 11",
-          "grid-row": "5",
+          "align-content": "start",
           "grid-template-columns": "calc(var(--spacing) * 8) 1fr",
           "column-gap": "calc(var(--spacing) * 4)",
-          "padding-block": "calc(var(--spacing) * 2)"
+          "row-gap": "calc(var(--spacing) * 0.75)"
         },
         "hl-img-0": {
           "width": "calc(var(--spacing) * 8)",
           "grid-row": "1 / 3"
         },
         "highlight-1": {
+          "grid-row": "8",
+          "grid-column": "3 / 4",
           "display": "grid",
-          "grid-column": "3 / 11",
-          "grid-row": "6",
+          "align-content": "start",
           "grid-template-columns": "calc(var(--spacing) * 8) 1fr",
           "column-gap": "calc(var(--spacing) * 4)",
-          "padding-block": "calc(var(--spacing) * 2)"
+          "row-gap": "calc(var(--spacing) * 0.75)"
         },
         "hl-img-1": {
           "width": "calc(var(--spacing) * 8)",
           "grid-row": "1 / 3"
         },
         "highlight-2": {
+          "grid-row": "9",
+          "grid-column": "3 / 4",
           "display": "grid",
-          "grid-column": "3 / 11",
-          "grid-row": "7",
+          "align-content": "start",
           "grid-template-columns": "calc(var(--spacing) * 8) 1fr",
           "column-gap": "calc(var(--spacing) * 4)",
-          "padding-block": "calc(var(--spacing) * 2)"
+          "row-gap": "calc(var(--spacing) * 0.75)"
         },
         "hl-img-2": {
           "width": "calc(var(--spacing) * 8)",
           "grid-row": "1 / 3"
         },
         "highlight-3": {
+          "grid-row": "10",
+          "grid-column": "3 / 4",
           "display": "grid",
-          "grid-column": "3 / 11",
-          "grid-row": "8",
+          "align-content": "start",
           "grid-template-columns": "calc(var(--spacing) * 8) 1fr",
           "column-gap": "calc(var(--spacing) * 4)",
-          "padding-block": "calc(var(--spacing) * 2)"
+          "row-gap": "calc(var(--spacing) * 0.75)"
         },
         "hl-img-3": {
           "width": "calc(var(--spacing) * 8)",
           "grid-row": "1 / 3"
         },
         "highlight-4": {
+          "grid-row": "11",
+          "grid-column": "3 / 4",
           "display": "grid",
-          "grid-column": "3 / 11",
-          "grid-row": "9",
+          "align-content": "start",
           "grid-template-columns": "calc(var(--spacing) * 8) 1fr",
           "column-gap": "calc(var(--spacing) * 4)",
-          "padding-block": "calc(var(--spacing) * 2)"
+          "row-gap": "calc(var(--spacing) * 0.75)"
         },
         "hl-img-4": {
           "width": "calc(var(--spacing) * 8)",
           "grid-row": "1 / 3"
         },
         "description": {
-          "grid-column": "3 / 11",
-          "grid-row": "10",
+          "grid-row": "13",
+          "grid-column": "3 / 4",
           "display": "grid",
-          "gap": "calc(var(--spacing) * 4)",
-          "padding-block": "calc(var(--spacing) * 12)"
+          "align-content": "start",
+          "justify-items": "start",
+          "gap": "calc(var(--spacing) * 6)"
         },
-        "sleep-one": {
-          "width": "100%"
+        "sleep-title": {
+          "grid-row": "14",
+          "grid-column": "3 / 4",
+          "align-self": "center"
         },
-        "sleep-two": {
-          "width": "100%"
+        "sleep": {
+          "grid-row": "15",
+          "grid-column": "3 / 4",
+          "display": "grid",
+          "grid-template-columns": "repeat(2,minmax(0,1fr))",
+          "gap": "calc(var(--spacing) * 3.25)"
+        },
+        "footer": {
+          "grid-row": "17",
+          "grid-column": "1 / -1"
         }
       }
     },
@@ -3356,10 +1657,12 @@ This machine-readable projection of the student-approved assembly plan covers th
           "items": [
             {
               "id": "back",
-              "component": "Link",
+              "component": "Button",
               "props": {
-                "href": "/listing/rillway-cabin",
-                "variant": "footer"
+                "linkAppearance": "back",
+                "reservationLink": {
+                  "href": "/listing/rillway-cabin"
+                }
               },
               "children": [
                 "Back"
@@ -3373,7 +1676,7 @@ This machine-readable projection of the student-approved assembly plan covers th
               "component": "Text",
               "props": {
                 "as": "h1",
-                "variant": "title"
+                "variant": "stayHeading"
               },
               "children": [
                 "Booking confirmation"
@@ -3411,9 +1714,27 @@ This machine-readable projection of the student-approved assembly plan covers th
                 ],
                 "defaultOpen": [
                   "confirmed"
-                ]
+                ],
+                "contentItemId": "confirmed"
               },
-              "children": [],
+              "children": [
+                {
+                  "id": "return-home",
+                  "component": "Button",
+                  "props": {
+                    "linkAppearance": "backToStays",
+                    "reservationLink": {
+                      "href": "/"
+                    }
+                  },
+                  "children": [
+                    "Back to stays"
+                  ],
+                  "states": [
+                    "default"
+                  ]
+                }
+              ],
               "states": [
                 "default"
               ]
@@ -3424,1196 +1745,164 @@ This machine-readable projection of the student-approved assembly plan covers th
           "id": "receipt",
           "items": [
             {
-              "id": "receipt-thumb",
-              "image": "rillway-cabin-exterior",
-              "alt": "Rillway Cabin exterior"
-            },
-            {
-              "id": "receipt-name",
-              "component": "Text",
+              "id": "booking-receipt",
+              "component": "Card",
               "props": {
-                "as": "h2",
-                "variant": "title"
+                "presentation": "receipt"
               },
-              "children": [
-                "Rillway Cabin"
-              ],
+              "children": [],
               "states": [
                 "default"
-              ]
-            },
-            {
-              "id": "receipt-type",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Entire cabin"
               ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "stay-score",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "4.91 Rating · 110 Reviews"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "dates",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Dec 12 – 17, 2026 · 5 nights · 1 guest"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-k-0",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "$500 × 5 nights"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-v-0",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "$2,500"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-k-1",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Long stay discount"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-v-1",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "-$300"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-k-2",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Cleaning fee"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-v-2",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "$200"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-k-3",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Service fee"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "fee-v-3",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "$0"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "total-label",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Total (USD)"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "total",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "$2,400"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "cancel-head",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Cancellation information"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "cancel",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body"
-              },
-              "children": [
-                "Review the cabin policy before making a reservation."
-              ],
-              "states": [
-                "default"
-              ]
+              "bindings": {
+                "trip": {
+                  "name": "trip",
+                  "purpose": "Shared Rillway Cabin prices, booking dates, and local source artwork."
+                }
+              }
             }
           ]
         },
         {
-          "id": "inspiration",
+          "id": "footer",
           "items": [
             {
-              "id": "inspire-title",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Inspiration for future getaways"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "destinations",
-          "items": [
-            {
-              "id": "city-0",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Whitefish"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-0",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Cabin rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-1",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Missoula"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-1",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Apartment rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-2",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Helena"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-2",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Historic stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-3",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "West Glacier"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-3",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Lodge rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-4",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Flathead Lake"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-4",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Lakeside stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-5",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Bigfork"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-5",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Cottage rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-6",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Bozeman"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-6",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Guest suites"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-7",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Livingston"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-7",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Riverside stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-8",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Red Lodge"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-8",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Mountain stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-9",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Big Sky"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-9",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Chalet rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-10",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Gardiner"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-10",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Gateway stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-11",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Townsend"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-11",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Forest cabins"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-12",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Kalispell"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-12",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Vacation rentals"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-13",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Seeley Lake"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-13",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Lakeside cabins"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-14",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Columbia Falls"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-14",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Family stays"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-15",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Ennis"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-15",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Fishing retreats"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "city-16",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Choteau"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "lodging-16",
-              "component": "Text",
-              "props": {
-                "as": "span",
-                "variant": "body-sm"
-              },
-              "children": [
-                "Prairie stays"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "footer-support",
-          "items": [
-            {
-              "id": "footer-title-0",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Support"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Help Center"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Get help with a safety issue"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "AirCover"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Travel insurance"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Anti-discrimination"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-5",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Disability support"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-6",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Cancellation options"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-0-7",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Report a neighborhood concern"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "footer-hosting",
-          "items": [
-            {
-              "id": "footer-title-1",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Hosting"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb your home"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb your experience"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb your service"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "AirCover for Hosts"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Hosting resources"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-5",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Community forum"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-6",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Hosting responsibly"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-7",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb-friendly apartments"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-8",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Join a free hosting class"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-9",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Find a co-host"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-1-10",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Refer a host"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "footer-airbnb",
-          "items": [
-            {
-              "id": "footer-title-2",
-              "component": "Text",
-              "props": {
-                "as": "h2",
-                "variant": "title"
-              },
-              "children": [
-                "Airbnb"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "2026 Summer Release"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Newsroom"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Careers"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Investors"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Gift cards"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "foot-2-5",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Airbnb.org emergency stays"
-              ],
-              "states": [
-                "default"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "legal",
-          "items": [
-            {
-              "id": "copyright",
-              "component": "Text",
-              "props": {
-                "as": "p",
-                "variant": "body-sm"
-              },
-              "children": [
-                "© 2026 Airbnb, Inc.   ·   Privacy   ·   Terms   ·   Sitemap"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-0",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "English (US)"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-1",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "$ USD"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-2",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Facebook"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-3",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "X"
-              ],
-              "states": [
-                "default"
-              ]
-            },
-            {
-              "id": "legal-4",
-              "component": "Link",
-              "props": {
-                "variant": "footer"
-              },
-              "children": [
-                "Instagram"
-              ],
+              "id": "site-footer",
+              "component": "Footer",
+              "props": {
+                "title": "Inspiration for future getaways",
+                "topics": [
+                  "Popular",
+                  "Arts & culture",
+                  "Beach",
+                  "Mountains",
+                  "Outdoors",
+                  "Things to do",
+                  "Travel tips & inspiration",
+                  "Airbnb-friendly apartments"
+                ],
+                "destinations": [
+                  {
+                    "name": "Whitefish",
+                    "description": "Cabin rentals"
+                  },
+                  {
+                    "name": "Missoula",
+                    "description": "Apartment rentals"
+                  },
+                  {
+                    "name": "Helena",
+                    "description": "Historic stays"
+                  },
+                  {
+                    "name": "West Glacier",
+                    "description": "Lodge rentals"
+                  },
+                  {
+                    "name": "Flathead Lake",
+                    "description": "Lakeside stays"
+                  },
+                  {
+                    "name": "Bigfork",
+                    "description": "Cottage rentals"
+                  },
+                  {
+                    "name": "Bozeman",
+                    "description": "Guest suites"
+                  },
+                  {
+                    "name": "Livingston",
+                    "description": "Riverside stays"
+                  },
+                  {
+                    "name": "Red Lodge",
+                    "description": "Mountain stays"
+                  },
+                  {
+                    "name": "Big Sky",
+                    "description": "Chalet rentals"
+                  },
+                  {
+                    "name": "Gardiner",
+                    "description": "Gateway stays"
+                  },
+                  {
+                    "name": "Townsend",
+                    "description": "Forest cabins"
+                  },
+                  {
+                    "name": "Kalispell",
+                    "description": "Vacation rentals"
+                  },
+                  {
+                    "name": "Seeley Lake",
+                    "description": "Lakeside cabins"
+                  },
+                  {
+                    "name": "Columbia Falls",
+                    "description": "Family stays"
+                  },
+                  {
+                    "name": "Ennis",
+                    "description": "Fishing retreats"
+                  },
+                  {
+                    "name": "Choteau",
+                    "description": "Prairie stays"
+                  }
+                ],
+                "groups": [
+                  {
+                    "title": "Support",
+                    "labels": [
+                      "Help Center",
+                      "Get help with a safety issue",
+                      "AirCover",
+                      "Travel insurance",
+                      "Anti-discrimination",
+                      "Disability support",
+                      "Cancellation options",
+                      "Report a neighborhood concern"
+                    ]
+                  },
+                  {
+                    "title": "Hosting",
+                    "labels": [
+                      "Airbnb your home",
+                      "Airbnb your experience",
+                      "Airbnb your service",
+                      "AirCover for Hosts",
+                      "Hosting resources",
+                      "Community forum",
+                      "Hosting responsibly",
+                      "Airbnb-friendly apartments",
+                      "Join a free hosting class",
+                      "Find a co-host",
+                      "Refer a host"
+                    ]
+                  },
+                  {
+                    "title": "Airbnb",
+                    "labels": [
+                      "2026 Summer Release",
+                      "Newsroom",
+                      "Careers",
+                      "Investors",
+                      "Gift cards",
+                      "Airbnb.org emergency stays"
+                    ]
+                  }
+                ],
+                "copyright": "© 2026 Airbnb, Inc.   ·   Privacy   ·   Terms   ·   Sitemap",
+                "legal": [
+                  "English (US)",
+                  "$ USD",
+                  "Facebook",
+                  "X",
+                  "Instagram"
+                ]
+              },
+              "children": [],
               "states": [
                 "default"
               ]
@@ -4623,103 +1912,34 @@ This machine-readable projection of the student-approved assembly plan covers th
       ],
       "layout": {
         "root": {
+          "display": "grid",
           "max-width": "var(--spacing-navigation-header-width)",
           "margin-inline": "auto",
-          "display": "grid",
-          "grid-template-columns": "repeat(18,minmax(0,1fr))"
+          "grid-template-columns": "144fr 71fr 540fr 80fr 394fr 211fr",
+          "grid-template-rows": "auto calc(var(--spacing) * 31.75) minmax(calc(var(--spacing) * 231.5),auto) auto"
         },
         "header": {
+          "grid-row": "1",
           "grid-column": "1 / -1"
         },
         "title": {
-          "grid-column": "3 / 17",
+          "grid-row": "2",
+          "grid-column": "2 / 6",
           "display": "flex",
-          "padding-inline": "0",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
+          "gap": "calc(var(--spacing) * 6)",
           "align-items": "center"
         },
         "panels": {
-          "grid-column": "4 / 11",
-          "display": "grid",
-          "padding-inline": "0",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
           "grid-row": "3",
-          "max-width": "calc(var(--spacing) * 135)",
-          "margin-inline": "auto",
-          "width": "100%",
-          "align-content": "start"
+          "grid-column": "3 / 4"
         },
         "receipt": {
-          "grid-column": "12 / 17",
-          "display": "grid",
-          "padding-inline": "0",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
           "grid-row": "3",
-          "align-content": "start"
+          "grid-column": "5 / 6"
         },
-        "inspiration": {
-          "grid-column": "1 / -1",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "margin-block": "calc(var(--spacing) * 14) 0",
-          "grid-row": "4"
-        },
-        "destinations": {
-          "display": "grid",
-          "grid-template-columns": "repeat(6,minmax(0,1fr))",
-          "grid-template-rows": "repeat(6,auto)",
-          "grid-auto-flow": "column",
-          "row-gap": "calc(var(--spacing) * 1)",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "grid-column": "1 / -1",
-          "grid-row": "5"
-        },
-        "footer-support": {
-          "grid-column": "1 / span 6",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "6",
-          "align-content": "start"
-        },
-        "footer-hosting": {
-          "grid-column": "7 / span 6",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "6",
-          "align-content": "start"
-        },
-        "footer-airbnb": {
-          "grid-column": "13 / span 6",
-          "display": "grid",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 3)",
-          "grid-row": "6",
-          "align-content": "start"
-        },
-        "legal": {
-          "grid-column": "1 / -1",
-          "display": "flex",
-          "padding-inline": "var(--spacing-navigation-header-inset)",
-          "padding-block": "calc(var(--spacing) * 6)",
-          "gap": "calc(var(--spacing) * 5)",
-          "flex-wrap": "wrap",
-          "justify-content": "space-between",
-          "margin-block": "calc(var(--spacing) * 8)",
-          "grid-row": "7"
-        },
-        "receipt-thumb": {
-          "width": "calc(var(--spacing) * 26)"
+        "footer": {
+          "grid-row": "4",
+          "grid-column": "1 / -1"
         }
       }
     }

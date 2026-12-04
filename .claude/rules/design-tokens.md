@@ -1,9 +1,9 @@
-<!-- @ds-generated db779a9dc7bcdaeb — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated 656ece7fb2d774cf — `pnpm ds:gen` 이 만든 파일입니다.
    ds.config.json + 실제 토큰에서 생성
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # 디자인 토큰 (MUST)
 
-> 현재 해석: L2a — primitive 까지 선언, semantic 을 추론
+> 현재 해석: 학생 팔레트: 선언/승인 역할만 적용
 >
 > 이 파일은 `ds.config.json` 과 실제 토큰에서 생성됩니다. 손으로 쓴 규칙은 토큰 이름이 바뀌는 순간 거짓말이 되기 때문입니다.
 
@@ -26,22 +26,25 @@
 ## 쓸 수 있는 semantic 토큰 (이게 전부다)
 
 ```css
---color-bg   /* gray-50 */
---color-surface   /* gray-50 */
---color-text   /* gray-900 */
---color-text-secondary   /* gray-500 */
---color-text-disabled   /* gray-400 */
---color-border   /* gray-300 */
---color-border-strong   /* gray-400 */
---color-surface-raised   /* gray-50 */
---color-primary   /* blue-500 */
---color-primary-hover   /* blue-600 */
---color-primary-active   /* blue-700 */
---color-on-primary   /* gray-50 */
---color-danger   /* red-500 */
---color-warning   /* amber-500 */
---color-success   /* green-500 */
---color-info   /* blue-500 */
+--color-bg   /* background-page */
+--color-surface   /* shade-01 */
+--color-surface-raised   /* shade-01 */
+--color-border   /* border-default */
+--color-border-strong   /* neutral-04 */
+--color-text   /* text-primary */
+--color-text-secondary   /* palette-text-secondary */
+--color-text-disabled   /* shade-01 */
+--color-primary   /* brand-primary */
+--color-primary-hover   /* primary-01 */
+--color-primary-active   /* accent-02 */
+--color-on-primary   /* shade-01 */
+--color-danger   /* feedback-error */
+--color-success   /* feedback-success */
+--color-warning   /* error-02 */
+--color-info   /* link */
+--color-border-subtle   /* background-muted */
+--color-text-muted   /* text-tertiary */
+--color-footer-surface   /* neutral-01 */
 ```
 
 ## layout 토큰
@@ -51,6 +54,35 @@
 --radius-lg: 12px;
 --spacing: 4px;
 --border-width-thin: 1px;
+--shadow-elevation-03: 0px 6px 16px 0px #0000001F;
+--spacing-navigation-header-width: 1440px;
+--spacing-navigation-header-height: 81px;
+--spacing-navigation-header-inset: 80px;
+--spacing-navigation-logo-width: 102px;
+--spacing-navigation-logo-height: 32px;
+--spacing-navigation-compact-width: 352px;
+--spacing-navigation-compact-height: 48px;
+--spacing-navigation-account-width: 249px;
+--spacing-navigation-account-gap: 24px;
+--spacing-navigation-search-left: 28px;
+--spacing-navigation-search-right: 8px;
+--spacing-navigation-label-gap: 16px;
+--spacing-navigation-expanded-width: 743px;
+--spacing-navigation-expanded-height: 64px;
+--spacing-navigation-expanded-inset: 6px;
+--spacing-navigation-field-wide: 209px;
+--spacing-navigation-field-narrow: 129px;
+--spacing-navigation-field-inset: 24px;
+--spacing-navigation-field-gap: 4px;
+--spacing-navigation-expanded-divider: 25px;
+--radius-navigation-pill: 500px;
+--text-hero-heading: 32px;
+--leading-reserve-label: 1.1875;
+--gradient-reserve-hover: radial-gradient(ellipse 103.954769% 1413.541176% at -3.9548% 100%, #D43851 0%, #DD4057 52.8348%, #E4455C 100%);
+--gradient-reserve-default: radial-gradient(ellipse 103.954769% 1413.541176% at -3.9548% 100%, #D33753 0%, #D13660 52.8348%, #C72D65 100%);
+--duration-reserve-hover: 300ms;
+--ease-reserve-dissolve: ease-out;
+--shadow-navigation-search-lift: 0 4px 2px rgba(0,0,0,0.04);
 --color-overlay: rgb(0 0 0 / 45%);
 --radius-sm: 4px;
 --radius-full: 9999px;
@@ -70,30 +102,92 @@
 --font-weight-bold: 700;
 --leading-tight: 1.25;
 --leading-normal: 1.5;
+--text-type-body-copy-13pt-semibold: 13px;
+--font-weight-type-body-copy-13pt-semibold: 600;
+--font-type-body-copy-13pt-semibold: "Inter", var(--font-sans);
+--tracking-type-body-copy-13pt-semibold: 0px;
+--text-type-body-copy-13pt-regular: 13px;
+--font-weight-type-body-copy-13pt-regular: 400;
+--font-type-body-copy-13pt-regular: "Inter", var(--font-sans);
+--tracking-type-body-copy-13pt-regular: 0px;
+--text-type-body-copy-14pt-semibold: 14px;
+--font-weight-type-body-copy-14pt-semibold: 600;
+--font-type-body-copy-14pt-semibold: "Inter", var(--font-sans);
+--tracking-type-body-copy-14pt-semibold: 0px;
+--text-type-body-copy-12pt-regular: 12px;
+--font-weight-type-body-copy-12pt-regular: 400;
+--font-type-body-copy-12pt-regular: "Inter", var(--font-sans);
+--tracking-type-body-copy-12pt-regular: 0px;
+--text-type-body-copy-18pt-semibold: 18px;
+--font-weight-type-body-copy-18pt-semibold: 600;
+--font-type-body-copy-18pt-semibold: "Inter", var(--font-sans);
+--tracking-type-body-copy-18pt-semibold: 0px;
+--text-type-mirco-text-10pt-semibold: 10px;
+--font-weight-type-mirco-text-10pt-semibold: 600;
+--font-type-mirco-text-10pt-semibold: "Inter", var(--font-sans);
+--tracking-type-mirco-text-10pt-semibold: 0px;
+--text-type-body-copy-12pt-semibold-underlined: 12px;
+--font-weight-type-body-copy-12pt-semibold-underlined: 600;
+--font-type-body-copy-12pt-semibold-underlined: "Inter", var(--font-sans);
+--tracking-type-body-copy-12pt-semibold-underlined: 0px;
+--text-type-body-copy-12pt-semibold: 12px;
+--font-weight-type-body-copy-12pt-semibold: 600;
+--font-type-body-copy-12pt-semibold: "Inter", var(--font-sans);
+--tracking-type-body-copy-12pt-semibold: 0px;
+--text-type-body-copy-14pt-regular: 14px;
+--font-weight-type-body-copy-14pt-regular: 400;
+--font-type-body-copy-14pt-regular: "Inter", var(--font-sans);
+--tracking-type-body-copy-14pt-regular: 0px;
+--text-type-body-copy-16pt-regular: 16px;
+--font-weight-type-body-copy-16pt-regular: 400;
+--font-type-body-copy-16pt-regular: "Inter", var(--font-sans);
+--tracking-type-body-copy-16pt-regular: 0px;
+--text-type-body-copy-16pt-semibold: 16px;
+--font-weight-type-body-copy-16pt-semibold: 600;
+--font-type-body-copy-16pt-semibold: "Inter", var(--font-sans);
+--tracking-type-body-copy-16pt-semibold: 0px;
+--text-type-body-copy-16pt-regular-underlined: 16px;
+--font-weight-type-body-copy-16pt-regular-underlined: 400;
+--font-type-body-copy-16pt-regular-underlined: "Inter", var(--font-sans);
+--tracking-type-body-copy-16pt-regular-underlined: 0px;
+--text-type-body-copy-18pt-regular: 18px;
+--font-weight-type-body-copy-18pt-regular: 400;
+--font-type-body-copy-18pt-regular: "Inter", var(--font-sans);
+--tracking-type-body-copy-18pt-regular: 0px;
+--text-type-body-copy-18pt-medium: 18px;
+--font-weight-type-body-copy-18pt-medium: 510;
+--font-type-body-copy-18pt-medium: "SF Pro", var(--font-sans);
+--tracking-type-body-copy-18pt-medium: 0px;
+--text-type-header-22pt-regular: 22px;
+--font-weight-type-header-22pt-regular: 400;
+--font-type-header-22pt-regular: "Inter", var(--font-sans);
+--tracking-type-header-22pt-regular: 0px;
+--text-type-header-22pt-semibold: 22px;
+--font-weight-type-header-22pt-semibold: 600;
+--font-type-header-22pt-semibold: "Inter", var(--font-sans);
+--tracking-type-header-22pt-semibold: 0px;
 ```
 
 ## 주의 — 추론된 토큰
 
-아래 35개는 사람이 선언한 값이 아니라 추론·합성된 것이다. 쓰기 전에 사용자에게 확인할 것.
+아래 19개는 사람이 선언한 값이 아니라 추론·합성된 것이다. 쓰기 전에 사용자에게 확인할 것.
 
-- `--color-bg` — inferred / 무채색 계열 중 가장 밝음
-- `--color-surface` — inferred / bg 와 동일 (분리된 표면 단계가 없음)
-- `--color-text` — inferred / 무채색 계열 중 가장 어두움
-- `--color-text-secondary` — inferred / 명도 0.45 근처
-- `--color-text-disabled` — inferred / 명도 0.65 근처
-- `--color-border` — inferred / 명도 0.85 근처
-- `--color-border-strong` — inferred / 명도 0.72 근처
-- `--color-surface-raised` — inferred / bg 보다 밝은 무채색이 없어 bg 와 동일
-- `--color-primary` — inferred / 이름 단서 없음 — 채도 높고 중간 밝기인 색
-- `--color-primary-hover` — inferred / primary 램프의 한 단계 어두운 스텝
-- `--color-primary-active` — inferred / primary 램프의 두 단계 어두운 스텝
-- `--color-on-primary` — inferred / primary 대비 4.6:1 로 최대
-- `--color-danger` — inferred / hue 340~20° 계열의 기준 스텝
-- `--color-warning` — inferred / hue 30~65° 계열의 기준 스텝
-- `--color-success` — inferred / hue 90~160° 계열의 기준 스텝
-- `--color-info` — inferred / hue 190~255° 에 전용 계열이 없어 primary 계열 재사용
-- `--color-overlay` — synthesized / 기본 layout 세트에서 보충함
-- `--radius-sm` — synthesized / 기본 layout 세트에서 보충함
-- `--radius-full` — synthesized / 기본 layout 세트에서 보충함
-- `--border-width-thick` — synthesized / 기본 layout 세트에서 보충함
-- … 외 15개
+- `--color-overlay` — synthesized / 기본 layout 보충
+- `--radius-sm` — synthesized / 기본 layout 보충
+- `--radius-full` — synthesized / 기본 layout 보충
+- `--border-width-thick` — synthesized / 기본 layout 보충
+- `--shadow-sm` — synthesized / 기본 layout 보충
+- `--shadow-md` — synthesized / 기본 layout 보충
+- `--shadow-lg` — synthesized / 기본 layout 보충
+- `--duration-fast` — synthesized / 기본 layout 보충
+- `--duration-normal` — synthesized / 기본 layout 보충
+- `--ease-standard` — synthesized / 기본 layout 보충
+- `--font-sans` — synthesized / 기본 layout 보충
+- `--text-body-2` — synthesized / 기본 layout 보충
+- `--text-body-1` — synthesized / 기본 layout 보충
+- `--text-title` — synthesized / 기본 layout 보충
+- `--font-weight-regular` — synthesized / 기본 layout 보충
+- `--font-weight-medium` — synthesized / 기본 layout 보충
+- `--font-weight-bold` — synthesized / 기본 layout 보충
+- `--leading-tight` — synthesized / 기본 layout 보충
+- `--leading-normal` — synthesized / 기본 layout 보충

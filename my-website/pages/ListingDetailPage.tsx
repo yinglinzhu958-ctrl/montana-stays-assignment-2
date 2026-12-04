@@ -1,12 +1,103 @@
-// ds-page-plan: docs/plans/pages/MontanaStays.md a2237e29dd6860b379ce0b4df6d70356c4a37aee868ee5a5e817518e644ca04e
+// ds-page-plan: docs/plans/pages/MontanaStays.md e69ba1a67dbbf71f33a18a8f665fcc6def38c6f5d6ef9ed8d75b9b15b7512f1e
 import { Button } from "@/components/Button";
-import { Link } from "@/components/Link";
+import { Card } from "@/components/Card";
+import { Footer } from "@/components/Footer";
 import { Navigation } from "@/components/Navigation";
+import { StaySave } from "@/components/StaySave";
 import { Text } from "@/components/Text";
 import { imageUrl } from "@/assets/images";
 import "./ListingDetailPage.css";
 
 export default function ListingDetailPage() {
-
-  return (<main className="page-ListingDetail"><section className="page-ListingDetail__header" data-section="header"><Navigation key="navigation" variant={"main"} showCompactSearch={true} homeHref={"/"}></Navigation></section><section className="page-ListingDetail__title" data-section="title"><Text key="rillway-heading" as={"h1"} variant={"title"}>{"Rillway Cabin"}</Text></section><section className="page-ListingDetail__photos" data-section="photos"><img key="photo-exterior" className="page-ListingDetail__photo-exterior" src={imageUrl("rillway-gallery-exterior")} alt={"Rillway Cabin exterior in a clearing"} /><img key="photo-road" className="page-ListingDetail__photo-road" src={imageUrl("rillway-gallery-road")} alt={"Approach to the cabin from the road"} /><img key="photo-side" className="page-ListingDetail__photo-side" src={imageUrl("rillway-gallery-side")} alt={"Side view of the rustic log cabin"} /><img key="photo-bunks" className="page-ListingDetail__photo-bunks" src={imageUrl("rillway-gallery-bunks")} alt={"Bunk beds inside Rillway Cabin"} /><img key="photo-fireplace" className="page-ListingDetail__photo-fireplace" src={imageUrl("rillway-gallery-fireplace")} alt={"Fireplace in the cabin"} /></section><section className="page-ListingDetail__about" data-section="about"><Text key="about-heading" as={"h2"} variant={"title"}>{"Entire cabin in Townsend, Montana"}</Text><Text key="sleeps" as={"p"} variant={"body"}>{"Up to 6 guests · 1 bunk room · 3 sets of bunk beds"}</Text><Text key="stay-score" as={"p"} variant={"body"}>{"4.91 Rating · 110 Reviews"}</Text><Text key="dates" as={"p"} variant={"body"}>{"Dec 12 – 17, 2026 · 5 nights · 1 guest"}</Text></section><section className="page-ListingDetail__booking" data-section="booking"><Text key="price" as={"h2"} variant={"title"}>{"$440 night"}</Text><Button key="reserve" linkAppearance={"reserve"} reservationLink={{"href":"/booking-confirmation"}}>{"Reserve"}</Button><Text key="charged" as={"p"} variant={"body-sm"}>{"You won’t be charged yet"}</Text></section><section className="page-ListingDetail__price-details" data-section="price-details"><Text key="fee-k-0" as={"p"} variant={"body"}>{"$500 × 5 nights"}</Text><Text key="fee-v-0" as={"p"} variant={"body"}>{"$2,500"}</Text><Text key="fee-k-1" as={"p"} variant={"body"}>{"Long stay discount"}</Text><Text key="fee-v-1" as={"p"} variant={"body"}>{"-$300"}</Text><Text key="fee-k-2" as={"p"} variant={"body"}>{"Cleaning fee"}</Text><Text key="fee-v-2" as={"p"} variant={"body"}>{"$200"}</Text><Text key="fee-k-3" as={"p"} variant={"body"}>{"Service fee"}</Text><Text key="fee-v-3" as={"p"} variant={"body"}>{"$0"}</Text><Text key="total-label" as={"p"} variant={"body"}>{"Total before taxes"}</Text><Text key="total" as={"p"} variant={"body"}>{"$2,400"}</Text></section><section className="page-ListingDetail__highlight-0" data-section="highlight-0"><img key="hl-img-0" className="page-ListingDetail__hl-img-0" src={imageUrl("kit-diamond")} alt={""} /><Text key="hl-title-0" as={"p"} variant={"body"}>{"Guest favourite"}</Text><Text key="hl-note-0" as={"p"} variant={"body-sm"}>{"A quiet forest stay that guests return to year after year."}</Text></section><section className="page-ListingDetail__highlight-1" data-section="highlight-1"><img key="hl-img-1" className="page-ListingDetail__hl-img-1" src={imageUrl("kit-house")} alt={""} /><Text key="hl-title-1" as={"p"} variant={"body"}>{"Beside Deep Creek"}</Text><Text key="hl-note-1" as={"p"} variant={"body-sm"}>{"Explore trails in Helena–Lewis and Clark National Forest."}</Text></section><section className="page-ListingDetail__highlight-2" data-section="highlight-2"><img key="hl-img-2" className="page-ListingDetail__hl-img-2" src={imageUrl("kit-tags")} alt={""} /><Text key="hl-title-2" as={"p"} variant={"body"}>{"A rustic cabin with a fireplace"}</Text><Text key="hl-note-2" as={"p"} variant={"body-sm"}>{"Bring drinking water, bedding and propane for the stove."}</Text></section><section className="page-ListingDetail__highlight-3" data-section="highlight-3"><img key="hl-img-3" className="page-ListingDetail__hl-img-3" src={imageUrl("kit-clock")} alt={""} /><Text key="hl-title-3" as={"p"} variant={"body"}>{"Unplug in the forest"}</Text><Text key="hl-note-3" as={"p"} variant={"body-sm"}>{"There is no electricity or running water at this cabin."}</Text></section><section className="page-ListingDetail__highlight-4" data-section="highlight-4"><img key="hl-img-4" className="page-ListingDetail__hl-img-4" src={imageUrl("kit-guesthouse")} alt={""} /><Text key="hl-title-4" as={"p"} variant={"body"}>{"Hosted by the forest cabin team"}</Text><Text key="hl-note-4" as={"p"} variant={"body-sm"}>{"Montana cabin stays · Townsend, Montana"}</Text></section><section className="page-ListingDetail__description" data-section="description"><Text key="forest" as={"p"} variant={"body"}>{"A log cabin beside Deep Creek in the Helena–Lewis and Clark National Forest. The fireplace insert warms the room after an afternoon on the trail."}</Text><Text key="forest-two" as={"p"} variant={"body"}>{"The bunk room sleeps up to six guests. Pack bedding and drinking water for a peaceful stay off the grid."}</Text></section><section className="page-ListingDetail__sleep-title" data-section="sleep-title"><Text key="sleep-heading" as={"h2"} variant={"title"}>{"Where you’ll sleep"}</Text></section><section className="page-ListingDetail__sleep" data-section="sleep"><img key="sleep-one" className="page-ListingDetail__sleep-one" src={imageUrl("rillway-gallery-bunks")} alt={"Bunk beds in the cabin"} /><img key="sleep-two" className="page-ListingDetail__sleep-two" src={imageUrl("rillway-gallery-bunks")} alt={"A second detail of the same bunk room"} /><Text key="bunk" as={"p"} variant={"body"}>{"Bunk room · 3 sets of bunk beds"}</Text><Text key="bedding" as={"p"} variant={"body"}>{"Bunk arrangement · Bring your own bedding"}</Text></section><section className="page-ListingDetail__inspiration" data-section="inspiration"><Text key="inspire-title" as={"h2"} variant={"title"}>{"Inspiration for future getaways"}</Text></section><section className="page-ListingDetail__destinations" data-section="destinations"><Text key="city-0" as={"span"} variant={"body-sm"}>{"Whitefish"}</Text><Text key="lodging-0" as={"span"} variant={"body-sm"}>{"Cabin rentals"}</Text><Text key="city-1" as={"span"} variant={"body-sm"}>{"Missoula"}</Text><Text key="lodging-1" as={"span"} variant={"body-sm"}>{"Apartment rentals"}</Text><Text key="city-2" as={"span"} variant={"body-sm"}>{"Helena"}</Text><Text key="lodging-2" as={"span"} variant={"body-sm"}>{"Historic stays"}</Text><Text key="city-3" as={"span"} variant={"body-sm"}>{"West Glacier"}</Text><Text key="lodging-3" as={"span"} variant={"body-sm"}>{"Lodge rentals"}</Text><Text key="city-4" as={"span"} variant={"body-sm"}>{"Flathead Lake"}</Text><Text key="lodging-4" as={"span"} variant={"body-sm"}>{"Lakeside stays"}</Text><Text key="city-5" as={"span"} variant={"body-sm"}>{"Bigfork"}</Text><Text key="lodging-5" as={"span"} variant={"body-sm"}>{"Cottage rentals"}</Text><Text key="city-6" as={"span"} variant={"body-sm"}>{"Bozeman"}</Text><Text key="lodging-6" as={"span"} variant={"body-sm"}>{"Guest suites"}</Text><Text key="city-7" as={"span"} variant={"body-sm"}>{"Livingston"}</Text><Text key="lodging-7" as={"span"} variant={"body-sm"}>{"Riverside stays"}</Text><Text key="city-8" as={"span"} variant={"body-sm"}>{"Red Lodge"}</Text><Text key="lodging-8" as={"span"} variant={"body-sm"}>{"Mountain stays"}</Text><Text key="city-9" as={"span"} variant={"body-sm"}>{"Big Sky"}</Text><Text key="lodging-9" as={"span"} variant={"body-sm"}>{"Chalet rentals"}</Text><Text key="city-10" as={"span"} variant={"body-sm"}>{"Gardiner"}</Text><Text key="lodging-10" as={"span"} variant={"body-sm"}>{"Gateway stays"}</Text><Text key="city-11" as={"span"} variant={"body-sm"}>{"Townsend"}</Text><Text key="lodging-11" as={"span"} variant={"body-sm"}>{"Forest cabins"}</Text><Text key="city-12" as={"span"} variant={"body-sm"}>{"Kalispell"}</Text><Text key="lodging-12" as={"span"} variant={"body-sm"}>{"Vacation rentals"}</Text><Text key="city-13" as={"span"} variant={"body-sm"}>{"Seeley Lake"}</Text><Text key="lodging-13" as={"span"} variant={"body-sm"}>{"Lakeside cabins"}</Text><Text key="city-14" as={"span"} variant={"body-sm"}>{"Columbia Falls"}</Text><Text key="lodging-14" as={"span"} variant={"body-sm"}>{"Family stays"}</Text><Text key="city-15" as={"span"} variant={"body-sm"}>{"Ennis"}</Text><Text key="lodging-15" as={"span"} variant={"body-sm"}>{"Fishing retreats"}</Text><Text key="city-16" as={"span"} variant={"body-sm"}>{"Choteau"}</Text><Text key="lodging-16" as={"span"} variant={"body-sm"}>{"Prairie stays"}</Text></section><section className="page-ListingDetail__footer-support" data-section="footer-support"><Text key="footer-title-0" as={"h2"} variant={"title"}>{"Support"}</Text><Link key="foot-0-0" variant={"footer"}>{"Help Center"}</Link><Link key="foot-0-1" variant={"footer"}>{"Get help with a safety issue"}</Link><Link key="foot-0-2" variant={"footer"}>{"AirCover"}</Link><Link key="foot-0-3" variant={"footer"}>{"Travel insurance"}</Link><Link key="foot-0-4" variant={"footer"}>{"Anti-discrimination"}</Link><Link key="foot-0-5" variant={"footer"}>{"Disability support"}</Link><Link key="foot-0-6" variant={"footer"}>{"Cancellation options"}</Link><Link key="foot-0-7" variant={"footer"}>{"Report a neighborhood concern"}</Link></section><section className="page-ListingDetail__footer-hosting" data-section="footer-hosting"><Text key="footer-title-1" as={"h2"} variant={"title"}>{"Hosting"}</Text><Link key="foot-1-0" variant={"footer"}>{"Airbnb your home"}</Link><Link key="foot-1-1" variant={"footer"}>{"Airbnb your experience"}</Link><Link key="foot-1-2" variant={"footer"}>{"Airbnb your service"}</Link><Link key="foot-1-3" variant={"footer"}>{"AirCover for Hosts"}</Link><Link key="foot-1-4" variant={"footer"}>{"Hosting resources"}</Link><Link key="foot-1-5" variant={"footer"}>{"Community forum"}</Link><Link key="foot-1-6" variant={"footer"}>{"Hosting responsibly"}</Link><Link key="foot-1-7" variant={"footer"}>{"Airbnb-friendly apartments"}</Link><Link key="foot-1-8" variant={"footer"}>{"Join a free hosting class"}</Link><Link key="foot-1-9" variant={"footer"}>{"Find a co-host"}</Link><Link key="foot-1-10" variant={"footer"}>{"Refer a host"}</Link></section><section className="page-ListingDetail__footer-airbnb" data-section="footer-airbnb"><Text key="footer-title-2" as={"h2"} variant={"title"}>{"Airbnb"}</Text><Link key="foot-2-0" variant={"footer"}>{"2026 Summer Release"}</Link><Link key="foot-2-1" variant={"footer"}>{"Newsroom"}</Link><Link key="foot-2-2" variant={"footer"}>{"Careers"}</Link><Link key="foot-2-3" variant={"footer"}>{"Investors"}</Link><Link key="foot-2-4" variant={"footer"}>{"Gift cards"}</Link><Link key="foot-2-5" variant={"footer"}>{"Airbnb.org emergency stays"}</Link></section><section className="page-ListingDetail__legal" data-section="legal"><Text key="copyright" as={"p"} variant={"body-sm"}>{"© 2026 Airbnb, Inc.   ·   Privacy   ·   Terms   ·   Sitemap"}</Text><Link key="legal-0" variant={"footer"}>{"English (US)"}</Link><Link key="legal-1" variant={"footer"}>{"$ USD"}</Link><Link key="legal-2" variant={"footer"}>{"Facebook"}</Link><Link key="legal-3" variant={"footer"}>{"X"}</Link><Link key="legal-4" variant={"footer"}>{"Instagram"}</Link></section></main>);
+  const trip = {
+    listingName: "Rillway Cabin", photo: imageUrl("rillway-cabin-exterior") ?? "", photoAlt: "Rillway Cabin in a forest clearing",
+    description: "Entire cabin", checkIn: "12/12/2026", checkOut: "12/17/2026",
+    dateLabel: "Dec 12 – 17, 2026", nights: 5, guests: 1, rate: 500, discount: 300,
+    cleaning: 200, service: 0, rating: 4.91, reviews: 110, hostLabel: "Superhost",
+    cancellation: "Review the cabin policy before making a reservation.",
+    propertyNote: "Guest favourite · A forest retreat in Montana", propertyIcon: imageUrl("kit-diamond") ?? "",
+  };
+  const bunks = { name: "Bunk room", description: "3 sets of bunk beds", photo: imageUrl("rillway-gallery-bunks") ?? "", photoAlt: "Wooden bunk beds inside Rillway Cabin" };
+  const beds = { ...bunks, name: "Bunk arrangement", description: "Bring your own bedding" };
+  return (
+    <main className="page-ListingDetail">
+      <section className="page-ListingDetail__header" data-section="header">
+        <Navigation key="navigation" variant={"main"} showCompactSearch={true} homeHref={"/"}></Navigation>
+      </section>
+      <section className="page-ListingDetail__title" data-section="title">
+        <Text key="listing-name" as={"h1"} variant={"stayHeading"}>{"Rillway Cabin"}</Text>
+      </section>
+      <section className="page-ListingDetail__actions" data-section="actions">
+        <Button key="share" presentation={"caption"}>{"Share"}</Button>
+        <StaySave key="save" />
+      </section>
+      <section className="page-ListingDetail__photos" data-section="photos">
+        <img key="photo-exterior" className="page-ListingDetail__photo-exterior" src={imageUrl("rillway-gallery-exterior")} alt={"Rillway Cabin exterior in a clearing"} />
+        <img key="photo-road" className="page-ListingDetail__photo-road" src={imageUrl("rillway-gallery-road")} alt={"Approach to the cabin from the road"} />
+        <img key="photo-side" className="page-ListingDetail__photo-side" src={imageUrl("rillway-gallery-side")} alt={"Side view of the rustic log cabin"} />
+        <img key="photo-bunks" className="page-ListingDetail__photo-bunks" src={imageUrl("rillway-gallery-bunks")} alt={"Bunk beds inside Rillway Cabin"} />
+        <img key="photo-fireplace" className="page-ListingDetail__photo-fireplace" src={imageUrl("rillway-gallery-fireplace")} alt={"Fireplace in the cabin"} />
+      </section>
+      <section className="page-ListingDetail__photo-label" data-section="photo-label">
+        <Button key="show-photos" presentation={"photoCaption"}>{"Show all photos"}</Button>
+      </section>
+      <section className="page-ListingDetail__about" data-section="about">
+        <Text key="about-heading" as={"h2"} variant={"stayHeading"}>{"Entire cabin in Townsend, Montana"}</Text>
+        <Text key="sleeps" as={"p"} variant={"kitBody"}>{"Up to 6 guests · 1 bunk room · 3 sets of bunk beds"}</Text>
+      </section>
+      <section className="page-ListingDetail__booking" data-section="booking">
+        <Card key="reservation-card" presentation={"reservation"} trip={trip}>
+        <Button key="reserve" linkAppearance={"reserve"} reservationLink={{"href":"/booking-confirmation"}}>{"Reserve"}</Button></Card>
+      </section>
+      <section className="page-ListingDetail__guest-rating" data-section="guest-rating">
+        <img key="rating-art" className="page-ListingDetail__rating-art" src={imageUrl("kit-diamond")} alt={""} />
+        <Text key="guest-title" as={"span"} variant={"kitLabel"}>{"Guest favourite"}</Text>
+        <Text key="guest-note" as={"span"} variant={"kitBody"}>{"One of the most loved cabins, according to guests"}</Text>
+        <Text key="rating" as={"span"} variant={"kitLabel"}>{"4.91 Rating"}</Text>
+        <Text key="reviews" as={"span"} variant={"kitLabel"}>{"110 Reviews"}</Text>
+      </section>
+      <section className="page-ListingDetail__highlight-0" data-section="highlight-0">
+        <img key="hl-img-0" className="page-ListingDetail__hl-img-0" src={imageUrl("kit-diamond")} alt={""} />
+        <Text key="hl-title-0" as={"span"} variant={"kitLabel"}>{"Guest favourite"}</Text>
+        <Text key="hl-note-0" as={"p"} variant={"kitBody"}>{"A quiet forest stay that guests return to year after year."}</Text>
+      </section>
+      <section className="page-ListingDetail__highlight-1" data-section="highlight-1">
+        <img key="hl-img-1" className="page-ListingDetail__hl-img-1" src={imageUrl("kit-house")} alt={""} />
+        <Text key="hl-title-1" as={"span"} variant={"kitLabel"}>{"Beside Deep Creek"}</Text>
+        <Text key="hl-note-1" as={"p"} variant={"kitBody"}>{"Explore trails in Helena–Lewis and Clark National Forest."}</Text>
+      </section>
+      <section className="page-ListingDetail__highlight-2" data-section="highlight-2">
+        <img key="hl-img-2" className="page-ListingDetail__hl-img-2" src={imageUrl("kit-tags")} alt={""} />
+        <Text key="hl-title-2" as={"span"} variant={"kitLabel"}>{"A rustic cabin with a fireplace"}</Text>
+        <Text key="hl-note-2" as={"p"} variant={"kitBody"}>{"Bring drinking water, bedding and propane for the stove."}</Text>
+      </section>
+      <section className="page-ListingDetail__highlight-3" data-section="highlight-3">
+        <img key="hl-img-3" className="page-ListingDetail__hl-img-3" src={imageUrl("kit-clock")} alt={""} />
+        <Text key="hl-title-3" as={"span"} variant={"kitLabel"}>{"Unplug in the forest"}</Text>
+        <Text key="hl-note-3" as={"p"} variant={"kitBody"}>{"There is no electricity or running water at this cabin."}</Text>
+      </section>
+      <section className="page-ListingDetail__highlight-4" data-section="highlight-4">
+        <img key="hl-img-4" className="page-ListingDetail__hl-img-4" src={imageUrl("kit-guesthouse")} alt={""} />
+        <Text key="hl-title-4" as={"span"} variant={"kitLabel"}>{"Hosted by the forest cabin team"}</Text>
+        <Text key="hl-note-4" as={"p"} variant={"kitBody"}>{"Montana cabin stays · Townsend, Montana"}</Text>
+      </section>
+      <section className="page-ListingDetail__description" data-section="description">
+        <Card key="translated">
+        <Text key="translated-text" as={"p"} variant={"kitBody"}>{"Some information has been automatically translated.  Show original"}</Text></Card>
+        <Text key="forest" as={"p"} variant={"body"}>{"A log cabin beside Deep Creek in the Helena–Lewis and Clark National Forest. The fireplace insert warms the room after an afternoon on the trail."}</Text>
+        <Text key="forest-two" as={"p"} variant={"body"}>{"The bunk room sleeps up to six guests. Pack bedding and drinking water for a peaceful stay off the grid."}</Text>
+        <Button key="read-more" presentation={"caption"}>{"Show more"}</Button>
+      </section>
+      <section className="page-ListingDetail__sleep-title" data-section="sleep-title">
+        <Text key="sleep-heading" as={"h2"} variant={"stayHeading"}>{"Where you’ll sleep"}</Text>
+      </section>
+      <section className="page-ListingDetail__sleep" data-section="sleep">
+        <Card key="sleep-bunks" presentation={"sleep"} staySummary={bunks}></Card>
+        <Card key="sleep-beds" presentation={"sleep"} staySummary={beds}></Card>
+      </section>
+      <section className="page-ListingDetail__footer" data-section="footer">
+        <Footer key="site-footer" title={"Inspiration for future getaways"} topics={["Popular","Arts & culture","Beach","Mountains","Outdoors","Things to do","Travel tips & inspiration","Airbnb-friendly apartments"]} destinations={[{"name":"Whitefish","description":"Cabin rentals"},{"name":"Missoula","description":"Apartment rentals"},{"name":"Helena","description":"Historic stays"},{"name":"West Glacier","description":"Lodge rentals"},{"name":"Flathead Lake","description":"Lakeside stays"},{"name":"Bigfork","description":"Cottage rentals"},{"name":"Bozeman","description":"Guest suites"},{"name":"Livingston","description":"Riverside stays"},{"name":"Red Lodge","description":"Mountain stays"},{"name":"Big Sky","description":"Chalet rentals"},{"name":"Gardiner","description":"Gateway stays"},{"name":"Townsend","description":"Forest cabins"},{"name":"Kalispell","description":"Vacation rentals"},{"name":"Seeley Lake","description":"Lakeside cabins"},{"name":"Columbia Falls","description":"Family stays"},{"name":"Ennis","description":"Fishing retreats"},{"name":"Choteau","description":"Prairie stays"}]} groups={[{"title":"Support","labels":["Help Center","Get help with a safety issue","AirCover","Travel insurance","Anti-discrimination","Disability support","Cancellation options","Report a neighborhood concern"]},{"title":"Hosting","labels":["Airbnb your home","Airbnb your experience","Airbnb your service","AirCover for Hosts","Hosting resources","Community forum","Hosting responsibly","Airbnb-friendly apartments","Join a free hosting class","Find a co-host","Refer a host"]},{"title":"Airbnb","labels":["2026 Summer Release","Newsroom","Careers","Investors","Gift cards","Airbnb.org emergency stays"]}]} copyright={"© 2026 Airbnb, Inc.   ·   Privacy   ·   Terms   ·   Sitemap"} legal={["English (US)","$ USD","Facebook","X","Instagram"]}></Footer>
+      </section>
+    </main>
+  );
 }

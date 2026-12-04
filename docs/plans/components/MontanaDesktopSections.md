@@ -2,7 +2,7 @@
 kind: component
 components: [Card, Text, Button, Accordion, StayGallery, Footer]
 revision: 1
-status: review-required
+status: approved
 source_kind: figma
 source_url: https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=2365-3002
 facts_complete: true

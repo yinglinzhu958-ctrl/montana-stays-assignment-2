@@ -410,6 +410,19 @@
      ]
     },
     {
+     "name": "Desktop sections",
+     "variables": [
+      {
+       "id": "kit-home-hero-size",
+       "name": "hero-heading",
+       "type": "FLOAT",
+       "category": "FONT_SIZE",
+       "value": 32,
+       "description": "Inter Semibold home hero title at 2371:738."
+      }
+     ]
+    },
+    {
      "name": "Reservation button",
      "variables": [
       {

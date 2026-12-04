@@ -24,6 +24,8 @@ export interface AccordionProps extends HTMLAttributes<HTMLDivElement> {
   /** Whether only one item can be open at a time. By default, several can be open at once. */
   single?: boolean;
   defaultOpen?: string[];
+  /** Place the children in this item's panel, following its content. */
+  contentItemId?: string;
   children?: ReactNode;
 }
 
@@ -35,7 +37,7 @@ export interface AccordionProps extends HTMLAttributes<HTMLDivElement> {
  * `aria-expanded` and `aria-controls` tie each title to its panel.
  */
 export const Accordion = forwardRef<HTMLDivElement, AccordionProps>(function Accordion(
-  { size = "md", align = "end", presentation = "standard", disabled = false, items = [], single = false, defaultOpen = [], className, children, ...rest },
+  { size = "md", align = "end", presentation = "standard", disabled = false, items = [], single = false, defaultOpen = [], contentItemId, className, children, ...rest },
   ref,
 ) {
   const base = useId();
@@ -103,11 +105,12 @@ export const Accordion = forwardRef<HTMLDivElement, AccordionProps>(function Acc
             </h3>
             <div id={panelId} role="region" aria-labelledby={headerId} className="ds-accordion__panel" hidden={!expanded}>
               <div className="ds-accordion__content">{item.content}</div>
+              {contentItemId === item.id && children && <div className="ds-accordion__panel-action">{children}</div>}
             </div>
           </div>
         );
       })}
-      {children}
+      {contentItemId === undefined && children}
     </div>
   );
 });

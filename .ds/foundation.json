@@ -13,13 +13,13 @@
   ],
   "counts": {
     "primitive": 31,
-    "layout": 115,
-    "semantic": 18
+    "layout": 116,
+    "semantic": 19
   },
   "bySource": {
-    "declared": 127,
+    "declared": 128,
     "synthesized": 19,
-    "human": 18
+    "human": 19
   },
   "reviewThreshold": 0.6,
   "review": [
@@ -1572,6 +1572,21 @@
       "name": "navigation-pill",
       "cssVar": "--radius-navigation-pill",
       "value": "500px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "hero-heading",
+      "cssVar": "--text-hero-heading",
+      "value": "32px",
       "hex": null,
       "ref": null,
       "source": "declared",
@@ -3243,6 +3258,21 @@
       "value": "var(--color-text-tertiary)",
       "hex": "#717171",
       "ref": "text-tertiary",
+      "source": "human",
+      "confidence": 1,
+      "reason": {
+        "ko": ".ds/semantic.json 에서 사람이 지정",
+        "en": "Set by a person in .ds/semantic.json"
+      }
+    },
+    {
+      "layer": "semantic",
+      "category": "COLOR",
+      "name": "footer-surface",
+      "cssVar": "--color-footer-surface",
+      "value": "var(--color-neutral-01)",
+      "hex": "#F7F7F7",
+      "ref": "neutral-01",
       "source": "human",
       "confidence": 1,
       "reason": {

@@ -1,7 +1,7 @@
 {
   "level": "L2a",
-  "sourceHash": "8d9e0aa95b1cd254",
-  "generatedAt": "2026-12-04T07:02:18.326Z",
+  "sourceHash": "06858882aa358b6d",
+  "generatedAt": "2026-12-04T09:43:11.104Z",
   "ownership": {
     "tokenValue": "figma",
     "tokenName": "figma",
@@ -508,6 +508,11 @@
       "reason": "기존/가져온 비색상 layout 값"
     },
     "RADIUS:navigation-pill": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "FONT_SIZE:hero-heading": {
       "source": "declared",
       "confidence": 1,
       "reason": "기존/가져온 비색상 layout 값"
@@ -1043,6 +1048,11 @@
       "reason": ".ds/semantic.json 에서 사람이 지정"
     },
     "COLOR:text-muted": {
+      "source": "human",
+      "confidence": 1,
+      "reason": ".ds/semantic.json 에서 사람이 지정"
+    },
+    "COLOR:footer-surface": {
       "source": "human",
       "confidence": 1,
       "reason": ".ds/semantic.json 에서 사람이 지정"

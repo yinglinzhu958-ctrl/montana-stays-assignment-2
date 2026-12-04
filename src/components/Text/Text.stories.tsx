@@ -34,7 +34,7 @@ type Story = StoryObj<typeof meta>;
 async function checkTypography(element: HTMLElement, variant: TextVariant, tone: TextTone) {
   const doc = element.ownerDocument;
   const probe = doc.createElement("span");
-  const size = { body: "--text-body-1", "body-sm": "--text-body-2", title: "--text-title" }[variant];
+  const size = { body: "--text-body-1", "body-sm": "--text-body-2", title: "--text-title", hero: "--text-hero-heading", stayHeading: "--text-type-header-22pt-semibold", kitLabel: "--text-type-body-copy-14pt-semibold", kitBody: "--text-type-body-copy-14pt-regular" }[variant];
   probe.style.fontFamily = "var(--font-sans)";
   probe.style.fontSize = `var(${size})`;
   probe.style.fontWeight = `var(--font-weight-${variant === "title" ? "medium" : "regular"})`;
