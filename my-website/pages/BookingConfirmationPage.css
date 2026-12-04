@@ -1,0 +1,99 @@
+.page-BookingConfirmation {
+  max-width: var(--spacing-navigation-header-width);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(18,minmax(0,1fr));
+}
+.page-BookingConfirmation__header {
+  grid-column: 1 / -1;
+}
+.page-BookingConfirmation__title {
+  grid-column: 3 / 17;
+  display: flex;
+  padding-inline: 0;
+  padding-block: calc(var(--spacing) * 6);
+  gap: calc(var(--spacing) * 3);
+  align-items: center;
+}
+.page-BookingConfirmation__panels {
+  grid-column: 4 / 11;
+  display: grid;
+  padding-inline: 0;
+  padding-block: calc(var(--spacing) * 6);
+  gap: calc(var(--spacing) * 3);
+  grid-row: 3;
+  max-width: calc(var(--spacing) * 135);
+  margin-inline: auto;
+  width: 100%;
+  align-content: start;
+}
+.page-BookingConfirmation__receipt {
+  grid-column: 12 / 17;
+  display: grid;
+  padding-inline: 0;
+  padding-block: calc(var(--spacing) * 6);
+  gap: calc(var(--spacing) * 3);
+  grid-row: 3;
+  align-content: start;
+}
+.page-BookingConfirmation__inspiration {
+  grid-column: 1 / -1;
+  display: grid;
+  padding-inline: var(--spacing-navigation-header-inset);
+  padding-block: calc(var(--spacing) * 6);
+  gap: calc(var(--spacing) * 3);
+  margin-block: calc(var(--spacing) * 14) 0;
+  grid-row: 4;
+}
+.page-BookingConfirmation__destinations {
+  display: grid;
+  grid-template-columns: repeat(6,minmax(0,1fr));
+  grid-template-rows: repeat(6,auto);
+  grid-auto-flow: column;
+  row-gap: calc(var(--spacing) * 1);
+  padding-inline: var(--spacing-navigation-header-inset);
+  padding-block: calc(var(--spacing) * 6);
+  grid-column: 1 / -1;
+  grid-row: 5;
+}
+.page-BookingConfirmation__footer-support {
+  grid-column: 1 / span 6;
+  display: grid;
+  padding-inline: var(--spacing-navigation-header-inset);
+  padding-block: calc(var(--spacing) * 6);
+  gap: calc(var(--spacing) * 3);
+  grid-row: 6;
+  align-content: start;
+}
+.page-BookingConfirmation__footer-hosting {
+  grid-column: 7 / span 6;
+  display: grid;
+  padding-inline: var(--spacing-navigation-header-inset);
+  padding-block: calc(var(--spacing) * 6);
+  gap: calc(var(--spacing) * 3);
+  grid-row: 6;
+  align-content: start;
+}
+.page-BookingConfirmation__footer-airbnb {
+  grid-column: 13 / span 6;
+  display: grid;
+  padding-inline: var(--spacing-navigation-header-inset);
+  padding-block: calc(var(--spacing) * 6);
+  gap: calc(var(--spacing) * 3);
+  grid-row: 6;
+  align-content: start;
+}
+.page-BookingConfirmation__legal {
+  grid-column: 1 / -1;
+  display: flex;
+  padding-inline: var(--spacing-navigation-header-inset);
+  padding-block: calc(var(--spacing) * 6);
+  gap: calc(var(--spacing) * 5);
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-block: calc(var(--spacing) * 8);
+  grid-row: 7;
+}
+.page-BookingConfirmation__receipt-thumb {
+  width: calc(var(--spacing) * 26);
+}
