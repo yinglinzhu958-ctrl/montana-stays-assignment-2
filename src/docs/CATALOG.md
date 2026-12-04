@@ -1,9 +1,9 @@
-<!-- @ds-generated 1df97bd83cbfe0a5 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated a96179ca492fc8a1 — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 405a1f634218c9f70228459bb3d9e19b1131e8e64b0529fa83949cbd7ffd512f; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
+Schema: 1; Inventory: 569f2b0449e7b0eb50b5ad4960f42944ffc9013086ef3c36b727a7d5147b1770; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -125,7 +125,8 @@ Behavior/structure/API: approved_scope; Visual: approved_scope
 - `variant?: ButtonVariant`; default: `"primary"`; Figma: Type
 - `size?: ButtonSize`; default: `"m"`; Figma: Size
 - `hasIcon?: boolean`; default: `false`; Figma: Has icon
-- `reservationLink?: ReservationLink`; default: `unknown`; Render the kit's Reserve link. Pass anchor attributes and events in reservationLink.
+- `reservationLink?: ReservationLink`; default: `unknown`; Render a reservation action as a native link.
+- `linkAppearance?: "reserve" | "backToStays"`; default: `"reserve"`
 - `children?: ReactNode`; default: `unknown`
 
 Native attributes: `ButtonHTMLAttributes<HTMLButtonElement>`. Not every event or ARIA attribute is listed here. Check the code or the review notes to see where they are passed.
@@ -138,9 +139,9 @@ export type ButtonVariant = "primary" | "secondary" | "outline" | "tertiary";
 export interface ReservationLink extends AnchorHTMLAttributes<HTMLAnchorElement> { href: string; }
 ````
 
-Review scope: `[{"props":{"variant":"primary","size":"m","hasIcon":false,"type":"button"},"states":["default","hover","active","focus"]}]`
-Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: Reserve; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-04T07:35:40.308Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=72-1406"}}`
-Versions: `{"codeHash":"aa4221795e29965a836fcd3296b2325a26d602cd853c61292c793c3d22e1fa22","cssHash":"1d3b89a362983beba1322893043135e5616d9adb05c92d78a0be12a7e681a733","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"}`
+Review scope: `[{"props":{"variant":"primary","size":"m","hasIcon":false,"linkAppearance":"backToStays","type":"button"},"states":["default","hover","active","focus"]}]`
+Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: BackToStays; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-04T08:31:44.019Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2188"}}`
+Versions: `{"codeHash":"0123937e26d9b186d9d02cf47624c8c28f83cd4848e8e7edcfc53ac1660a31e7","cssHash":"e4af230625793c9889765f1d160cfcfe1489f020dc9d345e31a87a3bc810449c","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Card
