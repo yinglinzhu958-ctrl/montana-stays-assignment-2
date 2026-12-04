@@ -402,6 +402,70 @@
         "decision": "approved",
         "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
       }
+    },
+    "Accordion": {
+      "reviewVersion": 2,
+      "reviewer": "ZHU Yinglin",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=208-3237"
+      },
+      "scope": [
+        {
+          "props": {
+            "presentation": "booking",
+            "size": "md",
+            "align": "end",
+            "disabled": false,
+            "single": false
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: BookingPanels; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-04T08:04:57.819Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "BookingPanels",
+          "file": "src\\components\\Accordion\\AirbnbBookingAccordion.stories.tsx",
+          "props": {
+            "presentation": "booking",
+            "size": "md",
+            "align": "end",
+            "disabled": false,
+            "single": false
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "453f5b25588e9ec3fd4cc0681db989b8d27995e18c2aa0913db2fcd5485a70f0",
+        "cssHash": "3b68a0d75047f813fb510fa3421eddb5ad2cb5d8caad8fc6d3f77e2292cabcba",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
+      }
     }
   },
   "history": [

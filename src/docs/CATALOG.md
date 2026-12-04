@@ -1,9 +1,9 @@
-<!-- @ds-generated b5d5c3f36ad28a11 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated 1df97bd83cbfe0a5 — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 9984a89e395e676c099dbc1a8185b536afea1d4ca7787966b2015532d26ff608; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
+Schema: 1; Inventory: 405a1f634218c9f70228459bb3d9e19b1131e8e64b0529fa83949cbd7ffd512f; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -16,11 +16,12 @@ Starter baseline: scripts/starter-catalog-baseline.json. Release maintainers upd
 Role: A stack of titled sections that open and close.
 Import: `import { Accordion } from "@/components/Accordion"`
 Source: `src/components/Accordion/index.ts`
-Status: starter; API: supported; Page use: full public API; Auto checks: not_run
-Reason: Starter part, unchanged
-Behavior/structure/API: starter; Visual: starter
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
+- `presentation?: "standard" | "booking"`; default: `"standard"`
 - `size?: AccordionSize`; default: `"md"`; Figma: Size
 - `align?: AccordionAlign`; default: `"end"`; Figma: Align — whether the expand marker goes before or after the title.
 - `disabled?: boolean`; default: `false`; Figma: Disabled — turns off the whole accordion. To turn off just one item, use item.disabled.
@@ -45,9 +46,9 @@ Notes written in the code (not proof of review):
 > only moving between titles is added on top (↑↓ Home End).
 > `aria-expanded` and `aria-controls` tie each title to its panel.
 
-Review scope: `full public API and shipped states`
-Review evidence: `{"source":{"kind":"starter","ref":"scripts/starter-catalog-baseline.json"}}`
-Versions: `{"codeHash":"28e0f1fad8b614f12934b4fe481fc3213efadd00806c3769381463a77e199d0f","cssHash":"e5c96b95941b5e9e61d46e150e41eee69f01a24df4c0791aa0512144ae875689","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"}`
+Review scope: `[{"props":{"presentation":"booking","size":"md","align":"end","disabled":false,"single":false},"states":["default","hover","focus"]}]`
+Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: BookingPanels; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-04T08:04:57.819Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=208-3237"}}`
+Versions: `{"codeHash":"453f5b25588e9ec3fd4cc0681db989b8d27995e18c2aa0913db2fcd5485a70f0","cssHash":"3b68a0d75047f813fb510fa3421eddb5ad2cb5d8caad8fc6d3f77e2292cabcba","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"}`
 Depends on: `pnpm-lock.yaml`
 
 ## Badge
