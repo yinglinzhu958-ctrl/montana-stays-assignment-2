@@ -56,3 +56,41 @@
   color: var(--color-text-disabled);
   cursor: not-allowed;
 }
+
+.ds-button--reserve {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  padding: calc(var(--spacing) * 4) calc(var(--spacing) * 6);
+  border-radius: var(--radius-md);
+  background-image: var(--gradient-reserve-default);
+  color: var(--color-on-primary);
+  font-family: var(--font-type-body-copy-16pt-regular);
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-regular);
+  line-height: var(--leading-reserve-label);
+  text-decoration: none;
+}
+
+.ds-button--reserve::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background-image: var(--gradient-reserve-hover);
+  opacity: 0;
+  transition: opacity var(--duration-reserve-hover) var(--ease-reserve-dissolve);
+}
+
+.ds-button--reserve:hover::before {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-button--reserve::before { transition: none; }
+}

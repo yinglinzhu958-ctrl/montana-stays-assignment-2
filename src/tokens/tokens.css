@@ -1,7 +1,7 @@
 /**
  * 생성 파일 — 직접 고치지 마세요. `pnpm ds:tokens` 로 다시 만듭니다.
  * 학생 팔레트: 선언/승인 역할만 적용
- * Figma: 학생 Figma / source 3a84cbae0d40b857
+ * Figma: 학생 Figma / source 8d9e0aa95b1cd254
  */
 @import "tailwindcss";
 
@@ -65,6 +65,8 @@
   --color-overlay: rgb(0 0 0 / 45%);  /* synthesized 0.30 */
   --duration-fast: 150ms;  /* synthesized 0.30 */
   --duration-normal: 250ms;  /* synthesized 0.30 */
+  --duration-reserve-hover: 300ms;
+  --ease-reserve-dissolve: ease-out;
   --ease-standard: cubic-bezier(0.2, 0, 0, 1);  /* synthesized 0.30 */
   --font-sans: system-ui, -apple-system, 'Segoe UI', sans-serif;  /* synthesized 0.30 */
   --font-type-body-copy-12pt-regular: "Inter", var(--font-sans);
@@ -121,6 +123,8 @@
   --font-weight-type-header-22pt-regular: 400;
   --font-weight-type-header-22pt-semibold: 600;
   --font-weight-type-mirco-text-10pt-semibold: 600;
+  --gradient-reserve-default: radial-gradient(ellipse 103.954769% 1413.541176% at -3.9548% 100%, #D33753 0%, #D13660 52.8348%, #C72D65 100%);
+  --gradient-reserve-hover: radial-gradient(ellipse 103.954769% 1413.541176% at -3.9548% 100%, #D43851 0%, #DD4057 52.8348%, #E4455C 100%);
   --tracking-type-body-copy-12pt-regular: 0px;
   --tracking-type-body-copy-12pt-semibold: 0px;
   --tracking-type-body-copy-12pt-semibold-underlined: 0px;
@@ -138,6 +142,7 @@
   --tracking-type-header-22pt-semibold: 0px;
   --tracking-type-mirco-text-10pt-semibold: 0px;
   --leading-normal: 1.5;  /* synthesized 0.30 */
+  --leading-reserve-label: 1.1875;
   --leading-tight: 1.25;  /* synthesized 0.30 */
   --radius-full: 9999px;  /* synthesized 0.30 */
   --radius-lg: 12px;

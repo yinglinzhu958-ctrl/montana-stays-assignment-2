@@ -1,5 +1,5 @@
 import { forwardRef } from "react";
-import type { ButtonHTMLAttributes, ReactNode } from "react";
+import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from "react";
 import "./Button.css";
 
 export type ButtonVariant = "primary" | "secondary" | "outline" | "tertiary";
@@ -12,13 +12,27 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   size?: ButtonSize;
   /** Figma: Has icon */
   hasIcon?: boolean;
+  /** Render the kit's Reserve link. Pass anchor attributes and events in reservationLink. */
+  reservationLink?: ReservationLink;
   children?: ReactNode;
 }
 
+export interface ReservationLink extends AnchorHTMLAttributes<HTMLAnchorElement> {
+  href: string;
+}
+
 export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button(
-  { variant = "primary", size = "m", hasIcon = false, className, children, type = "button", ...rest },
+  { variant = "primary", size = "m", hasIcon = false, className, children, type = "button", reservationLink, ...rest },
   ref,
 ) {
+  if (reservationLink) {
+    const { className: anchorClass, ...anchorProps } = reservationLink;
+    return (
+      <a {...anchorProps} className={["ds-button--reserve", className, anchorClass].filter(Boolean).join(" ")} data-testid="ds-button">
+        <span>{children}</span>
+      </a>
+    );
+  }
   const classes = [
     "ds-button",
     `ds-button--${variant}`,

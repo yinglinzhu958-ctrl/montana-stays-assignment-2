@@ -13,11 +13,11 @@
   ],
   "counts": {
     "primitive": 31,
-    "layout": 110,
+    "layout": 115,
     "semantic": 18
   },
   "bySource": {
-    "declared": 122,
+    "declared": 127,
     "synthesized": 19,
     "human": 18
   },
@@ -1572,6 +1572,81 @@
       "name": "navigation-pill",
       "cssVar": "--radius-navigation-pill",
       "value": "500px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "LINE_HEIGHT",
+      "name": "reserve-label",
+      "cssVar": "--leading-reserve-label",
+      "value": "1.1875",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "GRADIENT",
+      "name": "reserve-hover",
+      "cssVar": "--gradient-reserve-hover",
+      "value": "radial-gradient(ellipse 103.954769% 1413.541176% at -3.9548% 100%, #D43851 0%, #DD4057 52.8348%, #E4455C 100%)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "GRADIENT",
+      "name": "reserve-default",
+      "cssVar": "--gradient-reserve-default",
+      "value": "radial-gradient(ellipse 103.954769% 1413.541176% at -3.9548% 100%, #D33753 0%, #D13660 52.8348%, #C72D65 100%)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "DURATION",
+      "name": "reserve-hover",
+      "cssVar": "--duration-reserve-hover",
+      "value": "300ms",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "EASING",
+      "name": "reserve-dissolve",
+      "cssVar": "--ease-reserve-dissolve",
+      "value": "ease-out",
       "hex": null,
       "ref": null,
       "source": "declared",

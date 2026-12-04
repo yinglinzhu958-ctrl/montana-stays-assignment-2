@@ -410,6 +410,46 @@
      ]
     },
     {
+     "name": "Reservation button",
+     "variables": [
+      {
+       "name": "reserve-label",
+       "type": "STRING",
+       "category": "LINE_HEIGHT",
+       "value": "1.1875",
+       "description": "Reserve label in I2371:948;238:2418 measures 19 px tall at 16 px."
+      },
+      {
+       "name": "reserve-hover",
+       "type": "STRING",
+       "category": "GRADIENT",
+       "value": "radial-gradient(ellipse 103.954769% 1413.541176% at -3.9548% 100%, #D43851 0%, #DD4057 52.8348%, #E4455C 100%)",
+       "description": "Figma gradient master 72:1401, normalized to Reserve instance I2371:948;238:2418."
+      },
+      {
+       "name": "reserve-default",
+       "type": "STRING",
+       "category": "GRADIENT",
+       "value": "radial-gradient(ellipse 103.954769% 1413.541176% at -3.9548% 100%, #D33753 0%, #D13660 52.8348%, #C72D65 100%)",
+       "description": "Figma gradient master 72:1400, normalized to Reserve instance I2371:948;238:2418."
+      },
+      {
+       "name": "reserve-hover",
+       "type": "FLOAT",
+       "category": "DURATION",
+       "value": 300,
+       "description": "Figma ON_HOVER dissolve from 72:1400 to 72:1401."
+      },
+      {
+       "name": "reserve-dissolve",
+       "type": "STRING",
+       "category": "EASING",
+       "value": "ease-out",
+       "description": "Figma EASE_OUT on Reserve hover."
+      }
+     ]
+    },
+    {
      "name": "Navigation shadow",
      "variables": [
       {

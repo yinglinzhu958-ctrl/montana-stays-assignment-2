@@ -1,7 +1,7 @@
 {
   "level": "L2a",
-  "sourceHash": "3a84cbae0d40b857",
-  "generatedAt": "2026-12-03T17:18:40.079Z",
+  "sourceHash": "8d9e0aa95b1cd254",
+  "generatedAt": "2026-12-04T07:02:18.326Z",
   "ownership": {
     "tokenValue": "figma",
     "tokenName": "figma",
@@ -508,6 +508,31 @@
       "reason": "기존/가져온 비색상 layout 값"
     },
     "RADIUS:navigation-pill": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "LINE_HEIGHT:reserve-label": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "GRADIENT:reserve-hover": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "GRADIENT:reserve-default": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "DURATION:reserve-hover": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "기존/가져온 비색상 layout 값"
+    },
+    "EASING:reserve-dissolve": {
       "source": "declared",
       "confidence": 1,
       "reason": "기존/가져온 비색상 layout 값"
