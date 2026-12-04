@@ -12,8 +12,9 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   size?: ButtonSize;
   /** Figma: Has icon */
   hasIcon?: boolean;
-  /** Render the kit's Reserve link. Pass anchor attributes and events in reservationLink. */
+  /** Render a reservation action as a native link. */
   reservationLink?: ReservationLink;
+  linkAppearance?: "reserve" | "backToStays";
   children?: ReactNode;
 }
 
@@ -22,13 +23,14 @@ export interface ReservationLink extends AnchorHTMLAttributes<HTMLAnchorElement>
 }
 
 export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button(
-  { variant = "primary", size = "m", hasIcon = false, className, children, type = "button", reservationLink, ...rest },
+  { variant = "primary", size = "m", hasIcon = false, className, children, type = "button", reservationLink, linkAppearance = "reserve", ...rest },
   ref,
 ) {
   if (reservationLink) {
     const { className: anchorClass, ...anchorProps } = reservationLink;
+    const linkClass = linkAppearance === "backToStays" ? "ds-button--back-to-stays" : "ds-button--reserve";
     return (
-      <a {...anchorProps} className={["ds-button--reserve", className, anchorClass].filter(Boolean).join(" ")} data-testid="ds-button">
+      <a {...anchorProps} className={[linkClass, className, anchorClass].filter(Boolean).join(" ")} data-testid="ds-button">
         <span>{children}</span>
       </a>
     );

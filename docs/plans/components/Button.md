@@ -1,16 +1,30 @@
 ---
 kind: component
 component: Button
-revision: 1
+revision: 2
 status: approved
 source_kind: figma
-source_url: https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=72-1406
-scope_nodes: [72:1400, 72:1401]
+source_url: https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2188
+scope_nodes: [238:2223, 238:2225, 238:2227, 238:2253]
 facts_complete: true
 open_questions: 0
 ---
 
-# Reserve in the desktop reservation card
+# Back to stays in the desktop booking confirmation
+
+## Revision 2
+
+Figma MCP on December 4, 2026 identified instance 2371:1087 inside the first confirmation panel. Its source is Secondary Buttons, Small, Icon Off. Click navigates to Home frame 2371:726. Visibility follows the same variable as the expanded confirmation content. Add the matching presentation to the existing Button link API. The page destination is /. Use the Home design preview in the standalone Storybook exercise. Include the action inside the expanded Booking confirmed content slot with 12 px separation. The other two panels have no such action.
+
+| State | Master | Rendering contract |
+|---|---|---|
+| Default | 238:2223 | Instance 133 × 48. Center white Inter Semibold 13 on #222222, vertical padding 16, horizontal padding 24, radius 8. |
+| Hover and pressed | 238:2225 and 238:2227 | The measured text, fill, size, border and radius match default. |
+| Keyboard focus | 238:2253 | The master wraps the button with a 4 px dark surround of radius 12 and a 2 px #D3D3D3 stroke on the inner button. Apply via focus-visible without shifting adjacent content. |
+
+Use the kit's primary text and white page color bindings, the existing strong border role, Inter 13 semibold tokens, 4 px spacing unit, medium/large radii and thick border token. The states have no nested instances or icons. Test Tab and Enter, pointer activation, hiding the action when the first panel closes and returning it to tab order on expansion. Verify Reserve as a regression case. Run ai:check Button, ai:verify Button, the booking accordion interaction checks, typecheck and ds:guard. The student's terminal review will record the new Button scope.
+
+## Revision 1 reference · Reserve
 
 ## Source and proposed mapping
 

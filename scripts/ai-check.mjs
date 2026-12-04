@@ -534,7 +534,7 @@ try {
   problems.push(`- ${name}: could not validate the approved Nested parts contract. ${error.message}`);
 }
 problems.push(...componentQualityProblems({
-  name, tsx, css, stories: read(`${name}.stories.tsx`),
+  name, tsx, css, stories: readdirSync(dir).filter(file => file.endsWith(".stories.tsx")).map(read).join("\n"),
   tokensCss: readFileSync(join(root, "src", "tokens", "tokens.css"), "utf8"),
   figma: figmaFacts, nestedParts,
   figmaNestedParts: nestedContractApproved && figmaFacts?.component === name ? figmaFacts.nestedParts || [] : [],
