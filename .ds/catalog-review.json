@@ -152,9 +152,9 @@
           ]
         }
       ],
-      "evidenceId": "Storybook: CabinFilter, SelectedFilter, CabinAmenity; appearance:true, pointer:true, keyboard:true; The selected chip stayed dark after I moved the pointer away. I could see the keyboard focus ring. Tab and Enter filtered the list from 12 stays to 5 cabins.",
-      "reviewedAt": "2026-12-03T19:53:36.795Z",
-      "note": "The selected chip stayed dark after I moved the pointer away. I could see the keyboard focus ring. Tab and Enter filtered the list from 12 stays to 5 cabins.",
+      "evidenceId": "Storybook: CabinFilter, SelectedFilter, CabinAmenity; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-04T09:16:04.934Z",
+      "note": "",
       "checklist": [
         {
           "id": "appearance",
@@ -212,7 +212,7 @@
       },
       "visual": {
         "decision": "approved",
-        "tokensHash": "bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"
+        "tokensHash": "274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"
       }
     },
     "Link": {
@@ -893,6 +893,126 @@
           "codeHash": "0f6def6d2ac3267fa04dd320b2fc96b18f932eac535b61ebf448ff23f5ef67fe",
           "cssHash": "ee751be69a21acd8dab8c59e892c88df5b4d6eaa1334fe9df89695bf906d34ff",
           "dependencyHash": "322f2b4f6aae44e49b4f2a1d7fb5720995f58a6b7e3e0295439541ec6e62df2f"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "bb3a751f1cae5b0b5f2bba84226f3cf17f639f32b48cc8ea710131db1e2c1ef7"
+        }
+      }
+    },
+    {
+      "component": "Tag",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "ZHU Yinglin",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=234-2568"
+        },
+        "scope": [
+          {
+            "props": {
+              "appearance": "filter",
+              "selected": false,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "appearance": "filter",
+              "selected": true,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "appearance": "amenity",
+              "selected": false,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            },
+            "states": [
+              "default",
+              "hover",
+              "active",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: CabinFilter, SelectedFilter, CabinAmenity; appearance:true, pointer:true, keyboard:true; The selected chip stayed dark after I moved the pointer away. I could see the keyboard focus ring. Tab and Enter filtered the list from 12 stays to 5 cabins.",
+        "reviewedAt": "2026-12-03T19:53:36.795Z",
+        "note": "The selected chip stayed dark after I moved the pointer away. I could see the keyboard focus ring. Tab and Enter filtered the list from 12 stays to 5 cabins.",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "CabinFilter",
+            "file": "src\\components\\Tag\\AirbnbTag.stories.tsx",
+            "props": {
+              "appearance": "filter",
+              "selected": false,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            }
+          },
+          {
+            "story": "SelectedFilter",
+            "file": "src\\components\\Tag\\AirbnbTag.stories.tsx",
+            "props": {
+              "appearance": "filter",
+              "selected": true,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            }
+          },
+          {
+            "story": "CabinAmenity",
+            "file": "src\\components\\Tag\\AirbnbTag.stories.tsx",
+            "props": {
+              "appearance": "amenity",
+              "selected": false,
+              "tone": "neutral",
+              "size": "md",
+              "dismissible": false
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "ad556807e6bbbc5525731be0790984243a6097832d61b09f05ab28511a957bc2",
+          "cssHash": "6cb9a5f8feb0ec076f32197eb7c2a302704c9a86b4ad84144e1988d212dba487",
+          "dependencyHash": "dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894"
         },
         "visual": {
           "decision": "approved",

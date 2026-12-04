@@ -1,9 +1,9 @@
-<!-- @ds-generated 2d757d8f9584c36a — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated 507dad5561352635 — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: e899285dd2dd0733580738284605cdde77e0fe1c2950aac27e79c98730abeddb; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
+Schema: 1; Inventory: 5eab369df799c747a2f2e44585c5c666c0c6ffa5a6e5d3e4359f77a6ae91ad1b; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -1291,8 +1291,8 @@ Role: Category or filter label. If it can be removed (dismissible), a × button 
 Import: `import { Tag } from "@/components/Tag"`
 Source: `src/components/Tag/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `appearance?: "standard" | "filter" | "amenity"`; default: `"standard"`; Filter chips are controlled by the surrounding listing gallery.
@@ -1320,7 +1320,7 @@ Notes written in the code (not proof of review):
 > Only the ×, not the whole tag, is a button, so pressing the tag and removing it never get mixed up.
 
 Review scope: `[{"props":{"appearance":"filter","selected":false,"tone":"neutral","size":"md","dismissible":false},"states":["default","hover","active","focus"]},{"props":{"appearance":"filter","selected":true,"tone":"neutral","size":"md","dismissible":false},"states":["default","hover","active","focus"]},{"props":{"appearance":"amenity","selected":false,"tone":"neutral","size":"md","dismissible":false},"states":["default","hover","active","focus"]}]`
-Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: CabinFilter, SelectedFilter, CabinAmenity; appearance:true, pointer:true, keyboard:true; The selected chip stayed dark after I moved the pointer away. I could see the keyboard focus ring. Tab and Enter filtered the list from 12 stays to 5 cabins.","reviewedAt":"2026-12-03T19:53:36.795Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=234-2568"}}`
+Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: CabinFilter, SelectedFilter, CabinAmenity; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-04T09:16:04.934Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=234-2568"}}`
 Versions: `{"codeHash":"ad556807e6bbbc5525731be0790984243a6097832d61b09f05ab28511a957bc2","cssHash":"6cb9a5f8feb0ec076f32197eb7c2a302704c9a86b4ad84144e1988d212dba487","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
