@@ -3,5 +3,15 @@
   "framework": "vite",
   "installCommand": "pnpm install --frozen-lockfile",
   "buildCommand": "pnpm typecheck && pnpm ds:guard && pnpm web:build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/listing/rillway-cabin",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/booking-confirmation",
+      "destination": "/index.html"
+    }
+  ]
 }
