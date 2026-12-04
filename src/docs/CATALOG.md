@@ -1,9 +1,9 @@
-<!-- @ds-generated 3f859e907b69b12a — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated e9c175b2c07b83b3 — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 62b57aeb42b37f737093cd62533cb91289ad9451c7c920d19e51f2739355071f; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
+Schema: 1; Inventory: 8ee6e17608198301c0463c9c39d6dee1f69eea26a459406a44ecce19be1b7b19; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -150,8 +150,8 @@ Role: A surface that groups related content.
 Import: `import { Card } from "@/components/Card"`
 Source: `src/components/Card/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `children?: ReactNode`; default: `unknown`
@@ -165,7 +165,7 @@ export interface CardListing { name: string; photo: string; photoAlt: string; de
 ````
 
 Review scope: `[{"props":{},"states":["default","focus"]}]`
-Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: RillwayListing, NinkoListing; appearance:true, keyboard:true; ","reviewedAt":"2026-12-03T20:33:01.010Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2378"}}`
+Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: RillwayListing, NinkoListing; appearance:true, keyboard:true; ","reviewedAt":"2026-12-04T08:58:32.124Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2378"}}`
 Versions: `{"codeHash":"22ea6729959564aa9440cd0d05f1b44ce3b4812cdda1e08e2341b37a1c918d5c","cssHash":"6da59c0c00945432f058e9b661ae7a803eaffb87ae3d5258391892e2c8c0ff88","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"}`
 Depends on: `pnpm-lock.yaml`
 
