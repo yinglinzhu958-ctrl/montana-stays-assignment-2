@@ -1,8 +1,8 @@
-/* @ds-generated dae051d58547f532 — `pnpm ds:gen` 이 만든 파일입니다.
+/* @ds-generated 645552a6a601dd84 — `pnpm ds:gen` 이 만든 파일입니다.
    기준선: Accordion (core)
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. */
 import type { Meta, StoryObj } from "@storybook/react";
-import { expect, within } from "@storybook/test";
+import { expect, fn, userEvent, within } from "@storybook/test";
 import { Accordion } from "./Accordion";
 
 const meta = {
@@ -12,7 +12,7 @@ const meta = {
   parameters: {
     layout: "centered",
   },
-  args: { items: [{"id":"a","title":"What are the three tiers?","content":"Hexcode → Primitive → Semantic. Developers use Semantic only."},{"id":"b","title":"When a tier is missing","content":"Whatever exists is used; missing tiers are generated."},{"id":"c","title":"How are guesses marked?","content":"Every value carries its source, confidence and reason.","disabled":true}], size: "md", align: "start", disabled: false },
+  args: { items: [{"id":"a","title":"What are the three tiers?","content":"Hexcode → Primitive → Semantic. Developers use Semantic only."},{"id":"b","title":"When a tier is missing","content":"Whatever exists is used; missing tiers are generated."},{"id":"c","title":"How are guesses marked?","content":"Every value carries its source, confidence and reason.","disabled":true}], size: "md", align: "start", disabled: false, onClick: fn() },
   argTypes: {
     size: { control: "inline-radio", options: ["sm", "md", "lg"] },
     align: { control: "inline-radio", options: ["start", "end"] },
@@ -25,9 +25,14 @@ type Story = StoryObj<typeof meta>;
 
 export const Sm: Story = {
   args: { size: "sm" },
-  play: async ({ canvasElement }) => {
+  play: async ({ args, canvasElement }) => {
     const canvas = within(canvasElement);
-    await expect(canvas.getByTestId("ds-accordion")).toBeInTheDocument();
+    const header = canvas.getAllByRole("button")[0]!;
+    await userEvent.click(header);
+    await expect(args.onClick).toHaveBeenCalledTimes(1);
+    await expect(header).toHaveAttribute("aria-expanded", "true");
+    await userEvent.click(header);
+    await expect(header).toHaveAttribute("aria-expanded", "false");
   },
 };
 
@@ -39,7 +44,17 @@ export const Lg: Story = {
   args: { size: "lg" },
 };
 
-export const Disabled: Story = { args: { disabled: true } };
+export const Disabled: Story = {
+  args: { disabled: true },
+  play: async ({ canvasElement }) => {
+    for (const header of within(canvasElement).getAllByRole("button")) {
+      await expect(header).toBeDisabled();
+      await userEvent.click(header);
+      await expect(header).toHaveAttribute("aria-expanded", "false");
+    }
+  },
+};
+
 
 /** Every Figma variant side by side, to compare with Figma — Size × Align. */
 export const Matrix: Story = {

@@ -87,7 +87,7 @@ function defaultArgs(spec) {
  */
 function firstPlay(spec, testId, clickable) {
   const lines = [];
-  lines.push(clickable ? `  play: async ({ args, canvasElement }) => {` : `  play: async ({ canvasElement }) => {`);
+  lines.push(clickable || spec.name === "Accordion" ? `  play: async ({ args, canvasElement }) => {` : `  play: async ({ canvasElement }) => {`);
   if (spec.portal) {
     lines.push(`    // document.body 로 렌더되므로 canvasElement 안에서는 찾을 수 없다.`);
     lines.push(`    const canvas = within(document.body);`);
@@ -95,7 +95,14 @@ function firstPlay(spec, testId, clickable) {
   } else {
     lines.push(`    const canvas = within(canvasElement);`);
   }
-  if (clickable) {
+  if (spec.name === "Accordion") {
+    lines.push(`    const header = canvas.getAllByRole("button")[0]!;`);
+    lines.push(`    await userEvent.click(header);`);
+    lines.push(`    await expect(args.onClick).toHaveBeenCalledTimes(1);`);
+    lines.push(`    await expect(header).toHaveAttribute("aria-expanded", "true");`);
+    lines.push(`    await userEvent.click(header);`);
+    lines.push(`    await expect(header).toHaveAttribute("aria-expanded", "false");`);
+  } else if (clickable) {
     lines.push(`    await userEvent.click(canvas.getByTestId(${q(testId)}));`);
     lines.push(`    await expect(args.onClick).toHaveBeenCalledTimes(1);`);
   } else {
@@ -113,11 +120,12 @@ export function storyFile(spec, { description }) {
   const testId = `ds-${spec.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
   const names = storyNamer(first ? [] : ["Default"]);
   const clickable = spec.element === "button";
+  const checksClick = clickable || spec.name === "Accordion";
   const keyboardLink = spec.element === "a" && spec.pseudoStates.includes("focus");
 
   const lines = [];
   lines.push(`import type { Meta, StoryObj } from "@storybook/react";`);
-  lines.push(`import { ${clickable ? "expect, fn, userEvent, within" : "expect, within"} } from "@storybook/test";`);
+  lines.push(`import { ${checksClick ? "expect, fn, userEvent, within" : "expect, within"} } from "@storybook/test";`);
   lines.push(`import { ${P} } from "./${P}";`);
   lines.push("");
   if (url) lines.push(`const FIGMA_URL =\n  ${q(url)};`, "");
@@ -137,7 +145,7 @@ export function storyFile(spec, { description }) {
     lines.push(`    docs: { ${docs.join(", ")} },`);
   }
   lines.push(`  },`);
-  lines.push(`  args: { ${[defaultArgs(spec), clickable && "onClick: fn()"].filter(Boolean).join(", ")} },`);
+  lines.push(`  args: { ${[defaultArgs(spec), checksClick && "onClick: fn()"].filter(Boolean).join(", ")} },`);
   if (spec.props.length) {
     lines.push(`  argTypes: {`);
     for (const p of spec.props) lines.push(argType(p));
@@ -170,6 +178,17 @@ export function storyFile(spec, { description }) {
     const uncontrolled = spec.uncontrolled?.[p.codeName];
     if (uncontrolled) {
       lines.push(`export const ${names(p.codeName, "is")}: Story = { args: { ${uncontrolled}: true } };`);
+    } else if (spec.name === "Accordion" && p.codeName === "disabled") {
+      lines.push(`export const Disabled: Story = {`);
+      lines.push(`  args: { disabled: true },`);
+      lines.push(`  play: async ({ canvasElement }) => {`);
+      lines.push(`    for (const header of within(canvasElement).getAllByRole("button")) {`);
+      lines.push(`      await expect(header).toBeDisabled();`);
+      lines.push(`      await userEvent.click(header);`);
+      lines.push(`      await expect(header).toHaveAttribute("aria-expanded", "false");`);
+      lines.push(`    }`);
+      lines.push(`  },`);
+      lines.push(`};`, "");
     } else if (clickable && p.codeName === "disabled") {
       // disabled 는 모양이 아니라 동작이다. 눌러도 콜백이 불리지 않아야 한다.
       // pointer-events: none 인 버튼도 클릭을 시도할 수 있게 검사를 끈다.

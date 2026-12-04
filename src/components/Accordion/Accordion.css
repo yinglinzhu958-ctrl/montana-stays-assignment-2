@@ -68,3 +68,50 @@
 @media (prefers-reduced-motion: reduce) {
   .ds-accordion__chevron { transition: none; }
 }
+
+.ds-accordion--booking {
+  border: 0;
+  gap: calc(var(--spacing) * 5);
+}
+
+.ds-accordion--booking .ds-accordion__item {
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: calc(var(--spacing) * 4);
+}
+
+.ds-accordion--booking .ds-accordion__trigger {
+  padding: calc(var(--spacing) * 6);
+  gap: calc(var(--spacing) * 4);
+  border-radius: inherit;
+  font-family: var(--font-type-body-copy-18pt-semibold);
+  font-size: var(--text-type-body-copy-18pt-semibold);
+  font-weight: var(--font-weight-type-body-copy-18pt-semibold);
+  line-height: calc(var(--text-type-body-copy-18pt-semibold) + var(--spacing));
+}
+
+.ds-accordion--booking .ds-accordion__trigger[aria-expanded="true"] {
+  padding-top: calc(var(--spacing) * 12);
+  padding-bottom: calc(var(--spacing) * 4);
+}
+
+.ds-accordion--booking .ds-accordion__trigger:hover:not(:disabled) { background: transparent; }
+
+.ds-accordion--booking .ds-accordion__chevron {
+  transform: none;
+  transition: none;
+  color: var(--color-text);
+}
+
+.ds-accordion--booking .ds-accordion__trigger[aria-expanded="true"] .ds-accordion__chevron {
+  transform: none;
+}
+
+.ds-accordion--booking .ds-accordion__content {
+  padding: 0 calc(var(--spacing) * 6) calc(var(--spacing) * 6);
+  font-family: var(--font-type-body-copy-16pt-regular);
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-regular);
+  line-height: calc(var(--text-type-body-copy-16pt-regular) + var(--spacing) * 0.75);
+  color: var(--color-text-muted);
+  white-space: pre-line;
+}

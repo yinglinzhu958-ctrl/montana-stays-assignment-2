@@ -13,6 +13,7 @@ export interface AccordionItem {
 }
 
 export interface AccordionProps extends HTMLAttributes<HTMLDivElement> {
+  presentation?: "standard" | "booking";
   /** Figma: Size */
   size?: AccordionSize;
   /** Figma: Align — whether the expand marker goes before or after the title. */
@@ -34,7 +35,7 @@ export interface AccordionProps extends HTMLAttributes<HTMLDivElement> {
  * `aria-expanded` and `aria-controls` tie each title to its panel.
  */
 export const Accordion = forwardRef<HTMLDivElement, AccordionProps>(function Accordion(
-  { size = "md", align = "end", disabled = false, items = [], single = false, defaultOpen = [], className, children, ...rest },
+  { size = "md", align = "end", presentation = "standard", disabled = false, items = [], single = false, defaultOpen = [], className, children, ...rest },
   ref,
 ) {
   const base = useId();
@@ -64,7 +65,8 @@ export const Accordion = forwardRef<HTMLDivElement, AccordionProps>(function Acc
     headers.current[next]?.focus();
   };
 
-  const classes = ["ds-accordion", `ds-accordion--${size}`, `ds-accordion--${align}`, className]
+  const booking = presentation === "booking";
+  const classes = ["ds-accordion", `ds-accordion--${size}`, `ds-accordion--${align}`, booking && "ds-accordion--booking", className]
     .filter(Boolean)
     .join(" ");
 
@@ -93,7 +95,9 @@ export const Accordion = forwardRef<HTMLDivElement, AccordionProps>(function Acc
               >
                 <span className="ds-accordion__title">{item.title}</span>
                 <svg className="ds-accordion__chevron" viewBox="0 0 16 16" width="16" height="16" aria-hidden focusable="false">
-                  <path d="M4 6l4 4 4-4" stroke="currentColor" strokeWidth="1.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+                  {booking
+                    ? <path d="M2.66667 6L8 11.3333L13.3333 6" stroke="currentColor" strokeWidth="1.77778" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+                    : <path d="M4 6l4 4 4-4" stroke="currentColor" strokeWidth="1.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />}
                 </svg>
               </button>
             </h3>
