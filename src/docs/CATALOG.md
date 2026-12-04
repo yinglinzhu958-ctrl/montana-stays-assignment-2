@@ -1,9 +1,9 @@
-<!-- @ds-generated 507dad5561352635 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated 39c4c46dc889ed9d — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 5eab369df799c747a2f2e44585c5c666c0c6ffa5a6e5d3e4359f77a6ae91ad1b; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
+Schema: 1; Inventory: 9747e970aaaefc96a7e167ebd088e0f16abbc66651cd2d6bb44b0dc2936b4d50; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -584,8 +584,8 @@ Role: A text link. Use it only to go to another page — to run an action, use B
 Import: `import { Link } from "@/components/Link"`
 Source: `src/components/Link/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `variant?: LinkVariant`; default: `"default"`; The footer variant uses the typography of the final desktop footer instances.
@@ -609,7 +609,7 @@ Notes written in the code (not proof of review):
 > changing only the class would still take you to the page when clicked.
 
 Review scope: `[{"props":{"variant":"footer","size":"md","disabled":false,"external":false},"states":["default","hover","active","focus"]}]`
-Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: FooterLabel, FocusFooter; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-03T20:12:45.978Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2309"}}`
+Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: FooterLabel, FocusFooter; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-04T09:21:10.891Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=238-2309"}}`
 Versions: `{"codeHash":"ba1450fad078c3374a5c0482b00fc1075623c3e882128888a598c7302d50049f","cssHash":"b8114ab163454695c8777a8beb5f1c6a561ff8a8f5847b5d9f9f8a9e53d683a6","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
