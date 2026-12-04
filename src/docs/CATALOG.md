@@ -1,9 +1,9 @@
-<!-- @ds-generated e9c175b2c07b83b3 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated 2d757d8f9584c36a — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 8ee6e17608198301c0463c9c39d6dee1f69eea26a459406a44ecce19be1b7b19; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
+Schema: 1; Inventory: e899285dd2dd0733580738284605cdde77e0fe1c2950aac27e79c98730abeddb; Tokens: 274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -741,8 +741,8 @@ Role: (no role written)
 Import: `import { Navigation } from "@/components/Navigation"`
 Source: `src/components/Navigation/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `variant?: "main" | "expandedStays"`; default: `"main"`
@@ -750,7 +750,7 @@ Behavior/structure/API: approved_scope; Visual: needs_review (check again)
 - `showCompactSearch?: boolean`; default: `true`
 
 Review scope: `[{"props":{"variant":"main","showCompactSearch":true},"states":["default","focus"]},{"props":{"variant":"main","showCompactSearch":false},"states":["default","focus"]},{"props":{"variant":"expandedStays","showCompactSearch":true},"states":["default","focus"]}]`
-Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: Default, HeaderWithoutSearch, ExpandedStays, HomeSearch; appearance:true, keyboard:true; The logo was missing in the narrow preview. After the fix, I could see it and open its link with Tab and Enter.","reviewedAt":"2026-12-03T17:56:27.884Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=235-2441"}}`
+Review evidence: `{"reviewer":"ZHU Yinglin","evidenceId":"Storybook: Default, HeaderWithoutSearch, ExpandedStays, HomeSearch; appearance:true, keyboard:true; ","reviewedAt":"2026-12-04T09:05:52.145Z","source":{"kind":"figma","ref":"https://www.figma.com/design/QcReIhH0U0AGNuFahs3Ncj/Airbnb--Copy-?node-id=235-2441"}}`
 Versions: `{"codeHash":"0f6def6d2ac3267fa04dd320b2fc96b18f932eac535b61ebf448ff23f5ef67fe","cssHash":"ee751be69a21acd8dab8c59e892c88df5b4d6eaa1334fe9df89695bf906d34ff","dependencyHash":"322f2b4f6aae44e49b4f2a1d7fb5720995f58a6b7e3e0295439541ec6e62df2f","tokensHash":"274d3396feaf1d8fc22b966300f60ac559a90ceaa2228b51a264db9bcf2cf2ed"}`
 Depends on: `my-assets/images/airbnb-logo.png`, `pnpm-lock.yaml`
 
